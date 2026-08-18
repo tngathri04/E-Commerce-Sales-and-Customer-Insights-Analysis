@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Commerce Sales Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#11161A;
+    --surface:#1B232A;
+    --surface-2:#212B32;
+    --line:#323E47;
+    --paper:#F2EEE3;
+    --paper-dim:#A8ADA3;
+    --amber:#FFB627;
+    --amber-dim:#8C6A1E;
+    --teal:#4ECDC1;
+    --stamp:#E14B4B;
+    --mono:'IBM Plex Mono', ui-monospace, monospace;
+    --sans:'IBM Plex Sans', system-ui, sans-serif;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+
+  body{
+    margin:0;
+    background:var(--ink);
+    background-image:
+      radial-gradient(circle at 15% 0%, rgba(255,182,39,0.06), transparent 45%),
+      radial-gradient(circle at 85% 100%, rgba(78,205,193,0.05), transparent 45%);
+    color:var(--paper);
+    font-family:var(--sans);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{color:var(--teal);}
+
+  ::selection{background:var(--amber); color:var(--ink);}
+
+  :focus-visible{
+    outline:2px solid var(--amber);
+    outline-offset:3px;
+  }
+
+  .wrap{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 24px 80px;
+  }
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:22px 24px;
+    border-bottom:1px solid var(--line);
+    max-width:1180px;
+    margin:0 auto;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:var(--mono);
+    letter-spacing:0.06em;
+    font-size:14px;
+    text-transform:uppercase;
+    color:var(--paper-dim);
+  }
+  .brand .dot{
+    width:8px; height:8px; border-radius:50%;
+    background:var(--amber);
+    box-shadow:0 0 8px var(--amber);
+  }
+  .topbar time{
+    font-family:var(--mono);
+    font-size:13px;
+    color:var(--paper-dim);
+  }
+
+  /* ---------- Hero / register readout ---------- */
+  .hero{
+    padding:56px 0 28px;
+  }
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin:0 0 14px;
+  }
+  h1{
+    font-family:var(--sans);
+    font-weight:700;
+    font-size:clamp(26px, 4vw, 38px);
+    margin:0 0 28px;
+    max-width:820px;
+    color:var(--paper);
+  }
+
+  .readout{
+    background:linear-gradient(180deg, #171F25, #131A1F);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:32px clamp(20px,4vw,40px);
+    position:relative;
+    overflow:hidden;
+  }
+  .readout::before{
+    content:"";
+    position:absolute; inset:0;
+    background:repeating-linear-gradient(
+      transparent, transparent 3px, rgba(255,255,255,0.012) 4px
+    );
+    pointer-events:none;
+  }
+  .readout-label{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--paper-dim);
+    margin:0 0 6px;
+  }
+  .readout-total{
+    font-family:var(--mono);
+    font-weight:700;
+    font-size:clamp(38px, 7vw, 68px);
+    color:var(--amber);
+    text-shadow:0 0 18px rgba(255,182,39,0.35);
+    letter-spacing:0.01em;
+    margin:0;
+    line-height:1;
+  }
+  @media (prefers-reduced-motion: no-preference){
+    .readout-total{ animation:flicker 6s ease-in-out infinite; }
+  }
+  @keyframes flicker{
+    0%,94%,100%{ opacity:1; }
+    95%{ opacity:0.85; }
+    96%{ opacity:1; }
+    97%{ opacity:0.9; }
+  }
+
+  .readout-stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:0;
+    margin-top:28px;
+    border-top:1px dashed var(--line);
+    padding-top:20px;
+  }
+  .readout-stats div{
+    padding:0 16px;
+    border-left:1px dashed var(--line);
+  }
+  .readout-stats div:first-child{ border-left:none; padding-left:0; }
+  .stat-label{
+    font-family:var(--mono);
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--paper-dim);
+    margin:0 0 6px;
+  }
+  .stat-value{
+    font-family:var(--mono);
+    font-size:clamp(18px,2.4vw,26px);
+    font-weight:600;
+    color:var(--paper);
+    margin:0;
+  }
+
+  /* ---------- Barcode divider ---------- */
+  .barcode{
+    height:34px;
+    margin:44px 0 8px;
+    background-image:repeating-linear-gradient(
+      90deg,
+      var(--paper-dim) 0px, var(--paper-dim) 2px,
+      transparent 2px, transparent 5px,
+      var(--paper-dim) 5px, var(--paper-dim) 8px,
+      transparent 8px, transparent 11px,
+      var(--paper-dim) 11px, var(--paper-dim) 13px,
+      transparent 13px, transparent 18px
+    );
+    opacity:0.35;
+  }
+  .barcode-caption{
+    font-family:var(--mono);
+    font-size:11px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--paper-dim);
+    text-align:center;
+    margin:0 0 40px;
+  }
+
+  /* ---------- Section headers ---------- */
+  .section{ margin-bottom:56px; }
+  .section-head{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    gap:16px;
+    margin-bottom:18px;
+    flex-wrap:wrap;
+  }
+  .section-title{
+    font-size:20px;
+    font-weight:700;
+    margin:0;
+    color:var(--paper);
+  }
+  .section-note{
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--paper-dim);
+    margin:0;
+  }
+
+  /* ---------- Bar rows (receipt line items) ---------- */
+  .ledger{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:8px clamp(16px,3vw,28px);
+  }
+  .row{
+    display:grid;
+    grid-template-columns:140px 1fr auto;
+    align-items:center;
+    gap:16px;
+    padding:14px 0;
+    border-bottom:1px dashed var(--line);
+  }
+  .row:last-child{ border-bottom:none; }
+  .row .label{
+    font-family:var(--mono);
+    font-size:13px;
+    color:var(--paper);
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .row .track{
+    height:10px;
+    background:var(--surface-2);
+    border-radius:5px;
+    overflow:hidden;
+  }
+  .row .fill{
+    height:100%;
+    border-radius:5px;
+    background:linear-gradient(90deg, var(--amber-dim), var(--amber));
+    width:0%;
+    transition:width 1s cubic-bezier(.2,.7,.2,1);
+  }
+  .row.teal .fill{ background:linear-gradient(90deg, #1F6E68, var(--teal)); }
+  .row .value{
+    font-family:var(--mono);
+    font-size:13px;
+    font-weight:600;
+    color:var(--paper);
+    text-align:right;
+    min-width:118px;
+  }
+  .row .rank{
+    color:var(--paper-dim);
+    font-size:11px;
+    margin-right:6px;
+  }
+
+  /* ---------- Two-column grid ---------- */
+  .grid-2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+  }
+  @media (max-width:820px){
+    .grid-2{ grid-template-columns:1fr; }
+    .readout-stats{ grid-template-columns:1fr; gap:14px; }
+    .readout-stats div{ border-left:none; border-top:1px dashed var(--line); padding:14px 0 0; }
+    .readout-stats div:first-child{ border-top:none; }
+    .row{ grid-template-columns:100px 1fr auto; }
+  }
+
+  /* ---------- Monthly trend (sparkline bars) ---------- */
+  .trend{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:28px clamp(16px,3vw,28px) 18px;
+  }
+  .trend-bars{
+    display:grid;
+    grid-template-columns:repeat(12, 1fr);
+    align-items:end;
+    gap:8px;
+    height:160px;
+  }
+  .trend-col{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-end;
+    height:100%;
+  }
+  .trend-bar{
+    width:100%;
+    max-width:26px;
+    border-radius:3px 3px 0 0;
+    background:linear-gradient(180deg, var(--teal), #1F6E68);
+    height:0%;
+    transition:height 1s cubic-bezier(.2,.7,.2,1);
+  }
+  .trend-bar.peak{ background:linear-gradient(180deg, var(--amber), var(--amber-dim)); }
+  .trend-bar.low{ background:linear-gradient(180deg, var(--stamp), #7A2323); }
+  .trend-labels{
+    display:grid;
+    grid-template-columns:repeat(12, 1fr);
+    margin-top:10px;
+  }
+  .trend-labels span{
+    text-align:center;
+    font-family:var(--mono);
+    font-size:10px;
+    color:var(--paper-dim);
+  }
+  .legend{
+    display:flex;
+    gap:18px;
+    margin-top:18px;
+    flex-wrap:wrap;
+    font-family:var(--mono);
+    font-size:11px;
+    color:var(--paper-dim);
+  }
+  .legend span{ display:inline-flex; align-items:center; gap:6px; }
+  .legend i{ width:10px; height:10px; border-radius:2px; display:inline-block; }
+
+  /* ---------- Findings ---------- */
+  .findings{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-left:3px solid var(--amber);
+    border-radius:10px;
+    padding:24px clamp(18px,3vw,30px);
+  }
+  .findings ol{ margin:0; padding-left:20px; }
+  .findings li{ margin-bottom:12px; color:var(--paper); }
+  .findings li:last-child{ margin-bottom:0; }
+  .findings strong{ color:var(--amber); }
+
+  /* ---------- Printed reports (matplotlib PNGs) ---------- */
+  .reports{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+    gap:18px;
+  }
+  .report-card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:10px;
+    overflow:hidden;
+  }
+  .report-card img{
+    width:100%;
+    display:block;
+    background:#F2EEE3;
+  }
+  .report-caption{
+    font-family:var(--mono);
+    font-size:11px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--paper-dim);
+    padding:12px 16px;
+    border-top:1px dashed var(--line);
+  }
+
+  footer{
+    max-width:1180px;
+    margin:0 auto;
+    padding:30px 24px 60px;
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--paper-dim);
+    border-top:1px solid var(--line);
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand"><span class="dot"></span> Ecommerce&nbsp;Sales&nbsp;/&nbsp;POS&nbsp;Ledger</div>
+  <time id="clock"></time>
+</div>
+
+<div class="wrap">
+
+  <section class="hero">
+    <p class="eyebrow">FY 2025 &middot; Annual register readout</p>
+    <h1>E-Commerce Sales &amp; Customer Insights Dashboard</h1>
+
+    <div class="readout">
+      <p class="readout-label">Total Revenue</p>
+      <p class="readout-total" id="totalRevenue">₹0</p>
+
+      <div class="readout-stats">
+        <div>
+          <p class="stat-label">Total Orders</p>
+          <p class="stat-value" id="totalOrders">0</p>
+        </div>
+        <div>
+          <p class="stat-label">Total Customers</p>
+          <p class="stat-value" id="totalCustomers">0</p>
+        </div>
+        <div>
+          <p class="stat-label">Avg Order Value</p>
+          <p class="stat-value" id="avgOrder">₹0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="barcode" role="presentation"></div>
+    <p class="barcode-caption">1985 orders scanned &middot; 330 customer accounts &middot; 2025 fiscal year</p>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2 class="section-title">Monthly Revenue Trend</h2>
+      <p class="section-note">JAN &ndash; DEC 2025</p>
+    </div>
+    <div class="trend">
+      <div class="trend-bars" id="trendBars"></div>
+      <div class="trend-labels" id="trendLabels"></div>
+      <div class="legend">
+        <span><i style="background:var(--teal)"></i> monthly revenue</span>
+        <span><i style="background:var(--amber)"></i> peak month</span>
+        <span><i style="background:var(--stamp)"></i> lowest month</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="grid-2">
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Revenue by Category</h2>
+      </div>
+      <div class="ledger" id="categoryLedger"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Revenue by Region</h2>
+      </div>
+      <div class="ledger" id="regionLedger"></div>
+    </section>
+  </div>
+
+  <div class="grid-2">
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Top 10 Products</h2>
+        <p class="section-note">by revenue</p>
+      </div>
+      <div class="ledger" id="productLedger"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Top 10 Customers</h2>
+        <p class="section-note">by total spend</p>
+      </div>
+      <div class="ledger" id="customerLedger"></div>
+    </section>
+  </div>
+
+  <section class="section">
+    <div class="section-head">
+      <h2 class="section-title">Key Findings</h2>
+    </div>
+    <div class="findings" id="findings"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2 class="section-title">Printed Reports</h2>
+      <p class="section-note">matplotlib output &middot; visualizations/</p>
+    </div>
+    <div class="reports">
+      <div class="report-card">
+        <img src="visualizations/category_sales.png" alt="Revenue by category bar chart" loading="lazy">
+        <div class="report-caption">category_sales.png</div>
+      </div>
+      <div class="report-card">
+        <img src="visualizations/monthly_sales.png" alt="Monthly revenue line chart" loading="lazy">
+        <div class="report-caption">monthly_sales.png</div>
+      </div>
+      <div class="report-card">
+        <img src="visualizations/top_products.png" alt="Top 10 products bar chart" loading="lazy">
+        <div class="report-caption">top_products.png</div>
+      </div>
+      <div class="report-card">
+        <img src="visualizations/region_sales.png" alt="Revenue by region bar chart" loading="lazy">
+        <div class="report-caption">region_sales.png</div>
+      </div>
+      <div class="report-card">
+        <img src="visualizations/top_customers.png" alt="Top 10 customers bar chart" loading="lazy">
+        <div class="report-caption">top_customers.png</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <span>E-Commerce Sales and Customer Insights Analysis</span>
+  <span>Data source: data/ecommerce_sales_cleaned.csv</span>
+</footer>
+
+<script>
+// ---- Data (produced by scripts/analysis.py / notebooks/ecommerce_analysis.ipynb) ----
+const DATA = {"kpis": {"total_revenue": 33187683.28, "total_orders": 1985, "total_customers": 330, "avg_order_value": 16719.24}, "category_sales": [{"label": "Appliances", "value": 14943868.95}, {"label": "Electronics", "value": 11028723.32}, {"label": "Home", "value": 5717253.21}, {"label": "Fashion", "value": 1227735.15}, {"label": "Stationery", "value": 270102.65}], "region_sales": [{"label": "South", "value": 9659266.57}, {"label": "West", "value": 7224317.09}, {"label": "North", "value": 6570360.12}, {"label": "East", "value": 6141353.54}, {"label": "Central", "value": 3592385.96}], "top_products": [{"label": "Laptop", "value": 6727110.74}, {"label": "Refrigerator", "value": 5543761.4}, {"label": "Air Conditioner", "value": 4791631.45}, {"label": "Smartphone", "value": 3733691.75}, {"label": "Sofa", "value": 3248397.7}, {"label": "Washing Machine", "value": 3191963.87}, {"label": "Dining Table", "value": 1972678.87}, {"label": "Microwave", "value": 977710.71}, {"label": "Blender", "value": 438801.52}, {"label": "Jacket", "value": 430253.4}], "top_customers": [{"label": "C1358", "value": 688749.84}, {"label": "C1001", "value": 516668.19}, {"label": "C1366", "value": 466960.56}, {"label": "C1197", "value": 465780.31}, {"label": "C1241", "value": 453181.77}, {"label": "C1034", "value": 451652.76}, {"label": "C1249", "value": 449590.74}, {"label": "C1047", "value": 434645.4}, {"label": "C1174", "value": 425816.84}, {"label": "C1247", "value": 397235.19}], "monthly_sales": [{"label": "Jan", "value": 2826703.61}, {"label": "Feb", "value": 3173976.77}, {"label": "Mar", "value": 3136246.67}, {"label": "Apr", "value": 2319593.54}, {"label": "May", "value": 2488578.22}, {"label": "Jun", "value": 3015928.23}, {"label": "Jul", "value": 2952768.75}, {"label": "Aug", "value": 2913403.21}, {"label": "Sep", "value": 2010366.21}, {"label": "Oct", "value": 3280541.84}, {"label": "Nov", "value": 2548457.24}, {"label": "Dec", "value": 2521118.99}]};
+
+function inr(n, opts={}) {
+  return new Intl.NumberFormat('en-IN', {
+    style: 'currency', currency: 'INR', maximumFractionDigits: opts.decimals ?? 0
+  }).format(n);
+}
+
+document.getElementById('totalRevenue').textContent = inr(DATA.kpis.total_revenue);
+document.getElementById('totalOrders').textContent = DATA.kpis.total_orders.toLocaleString('en-IN');
+document.getElementById('totalCustomers').textContent = DATA.kpis.total_customers.toLocaleString('en-IN');
+document.getElementById('avgOrder').textContent = inr(DATA.kpis.avg_order_value, {decimals:2});
+
+function buildLedger(containerId, items, opts={}) {
+  const el = document.getElementById(containerId);
+  const max = Math.max(...items.map(d => d.value));
+  el.innerHTML = items.map((d, i) => `
+    <div class="row ${opts.teal ? 'teal':''}">
+      <div class="label"><span class="rank">${String(i+1).padStart(2,'0')}</span>${d.label}</div>
+      <div class="track"><div class="fill" data-width="${(d.value/max*100).toFixed(1)}"></div></div>
+      <div class="value">${inr(d.value)}</div>
+    </div>
+  `).join('');
+}
+
+buildLedger('categoryLedger', DATA.category_sales);
+buildLedger('regionLedger', DATA.region_sales, {teal:true});
+buildLedger('productLedger', DATA.top_products);
+buildLedger('customerLedger', DATA.top_customers, {teal:true});
+
+// Monthly trend bars
+(function(){
+  const months = DATA.monthly_sales;
+  const max = Math.max(...months.map(d=>d.value));
+  const maxIdx = months.reduce((best,d,i,arr)=> d.value>arr[best].value ? i : best, 0);
+  const minIdx = months.reduce((best,d,i,arr)=> d.value<arr[best].value ? i : best, 0);
+
+  const bars = document.getElementById('trendBars');
+  const labels = document.getElementById('trendLabels');
+
+  bars.innerHTML = months.map((d,i) => `
+    <div class="trend-col" title="${d.label}: ${inr(d.value)}">
+      <div class="trend-bar ${i===maxIdx?'peak':i===minIdx?'low':''}" data-height="${(d.value/max*100).toFixed(1)}"></div>
+    </div>
+  `).join('');
+  labels.innerHTML = months.map(d => `<span>${d.label}</span>`).join('');
+})();
+
+// Findings (derived from the same data driving the charts above)
+(function(){
+  const topCategory = DATA.category_sales[0];
+  const topRegion = DATA.region_sales[0];
+  const topProduct = DATA.top_products[0];
+  const topCustomer = DATA.top_customers[0];
+  const months = DATA.monthly_sales;
+  const peak = months.reduce((a,b)=> b.value>a.value?b:a);
+  const low = months.reduce((a,b)=> b.value<a.value?b:a);
+
+  document.getElementById('findings').innerHTML = `
+    <ol>
+      <li><strong>${topCategory.label}</strong> is the top revenue category at ${inr(topCategory.value)}, driven by high-ticket items like laptops, refrigerators, and air conditioners.</li>
+      <li><strong>${topRegion.label}</strong> is the top-performing region, generating ${inr(topRegion.value)} in revenue.</li>
+      <li><strong>${topProduct.label}</strong> is the single highest-revenue product at ${inr(topProduct.value)}.</li>
+      <li>Revenue peaked in <strong>${peak.label}</strong> (${inr(peak.value)}) and dipped lowest in <strong>${low.label}</strong> (${inr(low.value)}) &mdash; useful for planning inventory and campaigns.</li>
+      <li>Top customer <strong>${topCustomer.label}</strong> alone contributed ${inr(topCustomer.value)}, underscoring the value of a retention strategy for repeat buyers.</li>
+    </ol>
+  `;
+})();
+
+// Animate bars in after paint
+requestAnimationFrame(() => {
+  setTimeout(() => {
+    document.querySelectorAll('.fill').forEach(el => el.style.width = el.dataset.width + '%');
+    document.querySelectorAll('.trend-bar').forEach(el => el.style.height = el.dataset.height + '%');
+  }, 80);
+});
+
+// Live clock in the topbar (register-style timestamp)
+function tick(){
+  const now = new Date();
+  document.getElementById('clock').textContent = now.toLocaleString('en-IN', {
+    day:'2-digit', month:'short', year:'numeric', hour:'2-digit', minute:'2-digit'
+  });
+}
+tick();
+setInterval(tick, 30000);
+</script>
+
+</body>
+</html>

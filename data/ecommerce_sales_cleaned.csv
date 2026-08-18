@@ -1,0 +1,1986 @@
+Order ID,Customer ID,Date,Product,Category,Quantity,Price,Region,Revenue,Month,Month_Name
+1758,C1176,2025-03-16,Sofa,Home,2.0,23928.13,East,47856.26,3,Mar
+1508,C1033,2025-04-17,Handbag,Fashion,1.0,2168.1,East,2168.1,4,Apr
+1207,C1324,2025-01-21,Refrigerator,Appliances,1.0,43810.12,North,43810.12,1,Jan
+2802,C1069,2025-10-04,Refrigerator,Appliances,3.0,44074.87,West,132224.61000000002,10,Oct
+1620,C1302,2025-05-09,Keyboard,Electronics,1.0,1444.16,South,1444.16,5,May
+2201,C1050,2025-01-19,Refrigerator,Appliances,1.0,41342.9,West,41342.9,1,Jan
+2048,C1088,2025-01-12,Jeans,Fashion,1.0,1736.33,South,1736.33,1,Jan
+1859,C1264,2025-05-19,Dining Table,Home,1.0,17963.23,North,17963.23,5,May
+2468,C1277,2025-12-22,Notebook Set,Stationery,1.0,266.27,Central,266.27,12,Dec
+2456,C1197,2025-03-15,Dining Table,Home,2.0,16279.15,East,32558.3,3,Mar
+2635,C1221,2025-07-01,Keyboard,Electronics,1.0,1509.64,South,1509.64,7,Jul
+2733,C1217,2025-07-01,Notebook Set,Stationery,1.0,238.27,East,238.27,7,Jul
+2626,C1249,2025-11-03,Air Conditioner,Appliances,1.0,32899.11,Central,32899.11,11,Nov
+1736,C1230,2025-11-23,Bedsheet,Home,3.0,1107.25,North,3321.75,11,Nov
+2921,C1064,2025-03-26,Notebook Set,Stationery,1.0,239.17,West,239.17,3,Mar
+2448,C1232,2025-02-27,Curtains,Home,2.0,1438.53,West,2877.06,2,Feb
+1340,C1020,2025-05-05,Keyboard,Electronics,2.0,1613.17,East,3226.34,5,May
+2016,C1191,2025-08-21,Shoes,Fashion,1.0,2299.57,North,2299.57,8,Aug
+2688,C1395,2025-01-07,Microwave,Appliances,1.0,7804.75,North,7804.75,1,Jan
+1173,C1261,2025-07-30,Washing Machine,Appliances,1.0,26105.37,South,26105.37,7,Jul
+2715,C1211,2025-01-29,Smartphone,Electronics,2.0,33102.48,East,66204.96,1,Jan
+1263,C1330,2025-08-08,Shoes,Fashion,1.0,2382.52,West,2382.52,8,Aug
+2076,C1395,2025-08-18,Refrigerator,Appliances,1.0,40781.42,Central,40781.42,8,Aug
+2761,C1318,2025-08-09,Refrigerator,Appliances,1.0,43928.7,East,43928.7,8,Aug
+1003,C1389,2025-03-10,Air Conditioner,Appliances,1.0,35514.07,South,35514.07,3,Mar
+1675,C1116,2025-11-02,Sofa,Home,2.0,25280.95,South,50561.9,11,Nov
+2903,C1157,2025-01-24,Air Conditioner,Appliances,1.0,32765.73,South,32765.73,1,Jan
+1501,C1041,2025-09-28,Notebook Set,Stationery,1.0,270.73,West,270.73,9,Sep
+1471,C1245,2025-12-23,Air Conditioner,Appliances,1.0,35925.12,North,35925.12,12,Dec
+1717,C1087,2025-07-08,Keyboard,Electronics,1.0,1515.71,East,1515.71,7,Jul
+2187,C1381,2025-05-10,Handbag,Fashion,1.0,2404.94,North,2404.94,5,May
+1218,C1249,2025-02-18,Laptop,Electronics,1.0,54163.39,West,54163.39,2,Feb
+1780,C1367,2025-12-03,Refrigerator,Appliances,1.0,45738.2,East,45738.2,12,Dec
+1718,C1140,2025-10-26,Washing Machine,Appliances,1.0,26854.62,East,26854.62,10,Oct
+2676,C1062,2025-11-30,Blender,Appliances,1.0,3269.83,North,3269.83,11,Nov
+2310,C1106,2025-03-08,Smartphone,Electronics,4.0,31493.74,West,125974.96,3,Mar
+2413,C1146,2025-01-21,Refrigerator,Appliances,2.0,40976.94,North,81953.88,1,Jan
+2086,C1226,2025-08-23,Bedsheet,Home,2.0,1215.04,South,2430.08,8,Aug
+1329,C1070,2025-09-04,Jacket,Fashion,5.0,3299.38,South,16496.9,9,Sep
+2843,C1272,2025-01-14,Curtains,Home,3.0,1394.09,South,4182.2699999999995,1,Jan
+1359,C1191,2025-03-25,Refrigerator,Appliances,1.0,38575.19,Central,38575.19,3,Mar
+1420,C1247,2025-10-19,Smartphone,Electronics,3.0,31326.3,West,93978.9,10,Oct
+2666,C1367,2025-08-01,Mouse,Electronics,1.0,826.37,Central,826.37,8,Aug
+2105,C1070,2025-11-23,Sofa,Home,1.0,22639.21,East,22639.21,11,Nov
+1896,C1279,2025-07-14,Keyboard,Electronics,1.0,1631.66,West,1631.66,7,Jul
+1956,C1258,2025-10-08,Mouse,Electronics,1.0,806.27,West,806.27,10,Oct
+2241,C1170,2025-11-28,Curtains,Home,2.0,1397.54,West,2795.08,11,Nov
+1464,C1176,2025-06-17,Pen Pack,Stationery,2.0,145.87,South,291.74,6,Jun
+1109,C1282,2025-10-18,Sofa,Home,1.0,25491.43,West,25491.43,10,Oct
+2226,C1191,2025-08-17,Sofa,Home,1.0,26680.59,West,26680.59,8,Aug
+1644,C1043,2025-07-20,Shoes,Fashion,2.0,2501.21,South,5002.42,7,Jul
+1702,C1315,2025-10-25,Sofa,Home,1.0,23481.23,East,23481.23,10,Oct
+2823,C1313,2025-08-01,Bedsheet,Home,1.0,1179.78,South,1179.78,8,Aug
+1557,C1318,2025-12-17,Handbag,Fashion,1.0,1982.52,North,1982.52,12,Dec
+1128,C1359,2025-07-18,Sofa,Home,5.0,27018.62,Central,135093.1,7,Jul
+1397,C1001,2025-05-07,Shoes,Fashion,1.0,2634.46,West,2634.46,5,May
+1913,C1249,2025-07-10,Washing Machine,Appliances,1.0,30510.87,East,30510.87,7,Jul
+1729,C1229,2025-07-04,Dining Table,Home,1.0,19567.36,North,19567.36,7,Jul
+1661,C1001,2025-03-04,Curtains,Home,3.0,1431.45,North,4294.35,3,Mar
+2923,C1252,2025-05-10,Laptop,Electronics,3.0,50793.6,East,152380.8,5,May
+2740,C1172,2025-11-10,Keyboard,Electronics,1.0,1459.57,South,1459.57,11,Nov
+2003,C1324,2025-11-01,Notebook Set,Stationery,1.0,242.24,West,242.24,11,Nov
+1730,C1104,2025-06-28,Lamp,Home,1.0,839.63,East,839.63,6,Jun
+2074,C1320,2025-10-20,Shoes,Fashion,1.0,2433.28,West,2433.28,10,Oct
+1667,C1140,2025-12-22,Smartphone,Electronics,1.0,31414.12,East,31414.12,12,Dec
+2322,C1170,2025-05-01,Keyboard,Electronics,1.0,1606.68,North,1606.68,5,May
+2335,C1390,2025-06-18,Bedsheet,Home,1.0,1286.65,West,1286.65,6,Jun
+2585,C1396,2025-12-09,Air Conditioner,Appliances,1.0,33446.34,North,33446.34,12,Dec
+2165,C1170,2025-02-22,Lamp,Home,3.0,957.23,South,2871.69,2,Feb
+2897,C1239,2025-12-08,Air Conditioner,Appliances,1.0,38236.04,East,38236.04,12,Dec
+1658,C1352,2025-11-27,Dining Table,Home,3.0,16329.35,South,48988.05,11,Nov
+2481,C1278,2025-06-17,Jacket,Fashion,1.0,2921.3,South,2921.3,6,Jun
+1886,C1088,2025-03-15,Jacket,Fashion,3.0,3369.8,North,10109.400000000001,3,Mar
+2938,C1052,2025-08-30,Air Conditioner,Appliances,1.0,32426.31,Central,32426.31,8,Aug
+1998,C1085,2025-03-09,Jacket,Fashion,5.0,3099.02,South,15495.1,3,Mar
+2021,C1248,2025-10-20,Refrigerator,Appliances,1.0,38643.84,South,38643.84,10,Oct
+2308,C1241,2025-03-15,Laptop,Electronics,1.0,54968.84,East,54968.84,3,Mar
+2034,C1199,2025-01-13,Mouse,Electronics,1.0,823.72,North,823.72,1,Jan
+2387,C1209,2025-02-04,Backpack,Stationery,2.0,1281.06,West,2562.12,2,Feb
+1111,C1039,2025-11-07,Microwave,Appliances,4.0,7418.91,East,29675.64,11,Nov
+1769,C1358,2025-04-27,Blender,Appliances,1.0,3373.82,North,3373.82,4,Apr
+1242,C1034,2025-05-21,Dining Table,Home,1.0,19676.96,Central,19676.96,5,May
+2369,C1060,2025-09-11,T-Shirt,Fashion,1.0,559.74,South,559.74,9,Sep
+2257,C1255,2025-06-18,Jeans,Fashion,1.0,1806.62,South,1806.62,6,Jun
+1472,C1214,2025-03-29,Washing Machine,Appliances,3.0,27267.97,North,81803.91,3,Mar
+1197,C1373,2025-02-22,Laptop,Electronics,1.0,51872.43,East,51872.43,2,Feb
+2861,C1035,2025-01-26,Lamp,Home,3.0,894.95,South,2684.8500000000004,1,Jan
+1639,C1247,2025-04-10,Sofa,Home,1.0,22720.2,West,22720.2,4,Apr
+1579,C1303,2025-12-26,Shoes,Fashion,1.0,2307.22,North,2307.22,12,Dec
+1654,C1203,2025-08-25,Backpack,Stationery,1.0,1376.81,East,1376.81,8,Aug
+2895,C1378,2025-08-04,Headphones,Electronics,1.0,2444.77,North,2444.77,8,Aug
+1954,C1192,2025-07-22,Air Conditioner,Appliances,5.0,36079.54,West,180397.7,7,Jul
+2414,C1115,2025-09-20,Curtains,Home,1.0,1593.57,Central,1593.57,9,Sep
+2095,C1193,2025-04-28,Microwave,Appliances,2.0,7260.11,South,14520.22,4,Apr
+1591,C1288,2025-02-08,Lamp,Home,1.0,926.05,Central,926.05,2,Feb
+1595,C1154,2025-09-12,Dining Table,Home,2.0,18204.43,South,36408.86,9,Sep
+2645,C1139,2025-11-22,Keyboard,Electronics,1.0,1543.4,West,1543.4,11,Nov
+1299,C1182,2025-08-16,Bedsheet,Home,1.0,1144.35,North,1144.35,8,Aug
+1038,C1013,2025-01-22,Headphones,Electronics,1.0,2422.54,North,2422.54,1,Jan
+2890,C1134,2025-08-19,Microwave,Appliances,1.0,7713.63,South,7713.63,8,Aug
+1378,C1158,2025-11-01,Blender,Appliances,5.0,3691.48,East,18457.4,11,Nov
+2432,C1313,2025-09-22,Pen Pack,Stationery,1.0,136.91,West,136.91,9,Sep
+2189,C1212,2025-05-27,Shoes,Fashion,1.0,2717.58,South,2717.58,5,May
+1141,C1336,2025-07-07,Notebook Set,Stationery,1.0,259.01,North,259.01,7,Jul
+1059,C1142,2025-11-30,Microwave,Appliances,2.0,8561.16,Central,17122.32,11,Nov
+2503,C1359,2025-03-10,Sofa,Home,1.0,26063.01,North,26063.01,3,Mar
+2449,C1069,2025-08-15,Bedsheet,Home,1.0,1295.47,East,1295.47,8,Aug
+2427,C1390,2025-01-14,Keyboard,Electronics,2.0,1572.69,North,3145.38,1,Jan
+2091,C1154,2025-09-30,Shoes,Fashion,1.0,2431.43,West,2431.43,9,Sep
+1439,C1220,2025-02-15,Curtains,Home,3.0,1456.28,North,4368.84,2,Feb
+2117,C1249,2025-02-03,Laptop,Electronics,1.0,50199.62,North,50199.62,2,Feb
+2331,C1399,2025-06-27,Headphones,Electronics,1.0,2402.29,East,2402.29,6,Jun
+1863,C1197,2025-05-25,Dining Table,Home,1.0,19267.96,East,19267.96,5,May
+1035,C1087,2025-09-06,Sofa,Home,1.0,23700.73,South,23700.73,9,Sep
+1603,C1257,2025-07-21,Washing Machine,Appliances,3.0,28644.72,West,85934.16,7,Jul
+1493,C1376,2025-04-18,Air Conditioner,Appliances,1.0,33581.04,South,33581.04,4,Apr
+2564,C1015,2025-09-02,Backpack,Stationery,2.0,1341.88,North,2683.76,9,Sep
+2099,C1399,2025-02-24,Jeans,Fashion,1.0,1806.55,West,1806.55,2,Feb
+1518,C1388,2025-11-10,Keyboard,Electronics,1.0,1539.66,Central,1539.66,11,Nov
+2170,C1197,2025-05-12,Refrigerator,Appliances,1.0,37892.51,East,37892.51,5,May
+1260,C1015,2025-06-01,Backpack,Stationery,1.0,1460.57,North,1460.57,6,Jun
+2135,C1230,2025-07-12,Jeans,Fashion,1.0,1972.53,East,1972.53,7,Jul
+2495,C1217,2025-10-27,Blender,Appliances,1.0,3824.84,South,3824.84,10,Oct
+1689,C1000,2025-04-14,Blender,Appliances,1.0,3302.52,North,3302.52,4,Apr
+2171,C1276,2025-07-13,Bedsheet,Home,1.0,1080.92,North,1080.92,7,Jul
+2996,C1102,2025-08-30,Curtains,Home,2.0,1403.55,East,2807.1,8,Aug
+2711,C1292,2025-06-25,Mouse,Electronics,2.0,810.02,West,1620.04,6,Jun
+1411,C1045,2025-06-11,Laptop,Electronics,1.0,50929.23,South,50929.23,6,Jun
+2023,C1101,2025-10-26,Pen Pack,Stationery,1.0,136.25,South,136.25,10,Oct
+1008,C1214,2025-11-17,T-Shirt,Fashion,1.0,658.4,West,658.4,11,Nov
+2152,C1256,2025-09-23,Jacket,Fashion,1.0,3460.39,South,3460.39,9,Sep
+1700,C1273,2025-10-02,Jacket,Fashion,1.0,3394.62,West,3394.62,10,Oct
+2125,C1278,2025-11-07,Dining Table,Home,2.0,16436.87,North,32873.74,11,Nov
+1354,C1221,2025-07-11,Jeans,Fashion,1.0,1826.92,West,1826.92,7,Jul
+1021,C1383,2025-01-10,Washing Machine,Appliances,1.0,29264.03,Central,29264.03,1,Jan
+2042,C1120,2025-05-31,Mouse,Electronics,2.0,745.74,West,1491.48,5,May
+2343,C1248,2025-09-19,Headphones,Electronics,1.0,2399.51,South,2399.51,9,Sep
+2050,C1116,2025-09-16,Smartphone,Electronics,1.0,29290.38,South,29290.38,9,Sep
+1205,C1217,2025-06-02,T-Shirt,Fashion,2.0,649.71,South,1299.42,6,Jun
+2731,C1195,2025-08-03,Headphones,Electronics,1.0,2623.13,East,2623.13,8,Aug
+2718,C1165,2025-07-25,Keyboard,Electronics,1.0,1428.77,North,1428.77,7,Jul
+2589,C1228,2025-12-15,Keyboard,Electronics,1.0,1528.94,South,1528.94,12,Dec
+2719,C1174,2025-12-05,Laptop,Electronics,2.0,57268.56,East,114537.12,12,Dec
+1526,C1026,2025-06-01,Pen Pack,Stationery,1.0,143.03,East,143.03,6,Jun
+2893,C1087,2025-04-08,Laptop,Electronics,1.0,59523.82,South,59523.82,4,Apr
+2557,C1197,2025-04-13,Washing Machine,Appliances,1.0,27958.98,Central,27958.98,4,Apr
+2216,C1279,2025-05-13,Lamp,Home,1.0,868.63,South,868.63,5,May
+1821,C1273,2025-11-13,Backpack,Stationery,3.0,1369.82,East,4109.46,11,Nov
+2885,C1238,2025-07-05,Refrigerator,Appliances,4.0,38790.02,Central,155160.08,7,Jul
+2267,C1022,2025-09-22,Curtains,Home,3.0,1644.91,South,4934.7300000000005,9,Sep
+1186,C1107,2025-06-24,Pen Pack,Stationery,1.0,140.03,East,140.03,6,Jun
+1453,C1039,2025-12-12,Mouse,Electronics,1.0,729.23,South,729.23,12,Dec
+2505,C1200,2025-01-26,Backpack,Stationery,1.0,1303.89,South,1303.89,1,Jan
+1528,C1273,2025-05-21,Laptop,Electronics,1.0,51740.34,West,51740.34,5,May
+1230,C1378,2025-04-28,Bedsheet,Home,4.0,1108.76,Central,4435.04,4,Apr
+1480,C1051,2025-07-23,Blender,Appliances,1.0,3710.0,South,3710.0,7,Jul
+2370,C1316,2025-11-28,Headphones,Electronics,1.0,2743.17,South,2743.17,11,Nov
+1364,C1199,2025-03-03,Bedsheet,Home,3.0,1175.85,East,3527.5499999999997,3,Mar
+2811,C1367,2025-03-05,Microwave,Appliances,1.0,7869.51,West,7869.51,3,Mar
+1342,C1114,2025-11-21,Lamp,Home,1.0,964.03,South,964.03,11,Nov
+2750,C1279,2025-08-26,Headphones,Electronics,1.0,2747.76,North,2747.76,8,Aug
+1052,C1399,2025-01-04,T-Shirt,Fashion,4.0,587.74,North,2350.96,1,Jan
+1037,C1173,2025-03-02,Mouse,Electronics,4.0,802.44,North,3209.76,3,Mar
+1375,C1067,2025-09-02,Refrigerator,Appliances,1.0,40430.93,South,40430.93,9,Sep
+2277,C1011,2025-05-19,Lamp,Home,2.0,889.53,South,1779.06,5,May
+2063,C1295,2025-07-07,Curtains,Home,2.0,1390.82,Central,2781.64,7,Jul
+1870,C1142,2025-12-09,Shoes,Fashion,1.0,2303.31,West,2303.31,12,Dec
+2275,C1142,2025-03-02,Refrigerator,Appliances,1.0,43170.85,West,43170.85,3,Mar
+2644,C1091,2025-11-30,Shoes,Fashion,1.0,2510.94,West,2510.94,11,Nov
+2122,C1390,2025-08-20,Curtains,Home,1.0,1627.4,East,1627.4,8,Aug
+1745,C1183,2025-02-04,Curtains,Home,2.0,1454.98,South,2909.96,2,Feb
+2853,C1352,2025-05-29,Backpack,Stationery,1.0,1508.19,East,1508.19,5,May
+2314,C1359,2025-06-22,Laptop,Electronics,2.0,59734.93,North,119469.86,6,Jun
+1856,C1280,2025-09-14,Microwave,Appliances,2.0,8467.03,East,16934.06,9,Sep
+1957,C1242,2025-03-10,Washing Machine,Appliances,1.0,25743.3,West,25743.3,3,Mar
+1621,C1284,2025-04-26,Mouse,Electronics,1.0,774.74,North,774.74,4,Apr
+2492,C1364,2025-02-25,Microwave,Appliances,1.0,8311.71,West,8311.71,2,Feb
+2169,C1011,2025-06-10,Pen Pack,Stationery,1.0,145.12,West,145.12,6,Jun
+2632,C1034,2025-08-15,Refrigerator,Appliances,3.0,43686.87,East,131060.61000000002,8,Aug
+1147,C1305,2025-07-12,Keyboard,Electronics,2.0,1440.29,North,2880.58,7,Jul
+1427,C1053,2025-07-06,Dining Table,Home,1.0,16651.98,South,16651.98,7,Jul
+2649,C1318,2025-06-08,Blender,Appliances,1.0,3211.94,South,3211.94,6,Jun
+1285,C1046,2025-01-24,Backpack,Stationery,1.0,1456.82,East,1456.82,1,Jan
+1830,C1247,2025-12-10,Sofa,Home,1.0,22935.36,North,22935.36,12,Dec
+1705,C1325,2025-08-18,T-Shirt,Fashion,1.0,602.79,East,602.79,8,Aug
+2944,C1104,2025-05-12,Bedsheet,Home,1.0,1210.5,North,1210.5,5,May
+2814,C1267,2025-08-20,Jeans,Fashion,1.0,1813.89,South,1813.89,8,Aug
+1398,C1273,2025-09-17,Shoes,Fashion,2.0,2449.55,South,4899.1,9,Sep
+1312,C1230,2025-02-13,Smartphone,Electronics,1.0,29217.31,East,29217.31,2,Feb
+1373,C1047,2025-12-10,Microwave,Appliances,1.0,7424.88,East,7424.88,12,Dec
+2966,C1353,2025-03-24,Shoes,Fashion,1.0,2713.35,West,2713.35,3,Mar
+2320,C1121,2025-08-21,Laptop,Electronics,1.0,50173.38,North,50173.38,8,Aug
+2443,C1053,2025-08-29,Refrigerator,Appliances,1.0,40614.07,South,40614.07,8,Aug
+2491,C1271,2025-03-21,Lamp,Home,1.0,987.29,South,987.29,3,Mar
+1432,C1094,2025-05-04,Smartphone,Electronics,1.0,32661.07,South,32661.07,5,May
+1982,C1139,2025-03-06,Backpack,Stationery,1.0,1289.3,North,1289.3,3,Mar
+1659,C1002,2025-09-19,Mouse,Electronics,1.0,724.58,West,724.58,9,Sep
+2133,C1366,2025-04-13,T-Shirt,Fashion,1.0,541.09,West,541.09,4,Apr
+1719,C1366,2025-12-21,Refrigerator,Appliances,2.0,39245.52,North,78491.04,12,Dec
+1376,C1364,2025-03-28,Headphones,Electronics,1.0,2727.96,South,2727.96,3,Mar
+2596,C1303,2025-09-26,Lamp,Home,1.0,892.49,North,892.49,9,Sep
+1142,C1358,2025-06-09,Washing Machine,Appliances,1.0,30122.8,South,30122.8,6,Jun
+1393,C1378,2025-10-25,Pen Pack,Stationery,1.0,156.68,East,156.68,10,Oct
+1611,C1245,2025-02-07,T-Shirt,Fashion,1.0,621.42,Central,621.42,2,Feb
+2857,C1314,2025-11-20,Air Conditioner,Appliances,1.0,38152.4,Central,38152.4,11,Nov
+1362,C1247,2025-01-02,Mouse,Electronics,1.0,835.84,East,835.84,1,Jan
+2124,C1080,2025-06-20,Shoes,Fashion,1.0,2384.25,South,2384.25,6,Jun
+2012,C1085,2025-06-25,Blender,Appliances,1.0,3641.46,South,3641.46,6,Jun
+2528,C1227,2025-10-20,Jacket,Fashion,1.0,3223.16,Central,3223.16,10,Oct
+1883,C1186,2025-01-09,Headphones,Electronics,1.0,2400.9,East,2400.9,1,Jan
+1807,C1223,2025-07-03,Jacket,Fashion,1.0,2884.47,West,2884.47,7,Jul
+1798,C1140,2025-07-04,Jacket,Fashion,1.0,3245.29,North,3245.29,7,Jul
+1756,C1174,2025-03-18,Notebook Set,Stationery,1.0,261.75,South,261.75,3,Mar
+2386,C1087,2025-11-14,Sofa,Home,1.0,27224.84,North,27224.84,11,Nov
+2488,C1053,2025-02-01,Pen Pack,Stationery,1.0,152.63,Central,152.63,2,Feb
+1413,C1390,2025-11-12,Headphones,Electronics,1.0,2308.01,East,2308.01,11,Nov
+2636,C1207,2025-10-24,Sofa,Home,1.0,26951.51,North,26951.51,10,Oct
+2884,C1259,2025-10-17,Keyboard,Electronics,1.0,1502.97,North,1502.97,10,Oct
+1180,C1053,2025-10-25,Shoes,Fashion,1.0,2452.66,South,2452.66,10,Oct
+1994,C1048,2025-01-20,Bedsheet,Home,3.0,1219.1,West,3657.2999999999997,1,Jan
+1442,C1054,2025-06-05,Sofa,Home,2.0,26465.71,East,52931.42,6,Jun
+1641,C1390,2025-11-10,Mouse,Electronics,1.0,776.78,East,776.78,11,Nov
+1796,C1345,2025-05-10,Microwave,Appliances,1.0,7419.78,Central,7419.78,5,May
+2333,C1321,2025-12-11,Lamp,Home,1.0,866.37,West,866.37,12,Dec
+2121,C1033,2025-09-24,Microwave,Appliances,1.0,8426.16,East,8426.16,9,Sep
+1361,C1150,2025-02-20,Sofa,Home,1.0,25493.46,Central,25493.46,2,Feb
+1279,C1147,2025-08-22,Bedsheet,Home,1.0,1209.29,West,1209.29,8,Aug
+2782,C1154,2025-05-12,Keyboard,Electronics,2.0,1577.85,East,3155.7,5,May
+2597,C1305,2025-05-18,T-Shirt,Fashion,1.0,637.55,South,637.55,5,May
+2207,C1134,2025-03-29,Bedsheet,Home,1.0,1202.78,Central,1202.78,3,Mar
+1072,C1327,2025-01-23,Handbag,Fashion,1.0,2130.71,South,2130.71,1,Jan
+1238,C1324,2025-05-10,Curtains,Home,1.0,1470.89,South,1470.89,5,May
+2264,C1324,2025-06-04,Blender,Appliances,1.0,3233.83,West,3233.83,6,Jun
+2147,C1127,2025-10-20,Backpack,Stationery,1.0,1284.29,North,1284.29,10,Oct
+2180,C1207,2025-12-09,Keyboard,Electronics,1.0,1432.32,Central,1432.32,12,Dec
+2990,C1154,2025-09-02,Notebook Set,Stationery,1.0,256.71,West,256.71,9,Sep
+2587,C1247,2025-07-20,Backpack,Stationery,1.0,1479.79,East,1479.79,7,Jul
+2634,C1134,2025-04-19,Mouse,Electronics,2.0,865.73,East,1731.46,4,Apr
+1201,C1134,2025-11-06,Bedsheet,Home,1.0,1276.28,East,1276.28,11,Nov
+1572,C1033,2025-05-24,Microwave,Appliances,2.0,8170.96,West,16341.92,5,May
+2191,C1051,2025-09-04,Jacket,Fashion,2.0,3091.83,South,6183.66,9,Sep
+2119,C1279,2025-05-08,T-Shirt,Fashion,5.0,622.22,West,3111.1000000000004,5,May
+2675,C1399,2025-10-31,Blender,Appliances,2.0,3357.44,North,6714.88,10,Oct
+2953,C1009,2025-01-23,Bedsheet,Home,1.0,1179.47,South,1179.47,1,Jan
+2584,C1132,2025-03-27,Backpack,Stationery,2.0,1344.97,West,2689.94,3,Mar
+2962,C1104,2025-11-04,Keyboard,Electronics,1.0,1572.04,South,1572.04,11,Nov
+1861,C1261,2025-08-24,Pen Pack,Stationery,2.0,157.5,South,315.0,8,Aug
+2929,C1141,2025-03-11,Lamp,Home,1.0,935.86,East,935.86,3,Mar
+2791,C1054,2025-12-11,Bedsheet,Home,2.0,1125.05,West,2250.1,12,Dec
+1529,C1252,2025-09-02,Blender,Appliances,1.0,3811.58,North,3811.58,9,Sep
+1117,C1025,2025-09-30,Mouse,Electronics,2.0,771.06,East,1542.12,9,Sep
+2232,C1187,2025-10-10,Curtains,Home,1.0,1360.29,Central,1360.29,10,Oct
+1455,C1103,2025-11-11,Bedsheet,Home,1.0,1313.85,South,1313.85,11,Nov
+2668,C1002,2025-07-30,Microwave,Appliances,1.0,7406.46,West,7406.46,7,Jul
+2900,C1305,2025-07-19,Sofa,Home,2.0,25359.35,South,50718.7,7,Jul
+1005,C1379,2025-06-12,Jeans,Fashion,1.0,1978.54,West,1978.54,6,Jun
+1300,C1030,2025-01-07,Sofa,Home,1.0,23196.23,North,23196.23,1,Jan
+1047,C1313,2025-02-03,Bedsheet,Home,1.0,1195.1,East,1195.1,2,Feb
+1326,C1178,2025-11-10,Smartphone,Electronics,1.0,31026.83,East,31026.83,11,Nov
+2771,C1367,2025-06-28,Refrigerator,Appliances,1.0,41497.25,South,41497.25,6,Jun
+1904,C1305,2025-07-04,Microwave,Appliances,2.0,7234.95,North,14469.9,7,Jul
+2741,C1024,2025-01-27,Refrigerator,Appliances,1.0,44254.56,North,44254.56,1,Jan
+2380,C1238,2025-04-17,Backpack,Stationery,1.0,1324.78,South,1324.78,4,Apr
+1451,C1198,2025-09-05,Bedsheet,Home,3.0,1080.11,Central,3240.33,9,Sep
+2607,C1378,2025-06-14,Jacket,Fashion,1.0,3428.9,North,3428.9,6,Jun
+1502,C1214,2025-02-10,Washing Machine,Appliances,1.0,28500.94,South,28500.94,2,Feb
+2389,C1091,2025-07-12,Backpack,Stationery,1.0,1472.52,Central,1472.52,7,Jul
+2454,C1375,2025-06-03,Refrigerator,Appliances,1.0,39515.6,North,39515.6,6,Jun
+2166,C1094,2025-05-30,Bedsheet,Home,1.0,1103.65,North,1103.65,5,May
+1195,C1261,2025-04-24,Backpack,Stationery,1.0,1524.49,South,1524.49,4,Apr
+1507,C1226,2025-04-01,Lamp,Home,1.0,881.54,East,881.54,4,Apr
+2160,C1107,2025-03-16,Smartphone,Electronics,1.0,32176.51,West,32176.51,3,Mar
+2498,C1178,2025-11-23,Keyboard,Electronics,2.0,1566.18,West,3132.36,11,Nov
+1934,C1173,2025-10-04,Handbag,Fashion,1.0,1983.25,South,1983.25,10,Oct
+1351,C1242,2025-05-16,T-Shirt,Fashion,1.0,642.5,North,642.5,5,May
+1597,C1113,2025-10-03,Bedsheet,Home,1.0,1229.63,South,1229.63,10,Oct
+2790,C1363,2025-08-17,Bedsheet,Home,3.0,1190.45,East,3571.3500000000004,8,Aug
+1387,C1041,2025-09-07,Air Conditioner,Appliances,1.0,37544.83,South,37544.83,9,Sep
+1862,C1381,2025-10-21,Backpack,Stationery,1.0,1400.66,North,1400.66,10,Oct
+1341,C1363,2025-06-07,Backpack,Stationery,2.0,1408.77,South,2817.54,6,Jun
+1624,C1140,2025-05-29,Curtains,Home,1.0,1354.55,West,1354.55,5,May
+2576,C1384,2025-03-25,Smartphone,Electronics,2.0,34640.54,South,69281.08,3,Mar
+1755,C1196,2025-05-17,Blender,Appliances,1.0,3544.73,West,3544.73,5,May
+1110,C1315,2025-01-12,Dining Table,Home,1.0,19683.72,South,19683.72,1,Jan
+2535,C1002,2025-11-02,Bedsheet,Home,2.0,1316.93,East,2633.86,11,Nov
+1962,C1187,2025-06-04,Backpack,Stationery,2.0,1398.31,West,2796.62,6,Jun
+1738,C1121,2025-06-03,Refrigerator,Appliances,1.0,39227.05,West,39227.05,6,Jun
+2976,C1305,2025-12-18,Shoes,Fashion,2.0,2633.75,East,5267.5,12,Dec
+2330,C1364,2025-05-16,Refrigerator,Appliances,2.0,45250.31,North,90500.62,5,May
+2689,C1012,2025-03-18,Mouse,Electronics,1.0,745.65,North,745.65,3,Mar
+2247,C1113,2025-12-19,Mouse,Electronics,2.0,820.18,South,1640.36,12,Dec
+1096,C1228,2025-12-08,Smartphone,Electronics,1.0,34310.84,West,34310.84,12,Dec
+2496,C1185,2025-08-06,Bedsheet,Home,2.0,1297.88,East,2595.76,8,Aug
+2583,C1270,2025-07-07,Laptop,Electronics,1.0,52947.06,North,52947.06,7,Jul
+1020,C1173,2025-02-15,Bedsheet,Home,1.0,1244.34,North,1244.34,2,Feb
+2511,C1174,2025-08-22,Lamp,Home,1.0,988.71,East,988.71,8,Aug
+2035,C1247,2025-10-05,Washing Machine,Appliances,2.0,28801.14,South,57602.28,10,Oct
+2199,C1047,2025-09-10,Microwave,Appliances,1.0,7439.04,East,7439.04,9,Sep
+1309,C1314,2025-01-20,Microwave,Appliances,1.0,7522.18,East,7522.18,1,Jan
+2284,C1191,2025-10-10,Pen Pack,Stationery,2.0,155.27,South,310.54,10,Oct
+1664,C1035,2025-06-29,Blender,Appliances,1.0,3382.4,South,3382.4,6,Jun
+1416,C1047,2025-04-11,Washing Machine,Appliances,5.0,28752.3,South,143761.5,4,Apr
+1368,C1134,2025-04-28,Blender,Appliances,1.0,3158.62,West,3158.62,4,Apr
+2406,C1133,2025-07-15,Jacket,Fashion,1.0,3495.12,South,3495.12,7,Jul
+1223,C1240,2025-08-17,Jeans,Fashion,1.0,1898.14,West,1898.14,8,Aug
+1877,C1011,2025-01-05,Jacket,Fashion,2.0,3140.11,North,6280.22,1,Jan
+1716,C1139,2025-01-04,Laptop,Electronics,1.0,51287.92,West,51287.92,1,Jan
+2507,C1007,2025-02-11,Microwave,Appliances,1.0,7850.57,South,7850.57,2,Feb
+1701,C1248,2025-02-21,Bedsheet,Home,2.0,1241.69,South,2483.38,2,Feb
+1112,C1036,2025-05-29,Blender,Appliances,2.0,3761.06,West,7522.12,5,May
+1352,C1048,2025-11-14,Jeans,Fashion,1.0,1908.93,South,1908.93,11,Nov
+2829,C1115,2025-11-17,Bedsheet,Home,1.0,1243.23,Central,1243.23,11,Nov
+1331,C1011,2025-02-08,Notebook Set,Stationery,2.0,245.42,West,490.84,2,Feb
+1314,C1185,2025-10-24,Sofa,Home,1.0,23518.83,East,23518.83,10,Oct
+1288,C1061,2025-11-15,Backpack,Stationery,1.0,1465.94,South,1465.94,11,Nov
+2922,C1020,2025-06-26,Notebook Set,Stationery,2.0,273.84,West,547.68,6,Jun
+1869,C1162,2025-09-03,Air Conditioner,Appliances,1.0,34643.55,East,34643.55,9,Sep
+2348,C1069,2025-08-08,T-Shirt,Fashion,1.0,626.28,West,626.28,8,Aug
+2756,C1272,2025-08-19,Jacket,Fashion,1.0,3292.0,Central,3292.0,8,Aug
+2183,C1130,2025-05-19,Sofa,Home,1.0,23240.3,East,23240.3,5,May
+1631,C1271,2025-11-17,Backpack,Stationery,5.0,1321.11,North,6605.549999999999,11,Nov
+2150,C1324,2025-09-25,Keyboard,Electronics,1.0,1435.75,East,1435.75,9,Sep
+2536,C1133,2025-12-19,Pen Pack,Stationery,1.0,144.28,South,144.28,12,Dec
+1431,C1312,2025-04-14,Shoes,Fashion,1.0,2353.55,North,2353.55,4,Apr
+1018,C1069,2025-06-27,Keyboard,Electronics,1.0,1489.11,South,1489.11,6,Jun
+2206,C1228,2025-10-31,Jacket,Fashion,1.0,3124.63,East,3124.63,10,Oct
+1604,C1052,2025-05-17,Air Conditioner,Appliances,2.0,33449.3,West,66898.6,5,May
+1448,C1390,2025-05-17,Refrigerator,Appliances,1.0,44281.67,West,44281.67,5,May
+2052,C1192,2025-09-12,Lamp,Home,1.0,933.0,West,933.0,9,Sep
+2230,C1192,2025-09-14,Blender,Appliances,1.0,3711.86,South,3711.86,9,Sep
+2090,C1185,2025-05-16,Sofa,Home,1.0,25655.94,South,25655.94,5,May
+1900,C1126,2025-11-04,Refrigerator,Appliances,1.0,39275.65,Central,39275.65,11,Nov
+2261,C1183,2025-08-09,Bedsheet,Home,1.0,1312.31,West,1312.31,8,Aug
+1055,C1081,2025-03-31,Air Conditioner,Appliances,1.0,33196.87,West,33196.87,3,Mar
+1264,C1310,2025-02-18,Shoes,Fashion,1.0,2562.33,South,2562.33,2,Feb
+1276,C1358,2025-05-24,Headphones,Electronics,1.0,2330.04,West,2330.04,5,May
+1893,C1263,2025-11-20,Pen Pack,Stationery,1.0,137.32,East,137.32,11,Nov
+1505,C1191,2025-01-16,Mouse,Electronics,1.0,754.46,North,754.46,1,Jan
+1250,C1159,2025-08-07,Headphones,Electronics,1.0,2255.52,South,2255.52,8,Aug
+2813,C1030,2025-10-21,Refrigerator,Appliances,1.0,43592.94,West,43592.94,10,Oct
+1916,C1358,2025-07-16,Shoes,Fashion,4.0,2334.58,North,9338.32,7,Jul
+2349,C1112,2025-08-23,Keyboard,Electronics,1.0,1524.72,South,1524.72,8,Aug
+1563,C1140,2025-05-29,Headphones,Electronics,1.0,2566.54,Central,2566.54,5,May
+1345,C1192,2025-04-03,Curtains,Home,2.0,1530.58,North,3061.16,4,Apr
+1636,C1007,2025-08-05,Headphones,Electronics,1.0,2716.87,East,2716.87,8,Aug
+1541,C1089,2025-11-13,Microwave,Appliances,1.0,7797.19,North,7797.19,11,Nov
+2622,C1324,2025-06-19,Keyboard,Electronics,1.0,1400.73,North,1400.73,6,Jun
+2362,C1248,2025-02-26,Shoes,Fashion,3.0,2538.59,Central,7615.77,2,Feb
+1061,C1020,2025-11-12,Shoes,Fashion,2.0,2663.97,North,5327.94,11,Nov
+2754,C1219,2025-05-29,Dining Table,Home,2.0,18266.26,North,36532.52,5,May
+2941,C1173,2025-07-21,Microwave,Appliances,1.0,7385.63,North,7385.63,7,Jul
+1977,C1269,2025-03-09,Sofa,Home,1.0,26663.47,South,26663.47,3,Mar
+1211,C1129,2025-03-18,Keyboard,Electronics,1.0,1565.29,South,1565.29,3,Mar
+2421,C1139,2025-12-01,Jacket,Fashion,1.0,3039.97,East,3039.97,12,Dec
+2272,C1055,2025-02-26,Laptop,Electronics,2.0,55302.46,East,110604.92,2,Feb
+2151,C1273,2025-05-21,Sofa,Home,1.0,26588.94,East,26588.94,5,May
+1614,C1140,2025-07-29,Shoes,Fashion,2.0,2406.58,Central,4813.16,7,Jul
+2233,C1218,2025-12-28,Shoes,Fashion,1.0,2466.22,West,2466.22,12,Dec
+1976,C1092,2025-07-26,Shoes,Fashion,1.0,2323.31,North,2323.31,7,Jul
+1846,C1086,2025-03-28,Keyboard,Electronics,1.0,1366.13,South,1366.13,3,Mar
+2115,C1263,2025-02-15,Backpack,Stationery,1.0,1292.13,West,1292.13,2,Feb
+1325,C1328,2025-07-09,Blender,Appliances,2.0,3648.41,West,7296.82,7,Jul
+1515,C1295,2025-10-18,Mouse,Electronics,1.0,850.26,West,850.26,10,Oct
+2817,C1293,2025-04-25,Notebook Set,Stationery,1.0,263.13,West,263.13,4,Apr
+1029,C1228,2025-04-22,Headphones,Electronics,2.0,2294.2,South,4588.4,4,Apr
+1825,C1255,2025-06-07,Jeans,Fashion,2.0,1842.9,West,3685.8,6,Jun
+1594,C1390,2025-02-01,Shoes,Fashion,2.0,2435.58,West,4871.16,2,Feb
+2862,C1140,2025-09-19,Blender,Appliances,1.0,3801.74,Central,3801.74,9,Sep
+2433,C1169,2025-11-03,Blender,Appliances,2.0,3234.19,North,6468.38,11,Nov
+2786,C1240,2025-11-16,Pen Pack,Stationery,1.0,143.11,East,143.11,11,Nov
+1225,C1331,2025-09-21,Headphones,Electronics,1.0,2284.97,West,2284.97,9,Sep
+1424,C1336,2025-04-21,Microwave,Appliances,1.0,7398.99,South,7398.99,4,Apr
+2179,C1004,2025-09-14,Refrigerator,Appliances,1.0,42740.41,South,42740.41,9,Sep
+1831,C1122,2025-12-18,Microwave,Appliances,2.0,7570.56,South,15141.12,12,Dec
+2875,C1358,2025-11-07,Notebook Set,Stationery,1.0,260.65,West,260.65,11,Nov
+1545,C1182,2025-03-03,Keyboard,Electronics,1.0,1605.78,North,1605.78,3,Mar
+2478,C1093,2025-03-18,Mouse,Electronics,1.0,745.7,North,745.7,3,Mar
+1838,C1372,2025-06-26,Washing Machine,Appliances,2.0,28386.15,South,56772.3,6,Jun
+2446,C1183,2025-09-23,Laptop,Electronics,1.0,50143.9,West,50143.9,9,Sep
+2377,C1101,2025-04-21,Bedsheet,Home,1.0,1096.14,West,1096.14,4,Apr
+2305,C1247,2025-06-23,Laptop,Electronics,1.0,60067.86,South,60067.86,6,Jun
+1926,C1070,2025-11-07,Backpack,Stationery,1.0,1293.47,North,1293.47,11,Nov
+1152,C1091,2025-01-27,Smartphone,Electronics,1.0,33746.07,West,33746.07,1,Jan
+1216,C1247,2025-06-03,Handbag,Fashion,1.0,2376.01,South,2376.01,6,Jun
+1099,C1178,2025-11-22,Bedsheet,Home,1.0,1245.89,Central,1245.89,11,Nov
+2628,C1265,2025-03-10,Jacket,Fashion,2.0,3341.37,South,6682.74,3,Mar
+2661,C1076,2025-06-01,Jeans,Fashion,1.0,1918.89,North,1918.89,6,Jun
+1749,C1389,2025-03-21,Mouse,Electronics,1.0,742.4,East,742.4,3,Mar
+1803,C1076,2025-04-23,Microwave,Appliances,2.0,7826.9,South,15653.8,4,Apr
+2477,C1197,2025-04-08,Curtains,Home,1.0,1511.44,North,1511.44,4,Apr
+1013,C1154,2025-04-27,Microwave,Appliances,1.0,7332.63,Central,7332.63,4,Apr
+2714,C1320,2025-07-21,Mouse,Electronics,1.0,797.37,North,797.37,7,Jul
+2691,C1116,2025-02-16,Pen Pack,Stationery,1.0,146.86,Central,146.86,2,Feb
+1168,C1023,2025-06-27,Jacket,Fashion,2.0,3333.8,East,6667.6,6,Jun
+2637,C1043,2025-04-17,Air Conditioner,Appliances,1.0,37995.54,North,37995.54,4,Apr
+2472,C1298,2025-04-18,Curtains,Home,2.0,1569.37,South,3138.74,4,Apr
+1189,C1012,2025-02-28,Backpack,Stationery,1.0,1322.92,South,1322.92,2,Feb
+2065,C1086,2025-12-19,Mouse,Electronics,1.0,728.95,South,728.95,12,Dec
+1044,C1338,2025-10-21,Sofa,Home,1.0,25160.57,East,25160.57,10,Oct
+2096,C1178,2025-02-25,Lamp,Home,1.0,944.06,West,944.06,2,Feb
+1010,C1198,2025-12-12,Dining Table,Home,1.0,18210.26,South,18210.26,12,Dec
+2345,C1232,2025-06-03,Lamp,Home,5.0,985.37,Central,4926.85,6,Jun
+1148,C1034,2025-10-12,Refrigerator,Appliances,4.0,45120.91,South,180483.64,10,Oct
+1973,C1385,2025-04-27,Air Conditioner,Appliances,1.0,35983.13,North,35983.13,4,Apr
+1014,C1002,2025-08-01,Bedsheet,Home,2.0,1090.36,Central,2180.72,8,Aug
+1390,C1240,2025-11-24,Bedsheet,Home,5.0,1194.36,West,5971.799999999999,11,Nov
+2282,C1096,2025-06-08,Jeans,Fashion,1.0,1951.92,North,1951.92,6,Jun
+1958,C1192,2025-03-17,T-Shirt,Fashion,1.0,651.43,South,651.43,3,Mar
+1638,C1232,2025-02-13,Lamp,Home,1.0,962.08,North,962.08,2,Feb
+1971,C1214,2025-11-10,Pen Pack,Stationery,1.0,144.86,East,144.86,11,Nov
+2579,C1330,2025-08-29,Microwave,Appliances,2.0,8022.53,West,16045.06,8,Aug
+2287,C1226,2025-03-26,Headphones,Electronics,2.0,2347.27,South,4694.54,3,Mar
+1968,C1399,2025-03-31,Jacket,Fashion,5.0,3061.8,South,15309.0,3,Mar
+2694,C1177,2025-09-22,Washing Machine,Appliances,1.0,28583.05,North,28583.05,9,Sep
+2043,C1241,2025-02-26,Laptop,Electronics,3.0,58460.88,South,175382.63999999998,2,Feb
+1573,C1245,2025-06-04,Blender,Appliances,2.0,3754.1,West,7508.2,6,Jun
+2868,C1249,2025-11-03,Lamp,Home,1.0,955.07,South,955.07,11,Nov
+1763,C1114,2025-12-11,Dining Table,Home,1.0,19046.49,East,19046.49,12,Dec
+1811,C1388,2025-10-21,Blender,Appliances,5.0,3646.23,South,18231.15,10,Oct
+1721,C1081,2025-08-10,Pen Pack,Stationery,1.0,149.31,South,149.31,8,Aug
+1685,C1165,2025-05-05,Curtains,Home,1.0,1617.12,North,1617.12,5,May
+1456,C1012,2025-08-25,Laptop,Electronics,2.0,51427.44,South,102854.88,8,Aug
+1692,C1045,2025-07-25,Air Conditioner,Appliances,1.0,36014.32,North,36014.32,7,Jul
+2163,C1320,2025-02-25,Handbag,Fashion,1.0,2305.99,East,2305.99,2,Feb
+1931,C1162,2025-01-03,Curtains,Home,2.0,1359.11,North,2718.22,1,Jan
+1026,C1343,2025-01-01,Microwave,Appliances,1.0,7585.74,Central,7585.74,1,Jan
+2518,C1127,2025-02-14,Mouse,Electronics,1.0,837.89,West,837.89,2,Feb
+2460,C1280,2025-07-23,T-Shirt,Fashion,2.0,610.54,Central,1221.08,7,Jul
+1596,C1396,2025-03-25,Jacket,Fashion,1.0,3041.69,South,3041.69,3,Mar
+1841,C1186,2025-07-19,Handbag,Fashion,1.0,2007.5,West,2007.5,7,Jul
+1116,C1121,2025-03-23,Blender,Appliances,1.0,3230.7,West,3230.7,3,Mar
+1025,C1324,2025-02-22,Headphones,Electronics,1.0,2748.32,Central,2748.32,2,Feb
+1371,C1255,2025-11-01,Sofa,Home,2.0,24429.37,North,48858.74,11,Nov
+1612,C1359,2025-06-13,Keyboard,Electronics,3.0,1455.12,Central,4365.36,6,Jun
+1097,C1050,2025-04-25,Lamp,Home,1.0,894.79,East,894.79,4,Apr
+2158,C1139,2025-12-19,Pen Pack,Stationery,2.0,146.84,East,293.68,12,Dec
+2650,C1140,2025-11-18,Headphones,Electronics,2.0,2339.75,West,4679.5,11,Nov
+2450,C1393,2025-07-26,Curtains,Home,1.0,1526.8,South,1526.8,7,Jul
+1100,C1050,2025-06-14,Keyboard,Electronics,1.0,1499.43,East,1499.43,6,Jun
+2510,C1340,2025-12-29,Dining Table,Home,4.0,19689.7,East,78758.8,12,Dec
+2497,C1310,2025-03-18,Jeans,Fashion,1.0,1964.24,North,1964.24,3,Mar
+2554,C1261,2025-04-16,Washing Machine,Appliances,1.0,27732.74,West,27732.74,4,Apr
+1358,C1330,2025-11-20,Microwave,Appliances,1.0,8166.07,South,8166.07,11,Nov
+2382,C1074,2025-05-15,Refrigerator,Appliances,1.0,40704.96,East,40704.96,5,May
+2328,C1001,2025-10-28,Jacket,Fashion,1.0,3331.62,South,3331.62,10,Oct
+2620,C1383,2025-01-21,Handbag,Fashion,4.0,2067.28,West,8269.12,1,Jan
+2886,C1218,2025-03-20,Jacket,Fashion,2.0,3331.27,South,6662.54,3,Mar
+1789,C1358,2025-07-25,Air Conditioner,Appliances,1.0,32288.13,South,32288.13,7,Jul
+2157,C1185,2025-05-29,Smartphone,Electronics,2.0,31283.57,West,62567.14,5,May
+1489,C1002,2025-11-21,Handbag,Fashion,4.0,2058.92,Central,8235.68,11,Nov
+2402,C1395,2025-05-02,Washing Machine,Appliances,1.0,26651.61,East,26651.61,5,May
+1271,C1192,2025-05-31,Shoes,Fashion,1.0,2624.1,East,2624.1,5,May
+1119,C1185,2025-01-04,Backpack,Stationery,1.0,1278.3,West,1278.3,1,Jan
+1118,C1152,2025-10-20,Dining Table,Home,1.0,16634.04,East,16634.04,10,Oct
+2910,C1388,2025-11-08,Lamp,Home,2.0,956.0,Central,1912.0,11,Nov
+1757,C1134,2025-01-25,Pen Pack,Stationery,1.0,147.57,South,147.57,1,Jan
+2685,C1001,2025-10-03,Air Conditioner,Appliances,1.0,32198.08,North,32198.08,10,Oct
+2832,C1198,2025-12-14,Air Conditioner,Appliances,1.0,31839.97,East,31839.97,12,Dec
+1748,C1115,2025-09-10,Laptop,Electronics,2.0,58658.73,North,117317.46,9,Sep
+2089,C1358,2025-10-05,Backpack,Stationery,1.0,1456.6,West,1456.6,10,Oct
+1165,C1358,2025-04-13,Laptop,Electronics,1.0,58569.65,North,58569.65,4,Apr
+1587,C1226,2025-02-09,Jeans,Fashion,2.0,1822.52,South,3645.04,2,Feb
+2490,C1115,2025-08-22,Notebook Set,Stationery,1.0,227.65,North,227.65,8,Aug
+2799,C1114,2025-11-09,Refrigerator,Appliances,1.0,45965.61,North,45965.61,11,Nov
+1466,C1127,2025-12-09,Washing Machine,Appliances,2.0,28913.06,East,57826.12,12,Dec
+2154,C1172,2025-02-26,Air Conditioner,Appliances,1.0,36570.7,West,36570.7,2,Feb
+1475,C1263,2025-03-17,Notebook Set,Stationery,2.0,267.83,East,535.66,3,Mar
+1143,C1293,2025-01-12,Refrigerator,Appliances,2.0,44670.92,North,89341.84,1,Jan
+1114,C1272,2025-09-23,Jacket,Fashion,1.0,3484.2,East,3484.2,9,Sep
+2085,C1390,2025-04-21,Shoes,Fashion,1.0,2377.83,West,2377.83,4,Apr
+2935,C1345,2025-01-03,Notebook Set,Stationery,1.0,273.46,Central,273.46,1,Jan
+1379,C1069,2025-02-11,Notebook Set,Stationery,1.0,266.68,West,266.68,2,Feb
+1064,C1249,2025-06-02,Laptop,Electronics,1.0,57723.7,South,57723.7,6,Jun
+1955,C1336,2025-04-21,T-Shirt,Fashion,1.0,657.07,East,657.07,4,Apr
+2485,C1053,2025-12-29,Air Conditioner,Appliances,1.0,37714.07,West,37714.07,12,Dec
+1187,C1197,2025-07-26,Microwave,Appliances,1.0,8328.62,East,8328.62,7,Jul
+1684,C1252,2025-06-08,Laptop,Electronics,2.0,56901.32,West,113802.64,6,Jun
+1972,C1309,2025-10-20,Refrigerator,Appliances,1.0,44809.45,South,44809.45,10,Oct
+2766,C1116,2025-07-05,Notebook Set,Stationery,1.0,226.02,South,226.02,7,Jul
+1295,C1034,2025-10-07,Jeans,Fashion,3.0,1945.41,West,5836.2300000000005,10,Oct
+2742,C1000,2025-02-01,Jacket,Fashion,1.0,3368.32,South,3368.32,2,Feb
+2019,C1150,2025-11-25,Microwave,Appliances,1.0,8343.84,North,8343.84,11,Nov
+1287,C1313,2025-01-19,T-Shirt,Fashion,2.0,565.18,South,1130.36,1,Jan
+2869,C1367,2025-09-06,Pen Pack,Stationery,1.0,136.5,South,136.5,9,Sep
+2988,C1193,2025-10-27,Laptop,Electronics,1.0,49834.37,West,49834.37,10,Oct
+1301,C1101,2025-07-18,Sofa,Home,1.0,27316.97,South,27316.97,7,Jul
+1834,C1358,2025-03-23,Handbag,Fashion,3.0,2053.14,North,6159.42,3,Mar
+1316,C1067,2025-12-02,Air Conditioner,Appliances,1.0,35404.74,West,35404.74,12,Dec
+1888,C1388,2025-08-03,Refrigerator,Appliances,1.0,38194.74,South,38194.74,8,Aug
+1836,C1021,2025-09-04,Curtains,Home,1.0,1499.76,West,1499.76,9,Sep
+1360,C1169,2025-10-12,Washing Machine,Appliances,3.0,27186.72,East,81560.16,10,Oct
+1131,C1316,2025-04-09,Pen Pack,Stationery,2.0,164.07,East,328.14,4,Apr
+2549,C1346,2025-10-31,Keyboard,Electronics,2.0,1465.52,West,2931.04,10,Oct
+1652,C1308,2025-08-13,Jacket,Fashion,1.0,3266.26,South,3266.26,8,Aug
+1190,C1211,2025-08-30,Lamp,Home,1.0,933.88,Central,933.88,8,Aug
+1028,C1008,2025-11-02,Smartphone,Electronics,2.0,31847.75,West,63695.5,11,Nov
+1873,C1134,2025-02-26,Smartphone,Electronics,1.0,29159.84,East,29159.84,2,Feb
+2803,C1007,2025-12-29,Laptop,Electronics,1.0,57013.2,North,57013.2,12,Dec
+2776,C1199,2025-01-19,Notebook Set,Stationery,1.0,244.64,South,244.64,1,Jan
+1740,C1157,2025-11-15,Lamp,Home,1.0,861.46,East,861.46,11,Nov
+2409,C1025,2025-06-12,Lamp,Home,1.0,890.67,East,890.67,6,Jun
+1766,C1159,2025-07-28,Shoes,Fashion,2.0,2584.44,North,5168.88,7,Jul
+2262,C1050,2025-12-15,Lamp,Home,1.0,871.77,West,871.77,12,Dec
+2931,C1125,2025-10-08,Mouse,Electronics,1.0,815.35,North,815.35,10,Oct
+2578,C1182,2025-08-22,Backpack,Stationery,2.0,1477.54,North,2955.08,8,Aug
+2519,C1226,2025-03-06,Headphones,Electronics,1.0,2283.15,East,2283.15,3,Mar
+1732,C1218,2025-05-03,Handbag,Fashion,1.0,2218.92,North,2218.92,5,May
+2568,C1052,2025-08-21,Backpack,Stationery,1.0,1377.62,South,1377.62,8,Aug
+2168,C1194,2025-07-30,Blender,Appliances,1.0,3690.59,West,3690.59,7,Jul
+1267,C1296,2025-07-02,Smartphone,Electronics,1.0,29619.81,North,29619.81,7,Jul
+2245,C1219,2025-11-09,Backpack,Stationery,2.0,1396.2,North,2792.4,11,Nov
+2501,C1134,2025-09-03,Dining Table,Home,1.0,18194.86,North,18194.86,9,Sep
+1076,C1381,2025-04-11,Pen Pack,Stationery,1.0,162.32,Central,162.32,4,Apr
+2914,C1364,2025-08-27,Lamp,Home,4.0,873.56,South,3494.24,8,Aug
+2071,C1087,2025-06-11,Shoes,Fashion,1.0,2601.64,East,2601.64,6,Jun
+1703,C1118,2025-01-20,Backpack,Stationery,1.0,1423.96,East,1423.96,1,Jan
+1818,C1127,2025-12-27,Headphones,Electronics,1.0,2664.91,East,2664.91,12,Dec
+1747,C1292,2025-12-04,Pen Pack,Stationery,2.0,140.43,West,280.86,12,Dec
+2274,C1047,2025-02-18,Laptop,Electronics,4.0,51267.85,East,205071.4,2,Feb
+2313,C1052,2025-09-17,Headphones,Electronics,1.0,2646.2,South,2646.2,9,Sep
+1899,C1390,2025-02-06,Headphones,Electronics,1.0,2450.85,West,2450.85,2,Feb
+2383,C1307,2025-07-13,Jeans,Fashion,2.0,1958.46,West,3916.92,7,Jul
+1181,C1390,2025-02-10,Backpack,Stationery,1.0,1375.65,South,1375.65,2,Feb
+1752,C1087,2025-12-29,Backpack,Stationery,2.0,1344.79,South,2689.58,12,Dec
+2026,C1249,2025-09-06,Refrigerator,Appliances,2.0,40897.29,North,81794.58,9,Sep
+1801,C1214,2025-06-10,Refrigerator,Appliances,2.0,38413.23,West,76826.46,6,Jun
+1377,C1398,2025-05-06,Jacket,Fashion,1.0,3509.77,South,3509.77,5,May
+1650,C1277,2025-08-02,Keyboard,Electronics,1.0,1447.3,West,1447.3,8,Aug
+1024,C1236,2025-11-07,Laptop,Electronics,1.0,54655.62,West,54655.62,11,Nov
+1347,C1053,2025-12-08,Keyboard,Electronics,1.0,1465.35,South,1465.35,12,Dec
+2834,C1277,2025-11-06,T-Shirt,Fashion,1.0,551.84,North,551.84,11,Nov
+1566,C1206,2025-07-01,Jacket,Fashion,4.0,3292.32,South,13169.28,7,Jul
+2721,C1241,2025-12-03,Air Conditioner,Appliances,1.0,33802.44,North,33802.44,12,Dec
+1009,C1101,2025-03-11,Jeans,Fashion,2.0,1974.96,West,3949.92,3,Mar
+1229,C1225,2025-05-16,Backpack,Stationery,1.0,1471.73,West,1471.73,5,May
+1490,C1230,2025-08-07,Refrigerator,Appliances,1.0,43718.26,East,43718.26,8,Aug
+1214,C1036,2025-12-28,Pen Pack,Stationery,1.0,151.51,North,151.51,12,Dec
+2134,C1204,2025-07-05,Sofa,Home,1.0,24799.71,Central,24799.71,7,Jul
+1562,C1055,2025-05-19,Air Conditioner,Appliances,2.0,35486.39,Central,70972.78,5,May
+1450,C1341,2025-06-04,Shoes,Fashion,1.0,2654.14,North,2654.14,6,Jun
+1735,C1028,2025-07-14,Bedsheet,Home,1.0,1212.79,West,1212.79,7,Jul
+1016,C1272,2025-05-24,Laptop,Electronics,1.0,56403.14,West,56403.14,5,May
+2479,C1261,2025-01-22,Dining Table,Home,1.0,19186.81,Central,19186.81,1,Jan
+2780,C1385,2025-12-18,Headphones,Electronics,1.0,2375.12,South,2375.12,12,Dec
+2699,C1358,2025-05-29,Air Conditioner,Appliances,1.0,32005.9,East,32005.9,5,May
+2307,C1273,2025-03-21,Laptop,Electronics,1.0,58496.95,North,58496.95,3,Mar
+2700,C1276,2025-07-12,Laptop,Electronics,2.0,54331.32,West,108662.64,7,Jul
+1547,C1103,2025-10-27,Smartphone,Electronics,3.0,31519.05,West,94557.15,10,Oct
+2159,C1355,2025-07-27,Sofa,Home,1.0,22816.27,East,22816.27,7,Jul
+2202,C1252,2025-08-16,Mouse,Electronics,1.0,762.0,West,762.0,8,Aug
+1355,C1398,2025-06-17,Bedsheet,Home,1.0,1303.06,South,1303.06,6,Jun
+2381,C1120,2025-05-14,Handbag,Fashion,1.0,1984.05,South,1984.05,5,May
+1208,C1001,2025-10-19,Curtains,Home,4.0,1371.38,Central,5485.52,10,Oct
+1588,C1080,2025-11-28,Refrigerator,Appliances,1.0,41755.29,South,41755.29,11,Nov
+2209,C1351,2025-06-01,Blender,Appliances,1.0,3182.88,North,3182.88,6,Jun
+2975,C1052,2025-12-30,Jacket,Fashion,2.0,3115.76,South,6231.52,12,Dec
+1417,C1158,2025-09-13,Jacket,Fashion,1.0,3184.62,South,3184.62,9,Sep
+2758,C1203,2025-04-14,Sofa,Home,1.0,26103.32,East,26103.32,4,Apr
+2193,C1309,2025-06-02,Microwave,Appliances,1.0,7371.59,Central,7371.59,6,Jun
+2173,C1358,2025-11-21,Jacket,Fashion,5.0,2927.41,South,14637.05,11,Nov
+2128,C1261,2025-01-23,Keyboard,Electronics,3.0,1581.44,South,4744.32,1,Jan
+1443,C1049,2025-11-16,Keyboard,Electronics,5.0,1635.43,Central,8177.150000000001,11,Nov
+2346,C1218,2025-05-11,Headphones,Electronics,1.0,2286.78,North,2286.78,5,May
+1829,C1140,2025-07-22,Backpack,Stationery,1.0,1375.46,North,1375.46,7,Jul
+1537,C1226,2025-02-18,Keyboard,Electronics,1.0,1604.38,North,1604.38,2,Feb
+1349,C1001,2025-12-28,Dining Table,Home,3.0,18374.66,Central,55123.979999999996,12,Dec
+2896,C1367,2025-06-16,Refrigerator,Appliances,1.0,39251.43,North,39251.43,6,Jun
+1404,C1011,2025-08-02,Washing Machine,Appliances,1.0,27203.76,North,27203.76,8,Aug
+1363,C1329,2025-09-25,Shoes,Fashion,1.0,2660.01,South,2660.01,9,Sep
+1027,C1247,2025-12-14,Laptop,Electronics,1.0,56888.71,South,56888.71,12,Dec
+2652,C1154,2025-11-15,Air Conditioner,Appliances,1.0,35715.18,South,35715.18,11,Nov
+2174,C1230,2025-08-24,Jacket,Fashion,1.0,3255.9,South,3255.9,8,Aug
+1178,C1247,2025-08-31,Curtains,Home,1.0,1620.21,East,1620.21,8,Aug
+2932,C1331,2025-08-11,Pen Pack,Stationery,1.0,163.47,West,163.47,8,Aug
+2888,C1366,2025-08-24,Lamp,Home,1.0,890.87,North,890.87,8,Aug
+2821,C1133,2025-04-16,Laptop,Electronics,1.0,57259.19,West,57259.19,4,Apr
+1688,C1398,2025-10-21,Laptop,Electronics,1.0,58712.84,South,58712.84,10,Oct
+1253,C1154,2025-11-04,Microwave,Appliances,1.0,8076.74,South,8076.74,11,Nov
+1415,C1390,2025-10-08,Dining Table,Home,1.0,16666.56,South,16666.56,10,Oct
+1559,C1006,2025-12-22,Lamp,Home,2.0,974.99,North,1949.98,12,Dec
+1554,C1264,2025-08-20,T-Shirt,Fashion,1.0,591.48,West,591.48,8,Aug
+1194,C1041,2025-03-27,Shoes,Fashion,1.0,2328.08,South,2328.08,3,Mar
+2139,C1147,2025-03-30,Air Conditioner,Appliances,1.0,32316.82,West,32316.82,3,Mar
+1699,C1272,2025-12-30,Laptop,Electronics,1.0,56456.36,West,56456.36,12,Dec
+2140,C1228,2025-05-29,Laptop,Electronics,2.0,50363.61,Central,100727.22,5,May
+1446,C1384,2025-09-04,Sofa,Home,4.0,24476.03,South,97904.12,9,Sep
+2838,C1097,2025-01-09,Bedsheet,Home,4.0,1154.28,Central,4617.12,1,Jan
+2924,C1196,2025-04-09,Pen Pack,Stationery,1.0,158.14,North,158.14,4,Apr
+1984,C1376,2025-01-22,Notebook Set,Stationery,1.0,233.25,South,233.25,1,Jan
+2851,C1214,2025-01-10,Washing Machine,Appliances,2.0,29550.42,South,59100.84,1,Jan
+1452,C1388,2025-08-29,Laptop,Electronics,2.0,49994.02,East,99988.04,8,Aug
+2396,C1399,2025-09-23,Curtains,Home,1.0,1492.61,East,1492.61,9,Sep
+1465,C1126,2025-10-30,Air Conditioner,Appliances,1.0,33112.92,North,33112.92,10,Oct
+1682,C1287,2025-01-12,Smartphone,Electronics,1.0,29974.1,South,29974.1,1,Jan
+1459,C1304,2025-04-26,Backpack,Stationery,1.0,1393.37,North,1393.37,4,Apr
+2480,C1139,2025-10-07,Dining Table,Home,1.0,16524.7,Central,16524.7,10,Oct
+1936,C1150,2025-10-29,Dining Table,Home,1.0,17756.03,West,17756.03,10,Oct
+2204,C1121,2025-06-21,Sofa,Home,1.0,26275.3,East,26275.3,6,Jun
+1741,C1256,2025-08-08,Curtains,Home,1.0,1474.1,South,1474.1,8,Aug
+1370,C1362,2025-07-21,Laptop,Electronics,1.0,59913.09,East,59913.09,7,Jul
+1485,C1358,2025-11-14,Headphones,Electronics,2.0,2284.18,North,4568.36,11,Nov
+1673,C1240,2025-07-06,Washing Machine,Appliances,2.0,30716.98,South,61433.96,7,Jul
+2184,C1153,2025-07-24,Microwave,Appliances,1.0,8383.16,South,8383.16,7,Jul
+1308,C1120,2025-05-18,Curtains,Home,2.0,1503.75,Central,3007.5,5,May
+1286,C1321,2025-06-01,Washing Machine,Appliances,1.0,27990.23,South,27990.23,6,Jun
+2625,C1053,2025-01-28,Keyboard,Electronics,2.0,1431.27,West,2862.54,1,Jan
+1722,C1127,2025-12-12,Jeans,Fashion,1.0,1864.26,Central,1864.26,12,Dec
+1695,C1157,2025-03-30,Smartphone,Electronics,1.0,32685.67,South,32685.67,3,Mar
+2339,C1392,2025-11-13,Jacket,Fashion,1.0,3160.51,West,3160.51,11,Nov
+1864,C1030,2025-09-05,Washing Machine,Appliances,4.0,25678.26,North,102713.04,9,Sep
+2344,C1256,2025-11-29,Smartphone,Electronics,1.0,34149.01,West,34149.01,11,Nov
+1665,C1185,2025-10-02,Mouse,Electronics,1.0,797.5,North,797.5,10,Oct
+1946,C1364,2025-12-15,Air Conditioner,Appliances,1.0,32297.76,South,32297.76,12,Dec
+1937,C1150,2025-12-03,Microwave,Appliances,1.0,7492.58,West,7492.58,12,Dec
+2738,C1113,2025-11-09,Shoes,Fashion,1.0,2633.01,North,2633.01,11,Nov
+2295,C1210,2025-11-10,Sofa,Home,1.0,23584.07,South,23584.07,11,Nov
+1098,C1292,2025-09-03,Smartphone,Electronics,1.0,32854.26,East,32854.26,9,Sep
+1790,C1033,2025-03-20,Curtains,Home,1.0,1608.75,South,1608.75,3,Mar
+2078,C1178,2025-10-17,Backpack,Stationery,3.0,1510.31,East,4530.93,10,Oct
+1759,C1383,2025-01-19,Backpack,Stationery,1.0,1420.68,East,1420.68,1,Jan
+1140,C1315,2025-10-31,Shoes,Fashion,1.0,2372.64,West,2372.64,10,Oct
+2347,C1240,2025-12-25,Curtains,Home,1.0,1494.73,South,1494.73,12,Dec
+1929,C1256,2025-09-09,Microwave,Appliances,1.0,7586.56,South,7586.56,9,Sep
+1708,C1007,2025-04-28,Blender,Appliances,2.0,3189.82,South,6379.64,4,Apr
+2354,C1376,2025-05-04,Bedsheet,Home,1.0,1233.55,Central,1233.55,5,May
+2833,C1399,2025-03-18,Backpack,Stationery,2.0,1519.15,Central,3038.3,3,Mar
+2351,C1257,2025-12-05,Lamp,Home,2.0,935.07,East,1870.14,12,Dec
+2178,C1321,2025-04-14,Blender,Appliances,1.0,3265.31,North,3265.31,4,Apr
+2698,C1105,2025-05-13,Laptop,Electronics,1.0,50676.12,West,50676.12,5,May
+1129,C1095,2025-08-31,Air Conditioner,Appliances,1.0,37364.78,East,37364.78,8,Aug
+2153,C1302,2025-02-25,Mouse,Electronics,1.0,816.32,South,816.32,2,Feb
+2039,C1112,2025-06-27,Curtains,Home,1.0,1484.25,East,1484.25,6,Jun
+2299,C1195,2025-03-15,Keyboard,Electronics,2.0,1508.14,East,3016.28,3,Mar
+2359,C1126,2025-07-08,Refrigerator,Appliances,1.0,42835.22,South,42835.22,7,Jul
+1523,C1279,2025-09-03,T-Shirt,Fashion,1.0,634.73,North,634.73,9,Sep
+1265,C1112,2025-07-09,Jacket,Fashion,1.0,3292.1,West,3292.1,7,Jul
+2796,C1261,2025-03-22,Curtains,Home,1.0,1580.08,South,1580.08,3,Mar
+1922,C1186,2025-06-16,Lamp,Home,2.0,824.33,West,1648.66,6,Jun
+2588,C1388,2025-06-15,Microwave,Appliances,2.0,8147.06,South,16294.12,6,Jun
+1632,C1271,2025-06-15,Handbag,Fashion,2.0,2342.36,West,4684.72,6,Jun
+1499,C1226,2025-08-25,Washing Machine,Appliances,1.0,30562.45,East,30562.45,8,Aug
+2643,C1323,2025-11-16,Washing Machine,Appliances,1.0,26860.07,South,26860.07,11,Nov
+2325,C1025,2025-04-26,T-Shirt,Fashion,1.0,627.98,East,627.98,4,Apr
+2657,C1272,2025-03-30,Sofa,Home,1.0,25870.01,South,25870.01,3,Mar
+1906,C1304,2025-10-19,Laptop,Electronics,2.0,55752.75,South,111505.5,10,Oct
+1433,C1026,2025-04-06,Shoes,Fashion,2.0,2721.36,East,5442.72,4,Apr
+2913,C1041,2025-08-18,Refrigerator,Appliances,1.0,42462.16,North,42462.16,8,Aug
+2280,C1080,2025-01-12,Handbag,Fashion,1.0,2271.1,East,2271.1,1,Jan
+1069,C1301,2025-08-16,Pen Pack,Stationery,1.0,159.64,South,159.64,8,Aug
+1928,C1078,2025-03-15,T-Shirt,Fashion,1.0,631.66,East,631.66,3,Mar
+2428,C1313,2025-01-19,Handbag,Fashion,1.0,2271.88,West,2271.88,1,Jan
+2196,C1035,2025-11-11,Notebook Set,Stationery,1.0,241.82,South,241.82,11,Nov
+2982,C1028,2025-09-22,Mouse,Electronics,1.0,772.73,South,772.73,9,Sep
+1574,C1119,2025-08-22,Jacket,Fashion,1.0,3518.23,West,3518.23,8,Aug
+1335,C1178,2025-03-24,Lamp,Home,1.0,975.25,Central,975.25,3,Mar
+1339,C1126,2025-11-30,Sofa,Home,1.0,22871.2,West,22871.2,11,Nov
+1842,C1149,2025-11-30,Blender,Appliances,1.0,3486.21,East,3486.21,11,Nov
+1384,C1276,2025-04-27,Pen Pack,Stationery,4.0,141.83,East,567.32,4,Apr
+2486,C1062,2025-01-26,Headphones,Electronics,1.0,2486.59,North,2486.59,1,Jan
+1056,C1037,2025-09-16,Sofa,Home,1.0,27160.07,North,27160.07,9,Sep
+2939,C1025,2025-08-20,Refrigerator,Appliances,2.0,41943.25,South,83886.5,8,Aug
+1770,C1366,2025-09-25,Handbag,Fashion,1.0,2358.01,South,2358.01,9,Sep
+2279,C1104,2025-09-28,Microwave,Appliances,1.0,8172.31,North,8172.31,9,Sep
+2532,C1230,2025-07-29,T-Shirt,Fashion,1.0,560.6,West,560.6,7,Jul
+2114,C1073,2025-04-02,Sofa,Home,1.0,23760.72,East,23760.72,4,Apr
+2679,C1349,2025-03-22,Handbag,Fashion,2.0,2147.29,Central,4294.58,3,Mar
+1171,C1183,2025-01-25,Refrigerator,Appliances,1.0,38306.96,West,38306.96,1,Jan
+2709,C1187,2025-03-03,Laptop,Electronics,2.0,58852.94,Central,117705.88,3,Mar
+1949,C1399,2025-06-12,Backpack,Stationery,1.0,1305.74,South,1305.74,6,Jun
+1327,C1183,2025-12-16,Pen Pack,Stationery,2.0,157.14,Central,314.28,12,Dec
+1504,C1003,2025-10-17,Laptop,Electronics,1.0,51858.47,North,51858.47,10,Oct
+1993,C1043,2025-04-24,Jeans,Fashion,1.0,1704.61,East,1704.61,4,Apr
+1410,C1364,2025-11-16,Refrigerator,Appliances,1.0,41722.53,South,41722.53,11,Nov
+2516,C1028,2025-09-13,Refrigerator,Appliances,2.0,44254.74,North,88509.48,9,Sep
+1298,C1112,2025-12-02,Mouse,Electronics,2.0,764.1,South,1528.2,12,Dec
+1876,C1246,2025-03-29,Smartphone,Electronics,1.0,28867.53,South,28867.53,3,Mar
+2800,C1198,2025-03-08,Curtains,Home,1.0,1428.36,East,1428.36,3,Mar
+2181,C1321,2025-09-23,Blender,Appliances,1.0,3545.0,South,3545.0,9,Sep
+1833,C1086,2025-06-01,Sofa,Home,1.0,23701.1,North,23701.1,6,Jun
+1706,C1064,2025-09-20,Mouse,Electronics,1.0,849.59,East,849.59,9,Sep
+2797,C1302,2025-10-15,Microwave,Appliances,1.0,8240.4,South,8240.4,10,Oct
+1672,C1397,2025-06-08,Handbag,Fashion,1.0,2202.03,East,2202.03,6,Jun
+1649,C1214,2025-11-19,Headphones,Electronics,1.0,2700.79,West,2700.79,11,Nov
+2681,C1388,2025-08-25,Washing Machine,Appliances,1.0,29240.83,South,29240.83,8,Aug
+2539,C1251,2025-06-14,T-Shirt,Fashion,1.0,568.47,Central,568.47,6,Jun
+2965,C1267,2025-09-28,Headphones,Electronics,1.0,2285.12,South,2285.12,9,Sep
+2617,C1358,2025-12-12,Laptop,Electronics,2.0,59323.01,West,118646.02,12,Dec
+2615,C1101,2025-03-03,Blender,Appliances,1.0,3378.12,South,3378.12,3,Mar
+1532,C1265,2025-10-09,Mouse,Electronics,1.0,809.71,South,809.71,10,Oct
+1408,C1118,2025-12-27,Refrigerator,Appliances,2.0,44719.74,West,89439.48,12,Dec
+1200,C1305,2025-03-23,Keyboard,Electronics,2.0,1550.28,West,3100.56,3,Mar
+1474,C1140,2025-05-21,Smartphone,Electronics,1.0,33965.25,North,33965.25,5,May
+1739,C1267,2025-01-25,Keyboard,Electronics,5.0,1457.44,North,7287.200000000001,1,Jan
+1726,C1235,2025-06-21,Notebook Set,Stationery,1.0,246.99,North,246.99,6,Jun
+1743,C1133,2025-04-28,Bedsheet,Home,1.0,1136.86,East,1136.86,4,Apr
+1217,C1126,2025-12-11,Washing Machine,Appliances,1.0,29966.58,North,29966.58,12,Dec
+1254,C1062,2025-03-23,Keyboard,Electronics,1.0,1609.4,South,1609.4,3,Mar
+1153,C1390,2025-03-25,Notebook Set,Stationery,2.0,270.48,South,540.96,3,Mar
+1919,C1157,2025-07-07,Curtains,Home,1.0,1358.68,West,1358.68,7,Jul
+2224,C1273,2025-04-20,Backpack,Stationery,1.0,1398.14,East,1398.14,4,Apr
+2253,C1096,2025-07-15,Dining Table,Home,1.0,16685.09,South,16685.09,7,Jul
+2705,C1052,2025-08-03,Blender,Appliances,2.0,3658.8,South,7317.6,8,Aug
+2983,C1183,2025-01-23,Notebook Set,Stationery,1.0,270.25,East,270.25,1,Jan
+2084,C1364,2025-08-13,Smartphone,Electronics,1.0,34741.58,West,34741.58,8,Aug
+2611,C1156,2025-12-26,Refrigerator,Appliances,1.0,38657.43,East,38657.43,12,Dec
+2830,C1038,2025-09-07,Dining Table,Home,1.0,17895.9,South,17895.9,9,Sep
+1531,C1305,2025-01-17,Jeans,Fashion,1.0,1770.94,West,1770.94,1,Jan
+2138,C1358,2025-12-08,Microwave,Appliances,1.0,7717.64,North,7717.64,12,Dec
+2250,C1351,2025-11-05,Backpack,Stationery,1.0,1382.78,West,1382.78,11,Nov
+1241,C1207,2025-01-25,Jacket,Fashion,1.0,3408.13,South,3408.13,1,Jan
+2858,C1327,2025-04-01,Smartphone,Electronics,1.0,31249.87,East,31249.87,4,Apr
+1987,C1001,2025-12-25,Lamp,Home,5.0,986.39,North,4931.95,12,Dec
+1188,C1226,2025-10-20,Air Conditioner,Appliances,1.0,33388.25,Central,33388.25,10,Oct
+1247,C1252,2025-11-04,Shoes,Fashion,1.0,2656.99,North,2656.99,11,Nov
+2410,C1165,2025-05-18,Shoes,Fashion,1.0,2486.61,West,2486.61,5,May
+2390,C1053,2025-08-23,Backpack,Stationery,1.0,1370.54,East,1370.54,8,Aug
+2471,C1325,2025-08-06,Dining Table,Home,1.0,16649.71,Central,16649.71,8,Aug
+1693,C1000,2025-07-09,Mouse,Electronics,1.0,777.06,East,777.06,7,Jul
+1303,C1280,2025-12-11,Headphones,Electronics,1.0,2532.67,Central,2532.67,12,Dec
+1284,C1159,2025-01-14,Microwave,Appliances,1.0,8141.12,West,8141.12,1,Jan
+2567,C1373,2025-03-29,Pen Pack,Stationery,1.0,149.9,South,149.9,3,Mar
+1506,C1387,2025-06-13,Handbag,Fashion,1.0,2369.38,Central,2369.38,6,Jun
+2926,C1389,2025-10-25,Mouse,Electronics,1.0,770.81,East,770.81,10,Oct
+1322,C1279,2025-08-15,Smartphone,Electronics,1.0,30142.42,North,30142.42,8,Aug
+2655,C1366,2025-02-12,Curtains,Home,2.0,1558.7,East,3117.4,2,Feb
+2258,C1200,2025-08-19,Jeans,Fashion,1.0,1893.71,South,1893.71,8,Aug
+2309,C1001,2025-03-28,Refrigerator,Appliances,2.0,38255.38,West,76510.76,3,Mar
+1622,C1287,2025-09-07,Laptop,Electronics,1.0,50786.16,North,50786.16,9,Sep
+2574,C1165,2025-02-25,Keyboard,Electronics,1.0,1468.64,South,1468.64,2,Feb
+2040,C1147,2025-11-21,Refrigerator,Appliances,1.0,43652.74,South,43652.74,11,Nov
+1123,C1165,2025-08-24,Notebook Set,Stationery,1.0,248.99,Central,248.99,8,Aug
+1979,C1233,2025-01-26,Jeans,Fashion,1.0,1949.5,North,1949.5,1,Jan
+1511,C1258,2025-03-04,Headphones,Electronics,1.0,2641.99,South,2641.99,3,Mar
+1281,C1062,2025-07-05,Backpack,Stationery,1.0,1391.69,South,1391.69,7,Jul
+2252,C1043,2025-12-22,Bedsheet,Home,2.0,1318.0,East,2636.0,12,Dec
+2242,C1033,2025-04-19,Handbag,Fashion,1.0,2288.44,North,2288.44,4,Apr
+2385,C1295,2025-07-24,Microwave,Appliances,1.0,8020.13,West,8020.13,7,Jul
+1986,C1182,2025-04-11,Washing Machine,Appliances,5.0,29861.39,North,149306.95,4,Apr
+2839,C1078,2025-08-14,Notebook Set,Stationery,1.0,260.46,East,260.46,8,Aug
+2051,C1119,2025-08-14,Backpack,Stationery,1.0,1417.85,East,1417.85,8,Aug
+1678,C1390,2025-07-01,Mouse,Electronics,1.0,771.89,East,771.89,7,Jul
+1519,C1358,2025-04-19,Notebook Set,Stationery,1.0,270.18,East,270.18,4,Apr
+2011,C1112,2025-12-19,Bedsheet,Home,1.0,1087.0,South,1087.0,12,Dec
+2958,C1399,2025-12-14,Air Conditioner,Appliances,2.0,32065.93,Central,64131.86,12,Dec
+1068,C1308,2025-01-10,Laptop,Electronics,1.0,49868.86,South,49868.86,1,Jan
+1333,C1069,2025-04-10,Smartphone,Electronics,1.0,31661.16,South,31661.16,4,Apr
+1569,C1069,2025-08-10,Curtains,Home,2.0,1601.45,Central,3202.9,8,Aug
+1858,C1281,2025-09-19,Smartphone,Electronics,2.0,29577.06,North,59154.12,9,Sep
+2430,C1267,2025-05-03,Jeans,Fashion,1.0,1855.78,Central,1855.78,5,May
+2029,C1081,2025-03-26,Pen Pack,Stationery,1.0,164.05,Central,164.05,3,Mar
+1473,C1073,2025-06-16,Jeans,Fashion,3.0,1786.22,West,5358.66,6,Jun
+2083,C1192,2025-04-17,Blender,Appliances,5.0,3500.61,South,17503.05,4,Apr
+1512,C1186,2025-03-02,Bedsheet,Home,1.0,1152.25,South,1152.25,3,Mar
+1478,C1390,2025-12-05,Backpack,Stationery,2.0,1325.79,West,2651.58,12,Dec
+2276,C1013,2025-02-19,Air Conditioner,Appliances,2.0,33296.76,West,66593.52,2,Feb
+2398,C1313,2025-06-03,Washing Machine,Appliances,4.0,26761.68,East,107046.72,6,Jun
+1319,C1248,2025-10-29,Pen Pack,Stationery,1.0,160.71,South,160.71,10,Oct
+1948,C1034,2025-06-19,Washing Machine,Appliances,1.0,26838.87,South,26838.87,6,Jun
+2716,C1081,2025-06-25,Backpack,Stationery,4.0,1403.16,South,5612.64,6,Jun
+2068,C1050,2025-11-22,Lamp,Home,2.0,813.96,South,1627.92,11,Nov
+1582,C1065,2025-01-11,Backpack,Stationery,2.0,1287.6,East,2575.2,1,Jan
+1133,C1324,2025-03-30,T-Shirt,Fashion,2.0,614.75,East,1229.5,3,Mar
+2918,C1199,2025-12-06,Washing Machine,Appliances,1.0,27955.64,North,27955.64,12,Dec
+1839,C1280,2025-11-04,Microwave,Appliances,1.0,8557.55,West,8557.55,11,Nov
+2237,C1271,2025-08-17,Microwave,Appliances,1.0,7269.07,West,7269.07,8,Aug
+1857,C1245,2025-05-01,Bedsheet,Home,2.0,1249.78,Central,2499.56,5,May
+2947,C1271,2025-02-02,Washing Machine,Appliances,1.0,27220.42,South,27220.42,2,Feb
+1369,C1271,2025-01-07,Jeans,Fashion,1.0,1804.21,North,1804.21,1,Jan
+1733,C1074,2025-10-21,Curtains,Home,1.0,1529.4,East,1529.4,10,Oct
+2361,C1296,2025-12-04,Pen Pack,Stationery,1.0,163.84,North,163.84,12,Dec
+1126,C1367,2025-12-10,Curtains,Home,1.0,1478.33,North,1478.33,12,Dec
+2805,C1081,2025-09-17,Jacket,Fashion,1.0,3161.68,East,3161.68,9,Sep
+2038,C1177,2025-09-13,Bedsheet,Home,4.0,1080.15,North,4320.6,9,Sep
+1257,C1110,2025-08-20,Handbag,Fashion,1.0,2389.34,South,2389.34,8,Aug
+2963,C1274,2025-11-16,Keyboard,Electronics,1.0,1557.78,South,1557.78,11,Nov
+2107,C1174,2025-08-26,Laptop,Electronics,5.0,57127.41,South,285637.05000000005,8,Aug
+1290,C1256,2025-07-17,Air Conditioner,Appliances,1.0,36999.56,Central,36999.56,7,Jul
+1778,C1199,2025-03-21,Shoes,Fashion,1.0,2656.2,West,2656.2,3,Mar
+1082,C1252,2025-03-25,Refrigerator,Appliances,1.0,43373.71,South,43373.71,3,Mar
+1054,C1197,2025-04-28,Bedsheet,Home,1.0,1264.68,West,1264.68,4,Apr
+1902,C1396,2025-01-10,Handbag,Fashion,1.0,2124.86,West,2124.86,1,Jan
+2269,C1076,2025-11-21,Refrigerator,Appliances,1.0,41562.81,North,41562.81,11,Nov
+1558,C1173,2025-10-31,Microwave,Appliances,2.0,8737.86,South,17475.72,10,Oct
+1041,C1154,2025-04-23,Microwave,Appliances,2.0,7643.0,East,15286.0,4,Apr
+2126,C1390,2025-05-07,Headphones,Electronics,1.0,2695.66,East,2695.66,5,May
+1262,C1383,2025-09-18,Washing Machine,Appliances,1.0,26237.1,East,26237.1,9,Sep
+1985,C1091,2025-11-06,Dining Table,Home,1.0,18463.44,North,18463.44,11,Nov
+2424,C1359,2025-08-09,Pen Pack,Stationery,1.0,146.18,Central,146.18,8,Aug
+1084,C1127,2025-11-14,Backpack,Stationery,2.0,1379.5,North,2759.0,11,Nov
+2118,C1043,2025-05-15,Pen Pack,Stationery,3.0,144.61,North,433.83000000000004,5,May
+2211,C1041,2025-02-28,Dining Table,Home,1.0,19395.15,East,19395.15,2,Feb
+2550,C1050,2025-09-14,Air Conditioner,Appliances,2.0,32650.75,North,65301.5,9,Sep
+1817,C1162,2025-01-02,Lamp,Home,1.0,890.18,North,890.18,1,Jan
+1031,C1003,2025-12-01,T-Shirt,Fashion,1.0,612.97,South,612.97,12,Dec
+1514,C1376,2025-07-21,Notebook Set,Stationery,1.0,233.02,Central,233.02,7,Jul
+2600,C1276,2025-04-16,Pen Pack,Stationery,1.0,151.81,West,151.81,4,Apr
+2294,C1271,2025-01-23,Jacket,Fashion,1.0,2921.98,South,2921.98,1,Jan
+2672,C1113,2025-11-08,T-Shirt,Fashion,1.0,640.1,East,640.1,11,Nov
+2494,C1115,2025-11-05,Backpack,Stationery,4.0,1438.84,South,5755.36,11,Nov
+2364,C1196,2025-09-07,Pen Pack,Stationery,1.0,142.47,South,142.47,9,Sep
+2302,C1052,2025-06-25,Keyboard,Electronics,2.0,1485.21,West,2970.42,6,Jun
+2590,C1229,2025-06-22,Keyboard,Electronics,1.0,1543.62,West,1543.62,6,Jun
+2470,C1192,2025-12-07,Shoes,Fashion,1.0,2334.99,West,2334.99,12,Dec
+1849,C1382,2025-10-05,Lamp,Home,2.0,822.32,North,1644.64,10,Oct
+2831,C1324,2025-12-27,Handbag,Fashion,2.0,2322.8,Central,4645.6,12,Dec
+2870,C1272,2025-12-29,Backpack,Stationery,1.0,1328.54,North,1328.54,12,Dec
+1049,C1247,2025-05-30,Bedsheet,Home,3.0,1159.28,South,3477.84,5,May
+2188,C1217,2025-11-02,Blender,Appliances,1.0,3623.27,North,3623.27,11,Nov
+2852,C1350,2025-12-07,Notebook Set,Stationery,2.0,225.96,Central,451.92,12,Dec
+1468,C1139,2025-01-22,Curtains,Home,5.0,1592.01,South,7960.05,1,Jan
+1154,C1115,2025-01-15,Mouse,Electronics,1.0,769.91,West,769.91,1,Jan
+2566,C1286,2025-02-01,Washing Machine,Appliances,5.0,28067.3,North,140336.5,2,Feb
+2871,C1336,2025-10-25,Dining Table,Home,1.0,18459.43,North,18459.43,10,Oct
+1395,C1314,2025-04-23,Mouse,Electronics,1.0,879.65,North,879.65,4,Apr
+1124,C1305,2025-06-26,Jeans,Fashion,2.0,1808.11,North,3616.22,6,Jun
+1356,C1172,2025-08-28,Shoes,Fashion,1.0,2585.47,South,2585.47,8,Aug
+1135,C1361,2025-02-09,Smartphone,Electronics,2.0,34317.62,Central,68635.24,2,Feb
+1269,C1378,2025-05-02,Dining Table,Home,2.0,16910.89,West,33821.78,5,May
+1386,C1116,2025-05-27,Lamp,Home,4.0,816.2,East,3264.8,5,May
+1610,C1121,2025-12-05,Notebook Set,Stationery,1.0,273.07,East,273.07,12,Dec
+1221,C1115,2025-05-05,Jeans,Fashion,1.0,1870.25,West,1870.25,5,May
+1042,C1395,2025-01-28,Curtains,Home,1.0,1461.14,South,1461.14,1,Jan
+1220,C1247,2025-09-11,Sofa,Home,1.0,23659.74,North,23659.74,9,Sep
+1598,C1095,2025-09-30,Keyboard,Electronics,1.0,1487.5,South,1487.5,9,Sep
+2807,C1376,2025-06-27,Dining Table,Home,1.0,17532.53,East,17532.53,6,Jun
+2355,C1001,2025-02-07,Pen Pack,Stationery,3.0,152.01,North,456.03,2,Feb
+1681,C1107,2025-08-30,Pen Pack,Stationery,1.0,138.93,North,138.93,8,Aug
+2079,C1292,2025-06-22,Blender,Appliances,1.0,3440.61,West,3440.61,6,Jun
+2904,C1233,2025-04-22,Handbag,Fashion,1.0,2301.31,East,2301.31,4,Apr
+2248,C1261,2025-03-19,Notebook Set,Stationery,1.0,269.51,East,269.51,3,Mar
+1542,C1020,2025-12-23,Keyboard,Electronics,1.0,1579.95,East,1579.95,12,Dec
+2047,C1394,2025-09-10,Notebook Set,Stationery,2.0,230.31,South,460.62,9,Sep
+2270,C1052,2025-12-03,Jeans,Fashion,1.0,1630.71,South,1630.71,12,Dec
+2664,C1104,2025-08-25,Sofa,Home,3.0,25769.66,South,77308.98,8,Aug
+2878,C1397,2025-04-09,Keyboard,Electronics,1.0,1479.68,East,1479.68,4,Apr
+2075,C1275,2025-02-22,Jeans,Fashion,1.0,1752.02,North,1752.02,2,Feb
+2806,C1327,2025-11-29,Lamp,Home,1.0,912.09,South,912.09,11,Nov
+2289,C1178,2025-07-14,Bedsheet,Home,1.0,1109.03,South,1109.03,7,Jul
+2915,C1385,2025-01-10,Laptop,Electronics,5.0,50543.58,West,252717.90000000002,1,Jan
+2088,C1055,2025-11-06,Mouse,Electronics,2.0,874.31,West,1748.62,11,Nov
+2575,C1002,2025-06-10,Jacket,Fashion,1.0,3201.82,North,3201.82,6,Jun
+2820,C1051,2025-06-06,Smartphone,Electronics,4.0,34501.29,East,138005.16,6,Jun
+2784,C1182,2025-05-16,Lamp,Home,1.0,856.84,Central,856.84,5,May
+2227,C1113,2025-05-06,Notebook Set,Stationery,1.0,244.74,Central,244.74,5,May
+2819,C1313,2025-02-18,Jeans,Fashion,1.0,1882.21,South,1882.21,2,Feb
+2959,C1069,2025-01-18,Handbag,Fashion,2.0,2225.11,South,4450.22,1,Jan
+2602,C1134,2025-09-22,Pen Pack,Stationery,1.0,147.74,North,147.74,9,Sep
+2654,C1192,2025-09-20,Pen Pack,Stationery,2.0,163.27,North,326.54,9,Sep
+1337,C1230,2025-04-30,Backpack,Stationery,1.0,1409.15,West,1409.15,4,Apr
+1233,C1030,2025-03-07,Keyboard,Electronics,1.0,1440.94,South,1440.94,3,Mar
+2548,C1247,2025-10-11,Headphones,Electronics,2.0,2348.47,Central,4696.94,10,Oct
+2420,C1187,2025-10-09,Backpack,Stationery,1.0,1381.96,North,1381.96,10,Oct
+1159,C1247,2025-11-15,Air Conditioner,Appliances,1.0,34512.14,East,34512.14,11,Nov
+1469,C1242,2025-07-21,Microwave,Appliances,1.0,7809.1,North,7809.1,7,Jul
+2476,C1260,2025-08-02,Jacket,Fashion,1.0,3385.51,North,3385.51,8,Aug
+2616,C1256,2025-08-10,Backpack,Stationery,2.0,1501.4,South,3002.8,8,Aug
+2103,C1248,2025-12-13,Backpack,Stationery,3.0,1521.95,East,4565.85,12,Dec
+2049,C1265,2025-10-24,Sofa,Home,1.0,24386.74,South,24386.74,10,Oct
+2123,C1296,2025-11-16,Shoes,Fashion,1.0,2546.25,North,2546.25,11,Nov
+1586,C1140,2025-04-16,Refrigerator,Appliances,2.0,43404.58,South,86809.16,4,Apr
+1206,C1165,2025-02-12,Headphones,Electronics,1.0,2373.03,West,2373.03,2,Feb
+1004,C1137,2025-02-26,Notebook Set,Stationery,2.0,262.62,North,525.24,2,Feb
+1880,C1087,2025-08-09,Dining Table,Home,1.0,18419.84,South,18419.84,8,Aug
+2968,C1055,2025-06-02,Backpack,Stationery,1.0,1505.54,North,1505.54,6,Jun
+2127,C1390,2025-01-11,Jeans,Fashion,1.0,1648.82,North,1648.82,1,Jan
+2842,C1125,2025-05-21,Air Conditioner,Appliances,2.0,37607.26,North,75214.52,5,May
+2764,C1154,2025-06-07,Backpack,Stationery,1.0,1514.29,South,1514.29,6,Jun
+2998,C1142,2025-04-22,Lamp,Home,1.0,821.1,East,821.1,4,Apr
+1694,C1344,2025-11-22,Air Conditioner,Appliances,1.0,35460.21,West,35460.21,11,Nov
+2670,C1224,2025-11-06,Notebook Set,Stationery,1.0,254.83,East,254.83,11,Nov
+2651,C1069,2025-04-06,Sofa,Home,1.0,23843.5,West,23843.5,4,Apr
+1715,C1388,2025-11-02,Jacket,Fashion,1.0,2995.53,South,2995.53,11,Nov
+1944,C1210,2025-07-18,Smartphone,Electronics,1.0,30451.89,South,30451.89,7,Jul
+2727,C1258,2025-01-06,Shoes,Fashion,1.0,2323.4,North,2323.4,1,Jan
+2995,C1310,2025-06-21,Jacket,Fashion,1.0,2894.27,South,2894.27,6,Jun
+1884,C1367,2025-08-14,Pen Pack,Stationery,1.0,153.64,West,153.64,8,Aug
+2006,C1070,2025-04-25,Shoes,Fashion,4.0,2690.99,West,10763.96,4,Apr
+2057,C1313,2025-01-15,Keyboard,Electronics,1.0,1568.26,South,1568.26,1,Jan
+2110,C1124,2025-11-28,Keyboard,Electronics,1.0,1364.33,North,1364.33,11,Nov
+2200,C1197,2025-11-06,Air Conditioner,Appliances,1.0,34184.97,North,34184.97,11,Nov
+2059,C1045,2025-02-28,Keyboard,Electronics,1.0,1559.82,West,1559.82,2,Feb
+1158,C1390,2025-07-25,Air Conditioner,Appliances,1.0,37075.76,East,37075.76,7,Jul
+2129,C1376,2025-11-27,Blender,Appliances,1.0,3761.88,East,3761.88,11,Nov
+1524,C1007,2025-05-02,Sofa,Home,2.0,26162.07,South,52324.14,5,May
+1463,C1178,2025-06-18,Headphones,Electronics,1.0,2445.91,North,2445.91,6,Jun
+1653,C1126,2025-06-24,Jacket,Fashion,1.0,2995.96,South,2995.96,6,Jun
+1161,C1192,2025-02-01,Refrigerator,Appliances,1.0,41831.49,East,41831.49,2,Feb
+1306,C1247,2025-12-07,Lamp,Home,1.0,892.49,North,892.49,12,Dec
+1657,C1009,2025-07-28,Notebook Set,Stationery,1.0,272.41,South,272.41,7,Jul
+1548,C1230,2025-10-06,Smartphone,Electronics,1.0,29655.36,East,29655.36,10,Oct
+1714,C1258,2025-01-07,T-Shirt,Fashion,1.0,594.65,East,594.65,1,Jan
+1396,C1001,2025-01-01,Mouse,Electronics,2.0,838.06,North,1676.12,1,Jan
+1784,C1292,2025-09-03,Pen Pack,Stationery,2.0,142.57,South,285.14,9,Sep
+1400,C1001,2025-05-25,Washing Machine,Appliances,1.0,28126.43,East,28126.43,5,May
+1799,C1229,2025-06-06,Pen Pack,Stationery,2.0,160.32,North,320.64,6,Jun
+1619,C1088,2025-12-17,Notebook Set,Stationery,2.0,237.47,South,474.94,12,Dec
+2540,C1351,2025-08-14,Pen Pack,Stationery,2.0,137.03,East,274.06,8,Aug
+1509,C1114,2025-02-25,Laptop,Electronics,1.0,59348.81,West,59348.81,2,Feb
+2372,C1045,2025-02-28,Laptop,Electronics,1.0,54554.52,South,54554.52,2,Feb
+1737,C1075,2025-07-27,Microwave,Appliances,1.0,8232.92,West,8232.92,7,Jul
+2400,C1062,2025-11-20,Jeans,Fashion,1.0,1831.13,West,1831.13,11,Nov
+2872,C1315,2025-12-01,Blender,Appliances,1.0,3246.41,East,3246.41,12,Dec
+1978,C1169,2025-10-24,Handbag,Fashion,5.0,1981.02,South,9905.1,10,Oct
+1868,C1050,2025-01-18,Jeans,Fashion,2.0,1777.64,North,3555.28,1,Jan
+1460,C1110,2025-11-20,Blender,Appliances,2.0,3382.1,South,6764.2,11,Nov
+2970,C1218,2025-08-03,Handbag,Fashion,2.0,1993.67,North,3987.34,8,Aug
+1063,C1358,2025-01-14,Refrigerator,Appliances,1.0,44659.44,West,44659.44,1,Jan
+2828,C1263,2025-07-22,Backpack,Stationery,1.0,1424.61,North,1424.61,7,Jul
+1872,C1252,2025-09-08,Headphones,Electronics,1.0,2395.02,South,2395.02,9,Sep
+2667,C1399,2025-12-25,Backpack,Stationery,1.0,1286.39,North,1286.39,12,Dec
+2582,C1069,2025-02-09,T-Shirt,Fashion,1.0,613.13,North,613.13,2,Feb
+1458,C1118,2025-02-09,Jeans,Fashion,3.0,1941.87,South,5825.61,2,Feb
+1947,C1305,2025-10-01,Laptop,Electronics,1.0,54542.0,East,54542.0,10,Oct
+1479,C1223,2025-10-10,Shoes,Fashion,1.0,2275.83,South,2275.83,10,Oct
+2704,C1033,2025-04-19,Pen Pack,Stationery,2.0,148.65,East,297.3,4,Apr
+2484,C1156,2025-02-04,Laptop,Electronics,5.0,53284.83,South,266424.15,2,Feb
+1871,C1390,2025-03-30,Keyboard,Electronics,1.0,1504.99,South,1504.99,3,Mar
+1791,C1383,2025-07-08,Jacket,Fashion,4.0,2964.66,North,11858.64,7,Jul
+1618,C1366,2025-04-23,Headphones,Electronics,3.0,2307.4,North,6922.200000000001,4,Apr
+2855,C1119,2025-08-29,T-Shirt,Fashion,1.0,573.45,Central,573.45,8,Aug
+2553,C1305,2025-04-26,Dining Table,Home,2.0,17464.48,South,34928.96,4,Apr
+2418,C1256,2025-06-29,Pen Pack,Stationery,1.0,151.55,South,151.55,6,Jun
+2500,C1075,2025-06-10,Air Conditioner,Appliances,1.0,33831.61,North,33831.61,6,Jun
+2623,C1134,2025-10-02,Headphones,Electronics,1.0,2528.46,South,2528.46,10,Oct
+1348,C1115,2025-09-19,Backpack,Stationery,1.0,1535.48,West,1535.48,9,Sep
+2451,C1219,2025-03-27,Notebook Set,Stationery,2.0,260.14,North,520.28,3,Mar
+2197,C1078,2025-04-15,Pen Pack,Stationery,1.0,158.06,North,158.06,4,Apr
+1952,C1158,2025-08-12,Backpack,Stationery,4.0,1489.92,West,5959.68,8,Aug
+1761,C1350,2025-08-09,Sofa,Home,1.0,25440.47,West,25440.47,8,Aug
+1447,C1346,2025-02-08,Keyboard,Electronics,1.0,1424.2,West,1424.2,2,Feb
+1651,C1184,2025-09-24,Laptop,Electronics,2.0,53902.34,South,107804.68,9,Sep
+2748,C1146,2025-06-06,Handbag,Fashion,1.0,2359.66,West,2359.66,6,Jun
+2795,C1185,2025-12-02,Mouse,Electronics,3.0,761.48,East,2284.44,12,Dec
+1380,C1276,2025-01-21,Microwave,Appliances,1.0,8011.91,Central,8011.91,1,Jan
+1565,C1191,2025-03-16,Refrigerator,Appliances,2.0,40844.42,North,81688.84,3,Mar
+2334,C1196,2025-05-25,Blender,Appliances,1.0,3463.89,Central,3463.89,5,May
+2739,C1267,2025-04-13,Jeans,Fashion,1.0,1787.35,North,1787.35,4,Apr
+2281,C1088,2025-11-13,Jacket,Fashion,1.0,3000.57,South,3000.57,11,Nov
+2917,C1345,2025-09-26,Backpack,Stationery,1.0,1430.94,West,1430.94,9,Sep
+2762,C1331,2025-11-03,Bedsheet,Home,1.0,1258.26,South,1258.26,11,Nov
+1921,C1210,2025-04-13,Curtains,Home,1.0,1393.06,East,1393.06,4,Apr
+1232,C1038,2025-02-07,Jeans,Fashion,1.0,1931.29,North,1931.29,2,Feb
+2999,C1176,2025-01-10,Laptop,Electronics,3.0,57398.07,East,172194.21,1,Jan
+1383,C1249,2025-10-11,Washing Machine,Appliances,1.0,26327.35,West,26327.35,10,Oct
+2439,C1248,2025-04-29,Refrigerator,Appliances,1.0,39470.69,East,39470.69,4,Apr
+2462,C1041,2025-12-21,Headphones,Electronics,2.0,2635.66,Central,5271.32,12,Dec
+1073,C1385,2025-07-29,Dining Table,Home,1.0,19482.67,East,19482.67,7,Jul
+1071,C1305,2025-10-26,Washing Machine,Appliances,1.0,29086.11,East,29086.11,10,Oct
+2332,C1366,2025-12-02,Refrigerator,Appliances,2.0,44861.31,West,89722.62,12,Dec
+2082,C1396,2025-09-16,Blender,Appliances,2.0,3234.34,North,6468.68,9,Sep
+1172,C1091,2025-08-09,Backpack,Stationery,2.0,1391.65,West,2783.3,8,Aug
+2850,C1229,2025-04-09,Curtains,Home,1.0,1389.36,North,1389.36,4,Apr
+1169,C1313,2025-03-25,Curtains,Home,1.0,1594.45,East,1594.45,3,Mar
+1494,C1040,2025-11-19,Smartphone,Electronics,1.0,30511.37,South,30511.37,11,Nov
+2934,C1052,2025-06-18,Blender,Appliances,1.0,3608.62,Central,3608.62,6,Jun
+2028,C1366,2025-08-19,Shoes,Fashion,1.0,2420.73,West,2420.73,8,Aug
+2641,C1305,2025-01-27,Washing Machine,Appliances,1.0,29441.45,West,29441.45,1,Jan
+1894,C1001,2025-06-17,Shoes,Fashion,1.0,2580.67,South,2580.67,6,Jun
+1273,C1069,2025-04-05,Notebook Set,Stationery,2.0,261.3,South,522.6,4,Apr
+2594,C1048,2025-05-01,Headphones,Electronics,1.0,2270.61,West,2270.61,5,May
+1421,C1133,2025-11-06,Dining Table,Home,1.0,16387.92,North,16387.92,11,Nov
+1095,C1156,2025-10-20,Backpack,Stationery,2.0,1269.58,South,2539.16,10,Oct
+2779,C1385,2025-01-14,Curtains,Home,1.0,1595.62,West,1595.62,1,Jan
+2581,C1069,2025-05-21,Backpack,Stationery,1.0,1359.93,South,1359.93,5,May
+2592,C1154,2025-06-28,Dining Table,Home,1.0,18677.64,East,18677.64,6,Jun
+1043,C1192,2025-01-07,Bedsheet,Home,1.0,1094.96,West,1094.96,1,Jan
+1057,C1139,2025-01-13,Handbag,Fashion,1.0,2221.39,West,2221.39,1,Jan
+2696,C1139,2025-04-16,Headphones,Electronics,1.0,2322.81,West,2322.81,4,Apr
+2172,C1305,2025-05-05,Jacket,Fashion,2.0,3244.92,West,6489.84,5,May
+2286,C1070,2025-06-05,Pen Pack,Stationery,1.0,156.18,South,156.18,6,Jun
+1889,C1319,2025-03-04,Mouse,Electronics,2.0,822.46,East,1644.92,3,Mar
+1575,C1246,2025-10-03,Shoes,Fashion,2.0,2720.39,South,5440.78,10,Oct
+1039,C1051,2025-03-19,Jacket,Fashion,2.0,3107.83,South,6215.66,3,Mar
+1307,C1262,2025-05-05,Smartphone,Electronics,2.0,29424.4,West,58848.8,5,May
+2017,C1126,2025-09-26,Jacket,Fashion,1.0,2985.32,Central,2985.32,9,Sep
+1007,C1178,2025-05-02,Shoes,Fashion,2.0,2286.38,North,4572.76,5,May
+2228,C1034,2025-09-14,Mouse,Electronics,1.0,836.72,North,836.72,9,Sep
+1783,C1355,2025-04-19,Blender,Appliances,2.0,3369.04,West,6738.08,4,Apr
+1409,C1134,2025-04-06,Microwave,Appliances,1.0,8017.81,East,8017.81,4,Apr
+2533,C1385,2025-03-08,Handbag,Fashion,1.0,2205.47,North,2205.47,3,Mar
+1782,C1054,2025-08-10,Blender,Appliances,1.0,3380.18,Central,3380.18,8,Aug
+1167,C1046,2025-01-09,Sofa,Home,2.0,23121.1,Central,46242.2,1,Jan
+1535,C1169,2025-01-30,Curtains,Home,1.0,1489.89,East,1489.89,1,Jan
+1584,C1249,2025-03-06,Blender,Appliances,2.0,3271.97,South,6543.94,3,Mar
+2747,C1389,2025-03-31,Backpack,Stationery,1.0,1474.17,South,1474.17,3,Mar
+2906,C1366,2025-09-20,Microwave,Appliances,1.0,7490.41,South,7490.41,9,Sep
+2426,C1104,2025-11-20,Dining Table,Home,1.0,17599.87,Central,17599.87,11,Nov
+2234,C1027,2025-08-03,Laptop,Electronics,2.0,55623.8,South,111247.6,8,Aug
+2260,C1235,2025-09-06,Microwave,Appliances,3.0,8700.33,Central,26100.989999999998,9,Sep
+2894,C1390,2025-03-04,Pen Pack,Stationery,2.0,157.45,South,314.9,3,Mar
+2545,C1393,2025-02-12,Jacket,Fashion,1.0,3508.53,North,3508.53,2,Feb
+2785,C1242,2025-12-27,Backpack,Stationery,1.0,1466.1,South,1466.1,12,Dec
+2073,C1313,2025-04-10,Shoes,Fashion,1.0,2498.26,West,2498.26,4,Apr
+1814,C1104,2025-02-23,Notebook Set,Stationery,1.0,231.95,North,231.95,2,Feb
+1317,C1366,2025-08-08,Refrigerator,Appliances,1.0,39218.38,North,39218.38,8,Aug
+2826,C1280,2025-01-13,Jacket,Fashion,2.0,2982.45,West,5964.9,1,Jan
+2725,C1086,2025-05-22,Jeans,Fashion,2.0,1697.4,North,3394.8,5,May
+1517,C1292,2025-10-29,Air Conditioner,Appliances,2.0,37608.45,Central,75216.9,10,Oct
+2856,C1063,2025-02-09,Backpack,Stationery,1.0,1419.0,North,1419.0,2,Feb
+2671,C1299,2025-09-26,Handbag,Fashion,2.0,2114.34,East,4228.68,9,Sep
+2190,C1248,2025-12-04,Notebook Set,Stationery,1.0,239.44,North,239.44,12,Dec
+1534,C1199,2025-12-05,Washing Machine,Appliances,1.0,26798.85,West,26798.85,12,Dec
+1174,C1398,2025-08-31,Jacket,Fashion,1.0,3195.7,West,3195.7,8,Aug
+2045,C1139,2025-07-08,Laptop,Electronics,1.0,58651.36,West,58651.36,7,Jul
+1272,C1073,2025-12-14,Pen Pack,Stationery,1.0,157.6,North,157.6,12,Dec
+1549,C1314,2025-08-10,T-Shirt,Fashion,1.0,603.99,South,603.99,8,Aug
+1669,C1139,2025-02-07,Curtains,Home,1.0,1439.19,South,1439.19,2,Feb
+1454,C1313,2025-03-23,Air Conditioner,Appliances,1.0,34204.26,East,34204.26,3,Mar
+1965,C1020,2025-09-22,Lamp,Home,1.0,888.85,North,888.85,9,Sep
+1607,C1156,2025-04-13,Shoes,Fashion,1.0,2349.92,North,2349.92,4,Apr
+2633,C1366,2025-10-15,Jacket,Fashion,1.0,3389.56,East,3389.56,10,Oct
+1805,C1308,2025-04-16,Keyboard,Electronics,1.0,1646.65,East,1646.65,4,Apr
+1599,C1101,2025-11-11,Bedsheet,Home,1.0,1306.72,South,1306.72,11,Nov
+2606,C1292,2025-07-13,Blender,Appliances,1.0,3503.07,South,3503.07,7,Jul
+1571,C1034,2025-05-30,Sofa,Home,1.0,25464.2,West,25464.2,5,May
+1075,C1008,2025-02-20,Handbag,Fashion,1.0,2319.35,West,2319.35,2,Feb
+1062,C1069,2025-03-03,Headphones,Electronics,1.0,2367.85,South,2367.85,3,Mar
+2986,C1115,2025-01-31,Air Conditioner,Appliances,1.0,31822.32,West,31822.32,1,Jan
+1810,C1183,2025-02-11,Sofa,Home,1.0,27026.49,North,27026.49,2,Feb
+1245,C1398,2025-04-09,Curtains,Home,1.0,1645.1,North,1645.1,4,Apr
+2979,C1260,2025-12-24,Refrigerator,Appliances,1.0,38212.67,South,38212.67,12,Dec
+2445,C1001,2025-08-17,Laptop,Electronics,1.0,59806.44,West,59806.44,8,Aug
+1106,C1385,2025-03-10,Backpack,Stationery,3.0,1445.83,South,4337.49,3,Mar
+1674,C1180,2025-09-02,Microwave,Appliances,1.0,8001.14,South,8001.14,9,Sep
+1643,C1366,2025-08-25,Keyboard,Electronics,1.0,1475.75,West,1475.75,8,Aug
+2268,C1076,2025-10-14,Pen Pack,Stationery,1.0,147.26,North,147.26,10,Oct
+1666,C1087,2025-05-28,Headphones,Electronics,1.0,2630.08,West,2630.08,5,May
+1510,C1173,2025-06-17,Sofa,Home,2.0,25689.77,South,51379.54,6,Jun
+1132,C1219,2025-05-25,Handbag,Fashion,1.0,2206.71,North,2206.71,5,May
+1445,C1088,2025-10-12,Refrigerator,Appliances,1.0,46041.89,Central,46041.89,10,Oct
+1867,C1395,2025-08-20,Sofa,Home,1.0,26459.68,West,26459.68,8,Aug
+2283,C1212,2025-11-27,Pen Pack,Stationery,1.0,155.82,South,155.82,11,Nov
+2775,C1235,2025-07-18,Smartphone,Electronics,2.0,34767.95,North,69535.9,7,Jul
+1058,C1038,2025-02-07,Headphones,Electronics,1.0,2251.36,South,2251.36,2,Feb
+2909,C1093,2025-11-12,Bedsheet,Home,1.0,1271.68,North,1271.68,11,Nov
+2788,C1217,2025-12-12,Microwave,Appliances,1.0,7425.23,East,7425.23,12,Dec
+2397,C1087,2025-06-07,Microwave,Appliances,1.0,7810.25,Central,7810.25,6,Jun
+1087,C1231,2025-12-25,Keyboard,Electronics,2.0,1404.58,West,2809.16,12,Dec
+2974,C1220,2025-02-21,Dining Table,Home,1.0,18991.14,South,18991.14,2,Feb
+1772,C1248,2025-06-28,Jeans,Fashion,1.0,1650.14,West,1650.14,6,Jun
+2229,C1186,2025-10-06,Headphones,Electronics,3.0,2513.63,South,7540.89,10,Oct
+1709,C1390,2025-05-02,Keyboard,Electronics,2.0,1468.78,South,2937.56,5,May
+2555,C1038,2025-09-07,Headphones,Electronics,1.0,2732.31,West,2732.31,9,Sep
+2337,C1297,2025-02-15,Keyboard,Electronics,1.0,1362.29,Central,1362.29,2,Feb
+2560,C1121,2025-06-09,Air Conditioner,Appliances,1.0,35603.28,South,35603.28,6,Jun
+1539,C1134,2025-02-09,Washing Machine,Appliances,2.0,25592.02,North,51184.04,2,Feb
+2434,C1228,2025-07-06,Headphones,Electronics,1.0,2261.1,South,2261.1,7,Jul
+2595,C1230,2025-11-11,Blender,Appliances,1.0,3360.81,North,3360.81,11,Nov
+2304,C1183,2025-01-29,Mouse,Electronics,1.0,828.32,Central,828.32,1,Jan
+1419,C1088,2025-04-10,Jacket,Fashion,2.0,3436.65,East,6873.3,4,Apr
+2844,C1142,2025-02-26,T-Shirt,Fashion,4.0,628.74,West,2514.96,2,Feb
+2701,C1165,2025-06-21,Sofa,Home,1.0,23279.4,South,23279.4,6,Jun
+2278,C1033,2025-03-29,Pen Pack,Stationery,1.0,153.2,Central,153.2,3,Mar
+1852,C1267,2025-01-23,Curtains,Home,1.0,1479.1,West,1479.1,1,Jan
+2863,C1113,2025-01-25,Jeans,Fashion,1.0,1761.93,North,1761.93,1,Jan
+2808,C1348,2025-02-22,Keyboard,Electronics,1.0,1494.08,South,1494.08,2,Feb
+2687,C1034,2025-03-23,Pen Pack,Stationery,1.0,141.44,Central,141.44,3,Mar
+2759,C1153,2025-05-21,Headphones,Electronics,2.0,2358.61,West,4717.22,5,May
+2296,C1033,2025-09-14,Jeans,Fashion,1.0,1772.71,West,1772.71,9,Sep
+2726,C1001,2025-01-18,Microwave,Appliances,1.0,8584.1,North,8584.1,1,Jan
+2792,C1051,2025-05-21,Refrigerator,Appliances,1.0,39731.68,South,39731.68,5,May
+1305,C1226,2025-03-27,Smartphone,Electronics,1.0,31385.46,East,31385.46,3,Mar
+2848,C1292,2025-06-10,Washing Machine,Appliances,2.0,30562.92,South,61125.84,6,Jun
+1336,C1327,2025-11-23,Washing Machine,Appliances,1.0,29707.48,East,29707.48,11,Nov
+1996,C1367,2025-03-10,Dining Table,Home,1.0,18972.08,Central,18972.08,3,Mar
+1570,C1256,2025-08-18,Bedsheet,Home,1.0,1116.89,East,1116.89,8,Aug
+1089,C1336,2025-09-04,Jeans,Fashion,1.0,1857.21,South,1857.21,9,Sep
+1875,C1045,2025-03-23,Dining Table,Home,2.0,19462.44,South,38924.88,3,Mar
+2987,C1046,2025-12-19,Mouse,Electronics,1.0,821.45,East,821.45,12,Dec
+2720,C1270,2025-06-24,Pen Pack,Stationery,1.0,146.94,East,146.94,6,Jun
+1713,C1188,2025-06-30,Washing Machine,Appliances,1.0,25201.04,South,25201.04,6,Jun
+2743,C1214,2025-09-18,T-Shirt,Fashion,3.0,644.27,South,1932.81,9,Sep
+2846,C1199,2025-06-17,Keyboard,Electronics,1.0,1410.38,South,1410.38,6,Jun
+2378,C1094,2025-06-13,Pen Pack,Stationery,1.0,149.82,North,149.82,6,Jun
+1222,C1272,2025-03-09,Jeans,Fashion,2.0,1742.79,West,3485.58,3,Mar
+1320,C1396,2025-09-26,Bedsheet,Home,1.0,1316.19,South,1316.19,9,Sep
+2752,C1170,2025-11-17,Handbag,Fashion,1.0,2292.51,West,2292.51,11,Nov
+1879,C1264,2025-12-07,Mouse,Electronics,1.0,768.15,South,768.15,12,Dec
+2798,C1341,2025-09-30,Lamp,Home,1.0,983.78,South,983.78,9,Sep
+1826,C1157,2025-06-19,Microwave,Appliances,4.0,7881.6,East,31526.4,6,Jun
+2980,C1228,2025-08-06,Notebook Set,Stationery,1.0,270.58,South,270.58,8,Aug
+2464,C1103,2025-10-21,Headphones,Electronics,1.0,2270.17,Central,2270.17,10,Oct
+1139,C1140,2025-10-16,Smartphone,Electronics,2.0,32280.19,West,64560.38,10,Oct
+1164,C1140,2025-01-02,Shoes,Fashion,1.0,2254.89,East,2254.89,1,Jan
+2778,C1198,2025-05-01,Curtains,Home,2.0,1360.03,East,2720.06,5,May
+2447,C1395,2025-10-31,Blender,Appliances,1.0,3161.09,East,3161.09,10,Oct
+1961,C1261,2025-02-16,Laptop,Electronics,1.0,49631.1,West,49631.1,2,Feb
+2437,C1313,2025-10-24,Notebook Set,Stationery,1.0,249.0,Central,249.0,10,Oct
+2239,C1389,2025-05-15,Handbag,Fashion,1.0,2064.13,North,2064.13,5,May
+2937,C1197,2025-08-29,Smartphone,Electronics,2.0,31370.82,South,62741.64,8,Aug
+2925,C1001,2025-10-27,Curtains,Home,1.0,1591.91,North,1591.91,10,Oct
+2297,C1199,2025-04-23,Refrigerator,Appliances,1.0,45057.22,North,45057.22,4,Apr
+2801,C1192,2025-05-01,Bedsheet,Home,2.0,1088.58,North,2177.16,5,May
+1634,C1193,2025-01-14,Lamp,Home,1.0,974.32,South,974.32,1,Jan
+2569,C1101,2025-01-14,Shoes,Fashion,2.0,2641.96,West,5283.92,1,Jan
+1656,C1321,2025-09-23,Lamp,Home,1.0,838.73,South,838.73,9,Sep
+1017,C1367,2025-06-05,Handbag,Fashion,2.0,2398.18,South,4796.36,6,Jun
+2627,C1001,2025-04-28,Mouse,Electronics,1.0,788.69,North,788.69,4,Apr
+2960,C1293,2025-10-15,Smartphone,Electronics,2.0,31065.0,North,62130.0,10,Oct
+1138,C1344,2025-04-25,Shoes,Fashion,1.0,2691.45,West,2691.45,4,Apr
+2222,C1076,2025-01-13,Backpack,Stationery,1.0,1265.9,North,1265.9,1,Jan
+1698,C1197,2025-11-22,Laptop,Electronics,1.0,53929.74,East,53929.74,11,Nov
+2098,C1176,2025-08-13,Blender,Appliances,1.0,3757.74,South,3757.74,8,Aug
+2612,C1355,2025-03-11,Backpack,Stationery,2.0,1405.51,West,2811.02,3,Mar
+1449,C1313,2025-06-19,Handbag,Fashion,1.0,2334.09,South,2334.09,6,Jun
+2891,C1232,2025-01-13,Headphones,Electronics,1.0,2454.57,West,2454.57,1,Jan
+1328,C1253,2025-09-05,Air Conditioner,Appliances,1.0,36675.06,North,36675.06,9,Sep
+1318,C1074,2025-04-11,Headphones,Electronics,2.0,2616.32,South,5232.64,4,Apr
+2534,C1136,2025-05-27,Handbag,Fashion,1.0,2241.33,North,2241.33,5,May
+1527,C1230,2025-07-14,Curtains,Home,2.0,1576.16,West,3152.32,7,Jul
+1088,C1115,2025-03-28,Washing Machine,Appliances,1.0,28806.4,Central,28806.4,3,Mar
+2660,C1034,2025-09-21,Jacket,Fashion,1.0,3414.71,West,3414.71,9,Sep
+1149,C1258,2025-02-02,Air Conditioner,Appliances,1.0,36807.84,South,36807.84,2,Feb
+2619,C1241,2025-10-12,Sofa,Home,1.0,25804.87,South,25804.87,10,Oct
+2324,C1050,2025-01-11,Laptop,Electronics,1.0,52719.39,Central,52719.39,1,Jan
+2459,C1178,2025-09-22,Jacket,Fashion,1.0,3269.63,North,3269.63,9,Sep
+1366,C1182,2025-05-02,Mouse,Electronics,1.0,732.42,East,732.42,5,May
+1590,C1304,2025-08-17,Shoes,Fashion,4.0,2348.21,East,9392.84,8,Aug
+2509,C1265,2025-02-21,Sofa,Home,1.0,25474.16,West,25474.16,2,Feb
+1199,C1398,2025-11-20,Bedsheet,Home,1.0,1267.77,East,1267.77,11,Nov
+2892,C1228,2025-11-24,Air Conditioner,Appliances,1.0,36261.0,North,36261.0,11,Nov
+1193,C1127,2025-01-08,Blender,Appliances,2.0,3807.87,Central,7615.74,1,Jan
+1405,C1279,2025-02-21,Handbag,Fashion,1.0,2237.78,East,2237.78,2,Feb
+2680,C1034,2025-12-12,Notebook Set,Stationery,1.0,247.41,West,247.41,12,Dec
+2981,C1314,2025-06-07,Smartphone,Electronics,1.0,31412.62,North,31412.62,6,Jun
+1484,C1161,2025-04-07,Headphones,Electronics,1.0,2426.48,South,2426.48,4,Apr
+2458,C1033,2025-11-26,Handbag,Fashion,1.0,2369.71,East,2369.71,11,Nov
+1792,C1002,2025-03-20,Microwave,Appliances,1.0,7554.43,South,7554.43,3,Mar
+1800,C1033,2025-01-01,Refrigerator,Appliances,1.0,43871.39,North,43871.39,1,Jan
+1385,C1146,2025-01-05,Curtains,Home,1.0,1610.99,West,1610.99,1,Jan
+1751,C1067,2025-03-26,Backpack,Stationery,1.0,1420.1,Central,1420.1,3,Mar
+1423,C1226,2025-06-14,Curtains,Home,1.0,1600.64,Central,1600.64,6,Jun
+1315,C1254,2025-08-26,Backpack,Stationery,1.0,1439.95,East,1439.95,8,Aug
+2022,C1396,2025-11-10,Mouse,Electronics,5.0,805.33,North,4026.65,11,Nov
+1544,C1159,2025-08-03,Jacket,Fashion,1.0,3102.06,East,3102.06,8,Aug
+1914,C1383,2025-03-04,Jacket,Fashion,1.0,2889.09,West,2889.09,3,Mar
+1663,C1378,2025-06-24,Blender,Appliances,1.0,3285.27,West,3285.27,6,Jun
+1903,C1395,2025-08-19,Washing Machine,Appliances,1.0,28120.69,East,28120.69,8,Aug
+2546,C1242,2025-05-10,Mouse,Electronics,1.0,787.0,West,787.0,5,May
+1686,C1150,2025-06-11,Lamp,Home,1.0,826.18,Central,826.18,6,Jun
+2674,C1338,2025-02-26,Air Conditioner,Appliances,2.0,37300.67,East,74601.34,2,Feb
+1160,C1136,2025-07-24,Smartphone,Electronics,1.0,33904.38,North,33904.38,7,Jul
+2000,C1025,2025-11-29,Dining Table,Home,1.0,19031.42,West,19031.42,11,Nov
+2298,C1277,2025-01-28,Shoes,Fashion,1.0,2471.93,South,2471.93,1,Jan
+2774,C1234,2025-11-21,Bedsheet,Home,1.0,1223.93,South,1223.93,11,Nov
+1203,C1245,2025-09-24,Microwave,Appliances,1.0,7911.07,East,7911.07,9,Sep
+2024,C1045,2025-06-15,Washing Machine,Appliances,1.0,27095.64,West,27095.64,6,Jun
+2530,C1241,2025-05-24,Smartphone,Electronics,1.0,31620.9,Central,31620.9,5,May
+2901,C1220,2025-05-27,Pen Pack,Stationery,2.0,137.22,South,274.44,5,May
+1113,C1280,2025-03-30,Blender,Appliances,1.0,3744.44,East,3744.44,3,Mar
+2804,C1325,2025-01-28,Smartphone,Electronics,1.0,34219.41,South,34219.41,1,Jan
+2404,C1299,2025-09-26,Shoes,Fashion,1.0,2404.86,West,2404.86,9,Sep
+1981,C1270,2025-04-22,Bedsheet,Home,1.0,1152.38,West,1152.38,4,Apr
+1923,C1104,2025-11-23,Shoes,Fashion,2.0,2541.55,South,5083.1,11,Nov
+2482,C1349,2025-02-14,Headphones,Electronics,3.0,2499.52,West,7498.5599999999995,2,Feb
+2707,C1313,2025-12-01,Pen Pack,Stationery,1.0,136.32,West,136.32,12,Dec
+2415,C1114,2025-02-02,Refrigerator,Appliances,1.0,45258.02,North,45258.02,2,Feb
+2881,C1038,2025-07-22,Backpack,Stationery,1.0,1394.13,North,1394.13,7,Jul
+1816,C1361,2025-06-11,Dining Table,Home,1.0,18381.33,South,18381.33,6,Jun
+2767,C1240,2025-04-18,Smartphone,Electronics,2.0,35196.83,East,70393.66,4,Apr
+2288,C1240,2025-12-30,Blender,Appliances,1.0,3780.64,South,3780.64,12,Dec
+1680,C1192,2025-12-27,Handbag,Fashion,1.0,2082.67,East,2082.67,12,Dec
+2094,C1227,2025-08-21,Curtains,Home,1.0,1374.44,South,1374.44,8,Aug
+1081,C1204,2025-10-12,T-Shirt,Fashion,1.0,544.07,East,544.07,10,Oct
+2757,C1070,2025-07-13,Refrigerator,Appliances,1.0,43782.38,South,43782.38,7,Jul
+2341,C1007,2025-07-12,Pen Pack,Stationery,2.0,152.08,West,304.16,7,Jul
+2529,C1242,2025-07-05,Dining Table,Home,2.0,18544.24,South,37088.48,7,Jul
+1753,C1150,2025-11-09,Sofa,Home,1.0,24249.27,North,24249.27,11,Nov
+2316,C1313,2025-04-16,Mouse,Electronics,2.0,771.94,East,1543.88,4,Apr
+2055,C1115,2025-07-01,Jacket,Fashion,5.0,3301.7,East,16508.5,7,Jul
+1243,C1358,2025-05-10,T-Shirt,Fashion,1.0,540.04,East,540.04,5,May
+2538,C1390,2025-12-14,Dining Table,Home,1.0,19488.64,South,19488.64,12,Dec
+1642,C1116,2025-07-06,Curtains,Home,1.0,1468.58,North,1468.58,7,Jul
+1697,C1221,2025-07-12,Blender,Appliances,1.0,3846.9,South,3846.9,7,Jul
+1210,C1112,2025-06-05,Air Conditioner,Appliances,3.0,36190.67,East,108572.01,6,Jun
+1771,C1367,2025-11-08,Jacket,Fashion,1.0,3366.4,Central,3366.4,11,Nov
+2751,C1313,2025-02-20,Jacket,Fashion,2.0,3347.01,West,6694.02,2,Feb
+1436,C1366,2025-02-21,Sofa,Home,1.0,23799.52,South,23799.52,2,Feb
+2064,C1007,2025-11-30,Backpack,Stationery,1.0,1364.25,South,1364.25,11,Nov
+1975,C1203,2025-02-04,Bedsheet,Home,1.0,1130.81,Central,1130.81,2,Feb
+1552,C1313,2025-09-14,Headphones,Electronics,1.0,2623.92,South,2623.92,9,Sep
+2392,C1186,2025-11-23,Bedsheet,Home,1.0,1107.3,West,1107.3,11,Nov
+2444,C1302,2025-09-24,Bedsheet,Home,1.0,1149.5,West,1149.5,9,Sep
+2014,C1241,2025-07-05,Shoes,Fashion,1.0,2559.37,Central,2559.37,7,Jul
+2882,C1069,2025-01-23,Jacket,Fashion,1.0,3459.44,South,3459.44,1,Jan
+1467,C1364,2025-07-25,Headphones,Electronics,2.0,2606.31,North,5212.62,7,Jul
+2744,C1378,2025-04-24,Lamp,Home,4.0,949.71,East,3798.84,4,Apr
+2303,C1230,2025-08-11,Backpack,Stationery,2.0,1307.1,East,2614.2,8,Aug
+1278,C1261,2025-08-07,Handbag,Fashion,2.0,2306.63,North,4613.26,8,Aug
+2070,C1382,2025-10-01,Sofa,Home,1.0,25693.36,West,25693.36,10,Oct
+2018,C1381,2025-04-30,Mouse,Electronics,1.0,802.76,West,802.76,4,Apr
+2319,C1204,2025-10-25,Notebook Set,Stationery,1.0,264.45,West,264.45,10,Oct
+1723,C1073,2025-01-19,T-Shirt,Fashion,2.0,612.4,East,1224.8,1,Jan
+2948,C1203,2025-08-04,Refrigerator,Appliances,1.0,38873.97,East,38873.97,8,Aug
+1787,C1247,2025-01-03,Mouse,Electronics,5.0,846.89,West,4234.45,1,Jan
+2810,C1331,2025-03-24,Air Conditioner,Appliances,2.0,37173.29,South,74346.58,3,Mar
+2306,C1154,2025-02-24,Lamp,Home,1.0,972.26,West,972.26,2,Feb
+2391,C1286,2025-04-06,Curtains,Home,1.0,1364.79,West,1364.79,4,Apr
+2610,C1138,2025-12-18,Headphones,Electronics,2.0,2562.51,North,5125.02,12,Dec
+1907,C1160,2025-08-07,T-Shirt,Fashion,2.0,649.06,East,1298.12,8,Aug
+1564,C1259,2025-01-14,Microwave,Appliances,3.0,7937.87,North,23813.61,1,Jan
+1389,C1280,2025-06-24,Notebook Set,Stationery,1.0,274.04,West,274.04,6,Jun
+1023,C1395,2025-12-08,Sofa,Home,1.0,25470.65,West,25470.65,12,Dec
+2577,C1221,2025-02-10,Lamp,Home,1.0,924.84,North,924.84,2,Feb
+1125,C1146,2025-06-02,Refrigerator,Appliances,1.0,40288.99,South,40288.99,6,Jun
+2243,C1223,2025-01-16,Washing Machine,Appliances,1.0,27496.13,North,27496.13,1,Jan
+1774,C1182,2025-04-09,Handbag,Fashion,1.0,2299.49,South,2299.49,4,Apr
+1881,C1107,2025-05-31,Microwave,Appliances,1.0,8775.45,Central,8775.45,5,May
+2145,C1375,2025-12-09,Microwave,Appliances,1.0,7914.17,South,7914.17,12,Dec
+2167,C1053,2025-05-06,Jeans,Fashion,1.0,1769.44,South,1769.44,5,May
+1051,C1025,2025-02-09,Jacket,Fashion,1.0,2931.35,West,2931.35,2,Feb
+2514,C1082,2025-09-12,Blender,Appliances,1.0,3460.79,South,3460.79,9,Sep
+2455,C1073,2025-02-25,Jeans,Fashion,2.0,1840.93,South,3681.86,2,Feb
+2106,C1230,2025-03-27,Bedsheet,Home,2.0,1143.87,North,2287.74,3,Mar
+1704,C1331,2025-09-24,Washing Machine,Appliances,1.0,28479.29,East,28479.29,9,Sep
+1483,C1366,2025-04-23,Refrigerator,Appliances,1.0,39879.08,North,39879.08,4,Apr
+2146,C1321,2025-12-22,Smartphone,Electronics,1.0,29547.19,Central,29547.19,12,Dec
+2907,C1274,2025-10-08,Dining Table,Home,1.0,16877.52,North,16877.52,10,Oct
+1067,C1203,2025-04-07,Jeans,Fashion,5.0,1826.33,West,9131.65,4,Apr
+2717,C1217,2025-11-18,Curtains,Home,1.0,1633.48,South,1633.48,11,Nov
+1734,C1198,2025-06-24,Shoes,Fashion,1.0,2385.31,East,2385.31,6,Jun
+2781,C1070,2025-11-25,Lamp,Home,3.0,945.21,Central,2835.63,11,Nov
+1802,C1050,2025-10-17,Keyboard,Electronics,1.0,1625.35,North,1625.35,10,Oct
+2543,C1383,2025-09-01,Dining Table,Home,1.0,18807.92,North,18807.92,9,Sep
+2467,C1069,2025-03-13,Air Conditioner,Appliances,1.0,32416.52,East,32416.52,3,Mar
+1908,C1378,2025-07-01,Lamp,Home,1.0,901.61,West,901.61,7,Jul
+1032,C1366,2025-12-01,Air Conditioner,Appliances,1.0,35332.12,South,35332.12,12,Dec
+1418,C1154,2025-04-10,Jeans,Fashion,1.0,1896.32,West,1896.32,4,Apr
+1882,C1140,2025-12-28,Keyboard,Electronics,2.0,1601.58,North,3203.16,12,Dec
+1633,C1314,2025-05-21,Curtains,Home,1.0,1365.54,North,1365.54,5,May
+2621,C1172,2025-08-24,Jacket,Fashion,2.0,2920.3,East,5840.6,8,Aug
+2436,C1314,2025-03-11,Air Conditioner,Appliances,2.0,34996.84,South,69993.68,3,Mar
+1065,C1161,2025-02-08,Smartphone,Electronics,3.0,32278.74,North,96836.22,2,Feb
+2618,C1385,2025-11-04,Microwave,Appliances,1.0,8056.19,South,8056.19,11,Nov
+2603,C1163,2025-10-31,Keyboard,Electronics,3.0,1647.51,East,4942.53,10,Oct
+1078,C1247,2025-11-09,Curtains,Home,1.0,1366.43,North,1366.43,11,Nov
+1492,C1228,2025-10-22,T-Shirt,Fashion,1.0,656.22,North,656.22,10,Oct
+2442,C1219,2025-01-10,Microwave,Appliances,1.0,8697.8,North,8697.8,1,Jan
+2772,C1107,2025-10-24,Air Conditioner,Appliances,2.0,33729.29,South,67458.58,10,Oct
+1533,C1002,2025-03-27,Jacket,Fashion,2.0,3222.82,West,6445.64,3,Mar
+1066,C1383,2025-01-15,Jeans,Fashion,1.0,1883.0,West,1883.0,1,Jan
+2827,C1379,2025-12-28,Notebook Set,Stationery,1.0,237.65,Central,237.65,12,Dec
+1297,C1261,2025-04-16,Keyboard,Electronics,1.0,1354.02,South,1354.02,4,Apr
+1592,C1292,2025-02-22,T-Shirt,Fashion,2.0,555.8,South,1111.6,2,Feb
+1768,C1267,2025-07-08,Bedsheet,Home,2.0,1084.55,South,2169.1,7,Jul
+1725,C1248,2025-09-04,Jeans,Fashion,1.0,1973.71,South,1973.71,9,Sep
+2422,C1379,2025-04-24,Backpack,Stationery,2.0,1361.21,North,2722.42,4,Apr
+1627,C1150,2025-02-28,Bedsheet,Home,1.0,1220.42,East,1220.42,2,Feb
+2646,C1214,2025-01-10,Headphones,Electronics,1.0,2610.76,West,2610.76,1,Jan
+2942,C1390,2025-02-25,Washing Machine,Appliances,1.0,26348.31,South,26348.31,2,Feb
+2213,C1256,2025-11-14,Backpack,Stationery,1.0,1495.92,South,1495.92,11,Nov
+2945,C1183,2025-06-21,Mouse,Electronics,1.0,781.97,West,781.97,6,Jun
+1252,C1331,2025-06-22,Bedsheet,Home,2.0,1314.21,North,2628.42,6,Jun
+2816,C1008,2025-10-31,Laptop,Electronics,2.0,49704.28,South,99408.56,10,Oct
+2353,C1101,2025-10-06,Pen Pack,Stationery,1.0,152.46,South,152.46,10,Oct
+2899,C1268,2025-06-04,Air Conditioner,Appliances,1.0,38216.08,West,38216.08,6,Jun
+1983,C1178,2025-12-22,Sofa,Home,2.0,26168.21,North,52336.42,12,Dec
+2769,C1266,2025-12-15,Jeans,Fashion,1.0,1916.63,North,1916.63,12,Dec
+1707,C1193,2025-02-20,Dining Table,Home,1.0,18726.26,Central,18726.26,2,Feb
+1488,C1313,2025-07-21,Air Conditioner,Appliances,1.0,33444.97,Central,33444.97,7,Jul
+1274,C1062,2025-07-08,Dining Table,Home,1.0,18838.09,West,18838.09,7,Jul
+2517,C1321,2025-11-21,Backpack,Stationery,2.0,1504.6,East,3009.2,11,Nov
+2749,C1197,2025-02-25,Dining Table,Home,1.0,17632.82,South,17632.82,2,Feb
+1964,C1264,2025-12-07,T-Shirt,Fashion,3.0,552.23,West,1656.69,12,Dec
+1878,C1279,2025-12-28,Jacket,Fashion,1.0,2964.02,South,2964.02,12,Dec
+2950,C1258,2025-11-27,Notebook Set,Stationery,1.0,267.11,South,267.11,11,Nov
+2809,C1024,2025-02-04,Shoes,Fashion,1.0,2519.39,Central,2519.39,2,Feb
+1412,C1313,2025-07-17,Curtains,Home,1.0,1632.9,South,1632.9,7,Jul
+1668,C1139,2025-08-09,Smartphone,Electronics,1.0,30037.99,South,30037.99,8,Aug
+1150,C1200,2025-08-14,Washing Machine,Appliances,1.0,26614.05,Central,26614.05,8,Aug
+1645,C1336,2025-05-05,Jeans,Fashion,3.0,1956.35,East,5869.049999999999,5,May
+2601,C1048,2025-11-17,Microwave,Appliances,1.0,8323.87,North,8323.87,11,Nov
+1219,C1351,2025-10-20,Backpack,Stationery,1.0,1409.9,East,1409.9,10,Oct
+1240,C1130,2025-08-26,Lamp,Home,2.0,835.06,North,1670.12,8,Aug
+2132,C1284,2025-08-17,Washing Machine,Appliances,1.0,25648.1,East,25648.1,8,Aug
+2217,C1196,2025-11-13,Blender,Appliances,2.0,3408.29,South,6816.58,11,Nov
+1793,C1140,2025-07-11,Smartphone,Electronics,1.0,29871.74,East,29871.74,7,Jul
+1192,C1215,2025-05-31,Refrigerator,Appliances,1.0,40678.29,North,40678.29,5,May
+1334,C1052,2025-03-25,Washing Machine,Appliances,1.0,30670.08,North,30670.08,3,Mar
+2318,C1256,2025-03-30,Jeans,Fashion,1.0,1718.01,South,1718.01,3,Mar
+2321,C1019,2025-03-28,T-Shirt,Fashion,1.0,653.02,Central,653.02,3,Mar
+1963,C1104,2025-09-21,T-Shirt,Fashion,2.0,640.66,South,1281.32,9,Sep
+2317,C1282,2025-08-30,Lamp,Home,2.0,952.09,East,1904.18,8,Aug
+2946,C1257,2025-07-08,Laptop,Electronics,1.0,58511.54,North,58511.54,7,Jul
+2648,C1390,2025-03-10,Refrigerator,Appliances,1.0,42618.69,West,42618.69,3,Mar
+2693,C1396,2025-06-06,Smartphone,Electronics,3.0,29300.96,West,87902.88,6,Jun
+1583,C1320,2025-05-08,Headphones,Electronics,2.0,2489.25,North,4978.5,5,May
+2905,C1055,2025-03-27,Blender,Appliances,1.0,3331.33,North,3331.33,3,Mar
+2669,C1121,2025-12-16,Microwave,Appliances,1.0,7699.41,South,7699.41,12,Dec
+1840,C1245,2025-07-08,Lamp,Home,2.0,943.49,West,1886.98,7,Jul
+1628,C1291,2025-11-28,Washing Machine,Appliances,1.0,28888.82,West,28888.82,11,Nov
+1324,C1196,2025-08-04,Curtains,Home,1.0,1545.5,South,1545.5,8,Aug
+2639,C1274,2025-05-05,Notebook Set,Stationery,1.0,236.85,South,236.85,5,May
+2161,C1127,2025-02-11,Headphones,Electronics,1.0,2514.79,South,2514.79,2,Feb
+1779,C1357,2025-02-03,Bedsheet,Home,2.0,1286.09,South,2572.18,2,Feb
+2077,C1229,2025-08-28,Curtains,Home,2.0,1463.61,South,2927.22,8,Aug
+1940,C1396,2025-01-13,Jacket,Fashion,1.0,2946.83,Central,2946.83,1,Jan
+1438,C1001,2025-06-10,Air Conditioner,Appliances,1.0,33111.76,Central,33111.76,6,Jun
+1120,C1134,2025-04-18,Refrigerator,Appliances,1.0,42169.41,South,42169.41,4,Apr
+2356,C1178,2025-03-27,Backpack,Stationery,2.0,1389.55,North,2779.1,3,Mar
+2559,C1264,2025-03-19,Jeans,Fashion,2.0,1764.7,East,3529.4,3,Mar
+2027,C1338,2025-01-28,T-Shirt,Fashion,1.0,602.43,West,602.43,1,Jan
+2254,C1376,2025-07-17,Curtains,Home,1.0,1402.74,East,1402.74,7,Jul
+2375,C1231,2025-06-15,Blender,Appliances,1.0,3290.33,East,3290.33,6,Jun
+1077,C1336,2025-02-24,Pen Pack,Stationery,1.0,160.12,South,160.12,2,Feb
+2054,C1052,2025-04-26,Pen Pack,Stationery,1.0,157.04,East,157.04,4,Apr
+1901,C1082,2025-07-13,Dining Table,Home,1.0,16471.09,South,16471.09,7,Jul
+1372,C1341,2025-07-23,Shoes,Fashion,1.0,2432.3,East,2432.3,7,Jul
+2859,C1115,2025-09-11,Mouse,Electronics,1.0,816.16,West,816.16,9,Sep
+2955,C1306,2025-08-28,Jeans,Fashion,1.0,1640.19,North,1640.19,8,Aug
+2971,C1366,2025-07-12,Mouse,Electronics,1.0,793.65,South,793.65,7,Jul
+1942,C1139,2025-12-28,Sofa,Home,1.0,26111.08,West,26111.08,12,Dec
+1578,C1025,2025-03-25,Handbag,Fashion,1.0,2012.92,Central,2012.92,3,Mar
+1820,C1386,2025-10-09,Bedsheet,Home,4.0,1309.36,West,5237.44,10,Oct
+2465,C1303,2025-03-23,Washing Machine,Appliances,1.0,28047.82,East,28047.82,3,Mar
+2964,C1165,2025-07-05,Shoes,Fashion,1.0,2703.05,West,2703.05,7,Jul
+2952,C1247,2025-01-30,Lamp,Home,4.0,893.72,South,3574.88,1,Jan
+2376,C1261,2025-07-25,Mouse,Electronics,1.0,816.91,South,816.91,7,Jul
+1887,C1097,2025-11-03,Curtains,Home,1.0,1369.14,North,1369.14,11,Nov
+1969,C1112,2025-05-15,Shoes,Fashion,1.0,2620.84,West,2620.84,5,May
+2593,C1230,2025-04-19,Blender,Appliances,4.0,3217.61,Central,12870.44,4,Apr
+1786,C1325,2025-06-14,Handbag,Fashion,1.0,2221.52,East,2221.52,6,Jun
+2984,C1388,2025-05-23,Jacket,Fashion,1.0,3350.06,South,3350.06,5,May
+2677,C1391,2025-06-03,Bedsheet,Home,4.0,1090.7,North,4362.8,6,Jun
+2605,C1094,2025-02-22,Lamp,Home,3.0,846.21,West,2538.63,2,Feb
+1302,C1328,2025-03-23,Lamp,Home,5.0,941.55,North,4707.75,3,Mar
+1690,C1185,2025-03-28,Lamp,Home,1.0,941.18,East,941.18,3,Mar
+1813,C1366,2025-11-17,Laptop,Electronics,1.0,58533.75,Central,58533.75,11,Nov
+2062,C1070,2025-10-22,Jeans,Fashion,1.0,1642.65,North,1642.65,10,Oct
+1237,C1156,2025-12-02,Handbag,Fashion,2.0,2361.94,North,4723.88,12,Dec
+2116,C1107,2025-06-27,Air Conditioner,Appliances,1.0,31727.41,Central,31727.41,6,Jun
+2352,C1304,2025-03-18,Washing Machine,Appliances,1.0,25288.78,South,25288.78,3,Mar
+1500,C1292,2025-10-10,T-Shirt,Fashion,1.0,657.24,South,657.24,10,Oct
+2793,C1358,2025-05-27,Air Conditioner,Appliances,2.0,35025.04,Central,70050.08,5,May
+2080,C1279,2025-12-01,Dining Table,Home,2.0,18204.62,South,36409.24,12,Dec
+2327,C1278,2025-10-02,Blender,Appliances,2.0,3591.31,South,7182.62,10,Oct
+1795,C1243,2025-10-18,Air Conditioner,Appliances,2.0,34455.35,West,68910.7,10,Oct
+2919,C1298,2025-12-25,Shoes,Fashion,2.0,2539.81,North,5079.62,12,Dec
+2527,C1210,2025-11-29,Sofa,Home,2.0,25521.3,South,51042.6,11,Nov
+2927,C1095,2025-11-25,Notebook Set,Stationery,1.0,268.14,South,268.14,11,Nov
+1991,C1197,2025-04-24,Refrigerator,Appliances,3.0,40051.18,West,120153.54000000001,4,Apr
+2572,C1154,2025-12-11,Bedsheet,Home,3.0,1276.18,North,3828.54,12,Dec
+1935,C1393,2025-06-17,Mouse,Electronics,1.0,848.02,West,848.02,6,Jun
+1388,C1218,2025-09-06,Backpack,Stationery,1.0,1368.23,South,1368.23,9,Sep
+2466,C1349,2025-11-07,Mouse,Electronics,1.0,783.32,North,783.32,11,Nov
+1391,C1183,2025-03-04,Microwave,Appliances,1.0,7677.5,West,7677.5,3,Mar
+1744,C1087,2025-11-15,Handbag,Fashion,1.0,2220.65,West,2220.65,11,Nov
+1353,C1017,2025-02-10,Jacket,Fashion,1.0,3134.09,West,3134.09,2,Feb
+2218,C1102,2025-12-27,T-Shirt,Fashion,2.0,559.16,South,1118.32,12,Dec
+1236,C1344,2025-06-15,Handbag,Fashion,1.0,2200.51,West,2200.51,6,Jun
+2703,C1115,2025-01-18,T-Shirt,Fashion,1.0,580.47,South,580.47,1,Jan
+1481,C1358,2025-01-02,Air Conditioner,Appliances,1.0,36240.07,West,36240.07,1,Jan
+1568,C1189,2025-04-22,Lamp,Home,1.0,840.55,North,840.55,4,Apr
+2141,C1327,2025-10-02,Air Conditioner,Appliances,3.0,34133.61,Central,102400.83,10,Oct
+2678,C1062,2025-01-16,Keyboard,Electronics,1.0,1616.27,North,1616.27,1,Jan
+2898,C1087,2025-04-11,Refrigerator,Appliances,1.0,42664.56,South,42664.56,4,Apr
+2562,C1126,2025-08-04,Sofa,Home,1.0,24427.11,South,24427.11,8,Aug
+1121,C1009,2025-09-26,Handbag,Fashion,1.0,2415.75,East,2415.75,9,Sep
+2724,C1086,2025-08-23,Washing Machine,Appliances,2.0,26493.27,South,52986.54,8,Aug
+2025,C1170,2025-10-31,Mouse,Electronics,2.0,824.02,North,1648.04,10,Oct
+2087,C1186,2025-10-25,Headphones,Electronics,1.0,2301.25,South,2301.25,10,Oct
+2273,C1118,2025-08-04,Curtains,Home,1.0,1516.45,North,1516.45,8,Aug
+1927,C1159,2025-04-16,Laptop,Electronics,1.0,57720.27,South,57720.27,4,Apr
+1516,C1001,2025-01-23,Dining Table,Home,1.0,17099.85,South,17099.85,1,Jan
+1224,C1076,2025-07-15,Shoes,Fashion,1.0,2433.48,South,2433.48,7,Jul
+2474,C1140,2025-12-11,Jacket,Fashion,1.0,3219.75,Central,3219.75,12,Dec
+1844,C1390,2025-02-18,Sofa,Home,2.0,25565.76,West,51131.52,2,Feb
+2246,C1395,2025-10-04,Jacket,Fashion,3.0,2960.82,West,8882.460000000001,10,Oct
+1053,C1393,2025-12-01,T-Shirt,Fashion,3.0,620.24,East,1860.72,12,Dec
+2840,C1034,2025-02-18,Laptop,Electronics,1.0,51598.9,South,51598.9,2,Feb
+1486,C1139,2025-02-16,Pen Pack,Stationery,1.0,144.97,South,144.97,2,Feb
+2911,C1197,2025-06-27,Lamp,Home,1.0,876.73,North,876.73,6,Jun
+1819,C1065,2025-02-14,Notebook Set,Stationery,2.0,245.07,North,490.14,2,Feb
+1156,C1226,2025-01-08,Lamp,Home,1.0,846.67,West,846.67,1,Jan
+2367,C1165,2025-09-14,Lamp,Home,1.0,976.36,South,976.36,9,Sep
+1601,C1199,2025-01-13,Refrigerator,Appliances,2.0,42108.55,West,84217.1,1,Jan
+2599,C1233,2025-07-18,T-Shirt,Fashion,1.0,584.17,South,584.17,7,Jul
+1249,C1261,2025-01-14,Mouse,Electronics,1.0,778.84,North,778.84,1,Jan
+1762,C1182,2025-02-11,Blender,Appliances,1.0,3357.02,North,3357.02,2,Feb
+2824,C1349,2025-03-24,Mouse,Electronics,1.0,847.93,South,847.93,3,Mar
+2131,C1093,2025-03-18,Sofa,Home,4.0,24858.49,Central,99433.96,3,Mar
+1543,C1142,2025-07-11,Air Conditioner,Appliances,1.0,32482.27,West,32482.27,7,Jul
+1794,C1055,2025-12-23,Shoes,Fashion,1.0,2448.38,East,2448.38,12,Dec
+2142,C1292,2025-04-01,Handbag,Fashion,1.0,2274.43,West,2274.43,4,Apr
+2737,C1286,2025-05-14,Sofa,Home,1.0,23572.78,West,23572.78,5,May
+1629,C1313,2025-08-08,Shoes,Fashion,3.0,2398.18,Central,7194.539999999999,8,Aug
+1151,C1178,2025-10-12,Bedsheet,Home,1.0,1285.01,West,1285.01,10,Oct
+2638,C1249,2025-12-08,Notebook Set,Stationery,1.0,245.72,West,245.72,12,Dec
+1292,C1069,2025-07-17,Sofa,Home,2.0,22620.96,East,45241.92,7,Jul
+1382,C1249,2025-04-09,Sofa,Home,2.0,23536.55,West,47073.1,4,Apr
+1687,C1170,2025-07-25,T-Shirt,Fashion,1.0,625.77,West,625.77,7,Jul
+2368,C1113,2025-11-04,Laptop,Electronics,1.0,54217.76,North,54217.76,11,Nov
+2225,C1001,2025-05-28,Washing Machine,Appliances,1.0,28933.57,East,28933.57,5,May
+1898,C1280,2025-03-25,Dining Table,Home,2.0,16934.38,North,33868.76,3,Mar
+1855,C1279,2025-02-03,Dining Table,Home,1.0,16894.33,North,16894.33,2,Feb
+2072,C1112,2025-07-29,Air Conditioner,Appliances,1.0,38135.0,South,38135.0,7,Jul
+2993,C1261,2025-04-23,Handbag,Fashion,1.0,2325.88,North,2325.88,4,Apr
+2524,C1207,2025-04-06,Washing Machine,Appliances,2.0,28764.0,South,57528.0,4,Apr
+2684,C1264,2025-12-09,Handbag,Fashion,2.0,1983.42,North,3966.84,12,Dec
+1892,C1050,2025-03-31,Mouse,Electronics,1.0,812.35,East,812.35,3,Mar
+2753,C1035,2025-03-12,Backpack,Stationery,1.0,1425.51,Central,1425.51,3,Mar
+2997,C1265,2025-12-18,Blender,Appliances,3.0,3555.61,South,10666.83,12,Dec
+2365,C1296,2025-05-21,Headphones,Electronics,2.0,2651.65,Central,5303.3,5,May
+1616,C1276,2025-10-17,Backpack,Stationery,1.0,1531.06,North,1531.06,10,Oct
+1155,C1081,2025-09-28,Microwave,Appliances,1.0,8242.67,South,8242.67,9,Sep
+2194,C1253,2025-06-18,Pen Pack,Stationery,2.0,161.18,North,322.36,6,Jun
+2710,C1280,2025-04-25,Jeans,Fashion,1.0,1772.31,South,1772.31,4,Apr
+2991,C1165,2025-02-25,Lamp,Home,2.0,963.23,West,1926.46,2,Feb
+2777,C1246,2025-06-25,Pen Pack,Stationery,2.0,162.29,North,324.58,6,Jun
+1323,C1349,2025-03-01,Air Conditioner,Appliances,1.0,37927.46,South,37927.46,3,Mar
+2544,C1261,2025-09-13,Sofa,Home,2.0,23380.45,East,46760.9,9,Sep
+1083,C1230,2025-02-18,Pen Pack,Stationery,5.0,137.56,South,687.8,2,Feb
+1513,C1011,2025-08-30,Curtains,Home,2.0,1434.31,South,2868.62,8,Aug
+2523,C1303,2025-03-01,Curtains,Home,1.0,1543.21,North,1543.21,3,Mar
+2908,C1146,2025-12-08,Shoes,Fashion,1.0,2615.82,South,2615.82,12,Dec
+1930,C1203,2025-11-10,Smartphone,Electronics,1.0,29210.21,South,29210.21,11,Nov
+2629,C1395,2025-01-10,Curtains,Home,1.0,1490.94,West,1490.94,1,Jan
+2358,C1263,2025-02-25,Lamp,Home,1.0,839.25,West,839.25,2,Feb
+1011,C1182,2025-02-27,Bedsheet,Home,1.0,1082.72,West,1082.72,2,Feb
+1832,C1052,2025-11-02,Jacket,Fashion,1.0,3099.42,Central,3099.42,11,Nov
+1033,C1249,2025-05-18,Washing Machine,Appliances,2.0,29106.79,Central,58213.58,5,May
+2512,C1305,2025-06-30,Jacket,Fashion,2.0,2989.14,West,5978.28,6,Jun
+1414,C1274,2025-08-23,Handbag,Fashion,1.0,2041.21,East,2041.21,8,Aug
+1581,C1393,2025-06-15,Pen Pack,Stationery,2.0,161.95,West,323.9,6,Jun
+2407,C1274,2025-06-03,Refrigerator,Appliances,1.0,43573.18,North,43573.18,6,Jun
+2943,C1033,2025-01-10,Blender,Appliances,5.0,3849.53,West,19247.65,1,Jan
+2489,C1104,2025-07-31,Mouse,Electronics,2.0,773.41,South,1546.82,7,Jul
+2902,C1395,2025-09-06,Smartphone,Electronics,1.0,31118.69,East,31118.69,9,Sep
+1615,C1226,2025-05-17,Dining Table,Home,1.0,16868.64,South,16868.64,5,May
+2046,C1373,2025-03-25,T-Shirt,Fashion,1.0,635.27,East,635.27,3,Mar
+2015,C1139,2025-10-05,T-Shirt,Fashion,3.0,598.42,West,1795.2599999999998,10,Oct
+1090,C1080,2025-03-08,Shoes,Fashion,2.0,2302.05,West,4604.1,3,Mar
+2697,C1043,2025-10-13,Laptop,Electronics,2.0,59908.91,Central,119817.82,10,Oct
+1602,C1165,2025-05-29,Refrigerator,Appliances,1.0,39233.95,North,39233.95,5,May
+2238,C1017,2025-07-23,T-Shirt,Fashion,4.0,573.05,North,2292.2,7,Jul
+2835,C1261,2025-02-22,Sofa,Home,1.0,24082.98,Central,24082.98,2,Feb
+1134,C1240,2025-05-03,Smartphone,Electronics,1.0,31727.57,North,31727.57,5,May
+2371,C1396,2025-08-19,Refrigerator,Appliances,1.0,39958.4,North,39958.4,8,Aug
+1556,C1275,2025-10-26,T-Shirt,Fashion,5.0,551.39,Central,2756.95,10,Oct
+2032,C1020,2025-12-07,Headphones,Electronics,1.0,2661.33,South,2661.33,12,Dec
+2563,C1140,2025-10-01,Dining Table,Home,1.0,18559.5,Central,18559.5,10,Oct
+1321,C1399,2025-05-11,Backpack,Stationery,1.0,1296.35,East,1296.35,5,May
+2768,C1395,2025-08-06,Refrigerator,Appliances,1.0,37826.22,South,37826.22,8,Aug
+2212,C1273,2025-10-13,Sofa,Home,1.0,25044.71,Central,25044.71,10,Oct
+2735,C1305,2025-11-14,Keyboard,Electronics,1.0,1645.58,Central,1645.58,11,Nov
+1635,C1322,2025-09-02,Pen Pack,Stationery,2.0,157.86,North,315.72,9,Sep
+1553,C1113,2025-11-12,Notebook Set,Stationery,2.0,269.42,North,538.84,11,Nov
+2329,C1284,2025-01-05,Laptop,Electronics,1.0,50315.94,West,50315.94,1,Jan
+2056,C1023,2025-09-24,Notebook Set,Stationery,1.0,230.5,West,230.5,9,Sep
+2556,C1183,2025-07-29,Blender,Appliances,1.0,3166.2,North,3166.2,7,Jul
+1797,C1261,2025-03-10,T-Shirt,Fashion,2.0,577.39,Central,1154.78,3,Mar
+2773,C1241,2025-10-07,Microwave,Appliances,2.0,8431.89,South,16863.78,10,Oct
+2265,C1025,2025-01-04,Jeans,Fashion,1.0,1930.6,West,1930.6,1,Jan
+2708,C1203,2025-12-10,Jeans,Fashion,1.0,1885.4,South,1885.4,12,Dec
+1175,C1033,2025-12-16,Curtains,Home,1.0,1427.3,Central,1427.3,12,Dec
+1767,C1063,2025-03-20,Air Conditioner,Appliances,1.0,36449.11,East,36449.11,3,Mar
+1246,C1310,2025-09-09,Lamp,Home,1.0,828.19,East,828.19,9,Sep
+2081,C1007,2025-08-01,Keyboard,Electronics,1.0,1514.96,East,1514.96,8,Aug
+2734,C1256,2025-05-10,Jacket,Fashion,1.0,3476.98,South,3476.98,5,May
+1146,C1337,2025-07-15,Curtains,Home,1.0,1629.61,North,1629.61,7,Jul
+1091,C1230,2025-03-19,Shoes,Fashion,1.0,2299.72,East,2299.72,3,Mar
+2417,C1275,2025-11-22,Dining Table,Home,2.0,18548.95,North,37097.9,11,Nov
+1683,C1193,2025-06-25,Jacket,Fashion,2.0,3278.55,North,6557.1,6,Jun
+1311,C1069,2025-02-27,Lamp,Home,1.0,852.98,West,852.98,2,Feb
+2384,C1005,2025-09-01,Blender,Appliances,1.0,3420.94,South,3420.94,9,Sep
+1094,C1358,2025-01-11,Refrigerator,Appliances,2.0,45298.44,South,90596.88,1,Jan
+2565,C1240,2025-07-13,Smartphone,Electronics,1.0,32382.88,North,32382.88,7,Jul
+1925,C1228,2025-07-23,Lamp,Home,2.0,872.65,North,1745.3,7,Jul
+2683,C1257,2025-10-28,Jeans,Fashion,1.0,1936.89,West,1936.89,10,Oct
+2036,C1011,2025-03-10,Pen Pack,Stationery,4.0,159.53,South,638.12,3,Mar
+2401,C1052,2025-07-30,Backpack,Stationery,1.0,1336.97,West,1336.97,7,Jul
+1244,C1062,2025-12-11,Washing Machine,Appliances,1.0,28360.87,North,28360.87,12,Dec
+2112,C1315,2025-06-12,T-Shirt,Fashion,1.0,658.6,South,658.6,6,Jun
+1215,C1001,2025-01-26,Pen Pack,Stationery,2.0,159.58,North,319.16,1,Jan
+2978,C1048,2025-10-05,Jeans,Fashion,2.0,1652.03,North,3304.06,10,Oct
+2198,C1034,2025-11-27,Keyboard,Electronics,3.0,1489.65,Central,4468.950000000001,11,Nov
+1999,C1069,2025-05-10,Dining Table,Home,1.0,16695.84,North,16695.84,5,May
+1854,C1231,2025-04-29,Shoes,Fashion,2.0,2714.3,Central,5428.6,4,Apr
+1426,C1165,2025-06-24,Laptop,Electronics,2.0,52930.5,North,105861.0,6,Jun
+2760,C1320,2025-11-30,Blender,Appliances,2.0,3357.15,Central,6714.3,11,Nov
+2143,C1119,2025-06-01,Bedsheet,Home,1.0,1269.72,West,1269.72,6,Jun
+2144,C1248,2025-01-12,Microwave,Appliances,1.0,8398.4,South,8398.4,1,Jan
+1227,C1398,2025-10-13,Smartphone,Electronics,5.0,31122.84,South,155614.2,10,Oct
+2624,C1091,2025-04-17,Mouse,Electronics,2.0,851.27,South,1702.54,4,Apr
+1001,C1045,2025-08-05,Microwave,Appliances,1.0,8054.92,South,8054.92,8,Aug
+2419,C1163,2025-09-20,Notebook Set,Stationery,1.0,273.28,South,273.28,9,Sep
+1402,C1088,2025-04-30,Smartphone,Electronics,2.0,30598.43,South,61196.86,4,Apr
+2429,C1130,2025-10-01,Washing Machine,Appliances,1.0,26161.58,Central,26161.58,10,Oct
+2104,C1279,2025-12-29,Bedsheet,Home,4.0,1278.63,North,5114.52,12,Dec
+1085,C1076,2025-01-19,Bedsheet,Home,2.0,1170.65,North,2341.3,1,Jan
+1163,C1104,2025-03-27,Lamp,Home,1.0,835.65,North,835.65,3,Mar
+1115,C1399,2025-12-01,Notebook Set,Stationery,1.0,248.66,West,248.66,12,Dec
+1671,C1261,2025-10-27,Sofa,Home,1.0,24302.37,North,24302.37,10,Oct
+2175,C1336,2025-11-01,Backpack,Stationery,1.0,1516.25,East,1516.25,11,Nov
+2525,C1350,2025-08-22,Jeans,Fashion,1.0,1774.98,South,1774.98,8,Aug
+2706,C1203,2025-01-09,Handbag,Fashion,1.0,2086.44,East,2086.44,1,Jan
+2393,C1073,2025-03-08,Air Conditioner,Appliances,1.0,33712.03,West,33712.03,3,Mar
+1890,C1115,2025-07-26,Lamp,Home,1.0,880.88,South,880.88,7,Jul
+2502,C1286,2025-05-05,Microwave,Appliances,3.0,8153.89,Central,24461.670000000002,5,May
+1626,C1002,2025-08-25,Backpack,Stationery,2.0,1331.1,North,2662.2,8,Aug
+2956,C1007,2025-03-28,Handbag,Fashion,1.0,2086.83,South,2086.83,3,Mar
+1953,C1050,2025-06-28,Jacket,Fashion,2.0,3476.7,South,6953.4,6,Jun
+1808,C1139,2025-01-24,T-Shirt,Fashion,4.0,659.03,East,2636.12,1,Jan
+1259,C1188,2025-03-28,Bedsheet,Home,2.0,1116.04,West,2232.08,3,Mar
+1625,C1235,2025-05-18,Backpack,Stationery,1.0,1455.91,South,1455.91,5,May
+1827,C1381,2025-06-04,Blender,Appliances,1.0,3637.26,West,3637.26,6,Jun
+1235,C1245,2025-05-23,Backpack,Stationery,2.0,1305.29,Central,2610.58,5,May
+1136,C1287,2025-11-24,Smartphone,Electronics,1.0,31414.1,West,31414.1,11,Nov
+1617,C1001,2025-12-26,Pen Pack,Stationery,2.0,154.86,East,309.72,12,Dec
+2957,C1139,2025-05-02,Mouse,Electronics,1.0,852.12,South,852.12,5,May
+1837,C1373,2025-06-30,Lamp,Home,1.0,983.08,North,983.08,6,Jun
+1843,C1085,2025-07-31,Jeans,Fashion,1.0,1794.49,North,1794.49,7,Jul
+1960,C1261,2025-09-18,T-Shirt,Fashion,1.0,576.83,North,576.83,9,Sep
+1593,C1091,2025-04-06,Bedsheet,Home,3.0,1177.57,Central,3532.71,4,Apr
+2315,C1050,2025-02-11,Backpack,Stationery,1.0,1396.73,South,1396.73,2,Feb
+2526,C1011,2025-07-14,Bedsheet,Home,2.0,1149.41,Central,2298.82,7,Jul
+2292,C1009,2025-05-06,Jeans,Fashion,1.0,1853.95,East,1853.95,5,May
+1344,C1030,2025-11-28,Laptop,Electronics,1.0,49776.56,Central,49776.56,11,Nov
+2845,C1366,2025-03-13,Smartphone,Electronics,1.0,34390.23,East,34390.23,3,Mar
+2730,C1086,2025-03-16,T-Shirt,Fashion,1.0,555.71,West,555.71,3,Mar
+1294,C1075,2025-12-22,Microwave,Appliances,3.0,7896.29,North,23688.87,12,Dec
+1365,C1140,2025-10-04,Backpack,Stationery,1.0,1488.68,West,1488.68,10,Oct
+1179,C1367,2025-01-21,Dining Table,Home,1.0,17581.85,West,17581.85,1,Jan
+1660,C1130,2025-11-29,Curtains,Home,1.0,1362.08,East,1362.08,11,Nov
+1997,C1390,2025-07-23,Laptop,Electronics,1.0,52793.65,West,52793.65,7,Jul
+1015,C1034,2025-02-16,Mouse,Electronics,1.0,831.27,East,831.27,2,Feb
+2111,C1052,2025-12-11,Jeans,Fashion,1.0,1772.93,West,1772.93,12,Dec
+2395,C1245,2025-05-07,Curtains,Home,1.0,1428.75,South,1428.75,5,May
+1166,C1235,2025-04-16,Lamp,Home,2.0,934.77,North,1869.54,4,Apr
+2877,C1230,2025-10-23,T-Shirt,Fashion,2.0,628.78,East,1257.56,10,Oct
+2360,C1261,2025-10-21,Dining Table,Home,1.0,18677.22,South,18677.22,10,Oct
+1060,C1396,2025-10-23,Smartphone,Electronics,1.0,29959.89,West,29959.89,10,Oct
+1710,C1381,2025-08-23,Backpack,Stationery,1.0,1481.2,Central,1481.2,8,Aug
+1677,C1107,2025-10-23,Keyboard,Electronics,1.0,1380.85,North,1380.85,10,Oct
+2379,C1257,2025-08-23,Jeans,Fashion,1.0,1904.49,North,1904.49,8,Aug
+1781,C1095,2025-03-16,Washing Machine,Appliances,1.0,26913.86,West,26913.86,3,Mar
+1425,C1366,2025-08-16,Air Conditioner,Appliances,1.0,31569.47,North,31569.47,8,Aug
+1293,C1123,2025-03-10,Notebook Set,Stationery,2.0,227.81,West,455.62,3,Mar
+2066,C1117,2025-08-02,Microwave,Appliances,1.0,8538.3,North,8538.3,8,Aug
+2854,C1023,2025-06-01,Handbag,Fashion,1.0,2126.54,East,2126.54,6,Jun
+1330,C1256,2025-05-23,Keyboard,Electronics,1.0,1609.92,North,1609.92,5,May
+1430,C1257,2025-06-09,Jeans,Fashion,1.0,1936.53,West,1936.53,6,Jun
+2013,C1235,2025-04-16,Microwave,Appliances,3.0,8590.33,West,25770.989999999998,4,Apr
+1080,C1373,2025-07-01,Sofa,Home,3.0,22664.23,North,67992.69,7,Jul
+2053,C1134,2025-09-13,Handbag,Fashion,1.0,2097.71,North,2097.71,9,Sep
+1938,C1002,2025-01-22,Air Conditioner,Appliances,1.0,33080.88,South,33080.88,1,Jan
+1835,C1362,2025-02-16,Keyboard,Electronics,2.0,1635.62,West,3271.24,2,Feb
+1750,C1248,2025-06-22,Pen Pack,Stationery,1.0,136.78,North,136.78,6,Jun
+1891,C1376,2025-06-16,Air Conditioner,Appliances,1.0,33599.51,East,33599.51,6,Jun
+1255,C1154,2025-02-11,Air Conditioner,Appliances,1.0,37516.96,West,37516.96,2,Feb
+2732,C1249,2025-11-20,Mouse,Electronics,1.0,822.05,South,822.05,11,Nov
+2483,C1147,2025-01-18,Air Conditioner,Appliances,1.0,37455.45,East,37455.45,1,Jan
+2954,C1240,2025-07-14,Washing Machine,Appliances,1.0,26633.49,North,26633.49,7,Jul
+2408,C1169,2025-03-29,Air Conditioner,Appliances,1.0,36795.77,East,36795.77,3,Mar
+2338,C1264,2025-02-23,Backpack,Stationery,1.0,1518.17,West,1518.17,2,Feb
+2109,C1085,2025-06-15,Air Conditioner,Appliances,1.0,38221.53,South,38221.53,6,Jun
+1137,C1020,2025-10-11,Refrigerator,Appliances,1.0,38480.79,North,38480.79,10,Oct
+2136,C1057,2025-12-06,Sofa,Home,1.0,24170.52,South,24170.52,12,Dec
+2219,C1275,2025-10-10,Jeans,Fashion,1.0,1843.74,South,1843.74,10,Oct
+1853,C1051,2025-11-24,Mouse,Electronics,1.0,751.44,South,751.44,11,Nov
+2203,C1344,2025-10-03,Notebook Set,Stationery,1.0,228.48,North,228.48,10,Oct
+2883,C1088,2025-11-14,Backpack,Stationery,1.0,1381.91,North,1381.91,11,Nov
+1724,C1241,2025-08-17,Headphones,Electronics,2.0,2255.25,West,4510.5,8,Aug
+1860,C1281,2025-12-28,Notebook Set,Stationery,1.0,265.26,South,265.26,12,Dec
+1970,C1118,2025-05-09,Lamp,Home,2.0,865.05,North,1730.1,5,May
+1497,C1247,2025-09-05,Pen Pack,Stationery,1.0,163.17,East,163.17,9,Sep
+1951,C1328,2025-02-16,Bedsheet,Home,1.0,1091.83,South,1091.83,2,Feb
+1806,C1117,2025-12-29,Laptop,Electronics,1.0,59251.53,South,59251.53,12,Dec
+1130,C1094,2025-09-16,Smartphone,Electronics,1.0,31258.18,West,31258.18,9,Sep
+1338,C1226,2025-06-10,Shoes,Fashion,1.0,2381.66,South,2381.66,6,Jun
+2992,C1385,2025-09-15,T-Shirt,Fashion,1.0,607.58,South,607.58,9,Sep
+1609,C1007,2025-08-15,Washing Machine,Appliances,2.0,28138.52,South,56277.04,8,Aug
+2149,C1280,2025-08-15,Blender,Appliances,1.0,3517.15,East,3517.15,8,Aug
+1196,C1331,2025-11-24,Curtains,Home,1.0,1521.18,West,1521.18,11,Nov
+2251,C1191,2025-05-29,Bedsheet,Home,1.0,1276.28,West,1276.28,5,May
+2293,C1231,2025-05-03,Notebook Set,Stationery,1.0,228.08,North,228.08,5,May
+2973,C1177,2025-12-08,Dining Table,Home,3.0,19075.58,East,57226.740000000005,12,Dec
+1910,C1276,2025-08-21,Bedsheet,Home,1.0,1093.19,South,1093.19,8,Aug
+1585,C1127,2025-09-22,Backpack,Stationery,1.0,1275.95,North,1275.95,9,Sep
+2847,C1134,2025-10-21,Headphones,Electronics,1.0,2643.09,North,2643.09,10,Oct
+2865,C1114,2025-05-17,Pen Pack,Stationery,1.0,146.11,South,146.11,5,May
+1720,C1182,2025-02-08,Keyboard,Electronics,1.0,1534.32,East,1534.32,2,Feb
+1885,C1383,2025-11-20,Blender,Appliances,1.0,3719.14,East,3719.14,11,Nov
+1777,C1074,2025-11-01,T-Shirt,Fashion,1.0,616.99,North,616.99,11,Nov
+2570,C1081,2025-11-28,Backpack,Stationery,2.0,1438.47,East,2876.94,11,Nov
+1850,C1337,2025-03-12,Pen Pack,Stationery,1.0,152.92,East,152.92,3,Mar
+1895,C1214,2025-03-21,Backpack,Stationery,2.0,1514.78,East,3029.56,3,Mar
+1228,C1241,2025-10-30,Keyboard,Electronics,1.0,1638.5,North,1638.5,10,Oct
+2879,C1033,2025-03-01,Notebook Set,Stationery,1.0,268.38,West,268.38,3,Mar
+2326,C1061,2025-03-09,Handbag,Fashion,1.0,2111.14,East,2111.14,3,Mar
+2300,C1263,2025-07-05,Refrigerator,Appliances,1.0,39615.46,North,39615.46,7,Jul
+1127,C1389,2025-07-17,Headphones,Electronics,1.0,2643.17,Central,2643.17,7,Jul
+1406,C1219,2025-12-01,Refrigerator,Appliances,2.0,43797.2,East,87594.4,12,Dec
+1776,C1366,2025-02-04,Keyboard,Electronics,1.0,1588.52,West,1588.52,2,Feb
+1822,C1329,2025-11-30,Blender,Appliances,1.0,3836.88,South,3836.88,11,Nov
+1712,C1261,2025-04-03,Microwave,Appliances,1.0,7370.14,West,7370.14,4,Apr
+2887,C1127,2025-04-08,Smartphone,Electronics,1.0,30997.89,South,30997.89,4,Apr
+2061,C1043,2025-07-10,Lamp,Home,1.0,897.73,East,897.73,7,Jul
+2164,C1157,2025-11-04,Microwave,Appliances,2.0,8113.94,South,16227.88,11,Nov
+1304,C1390,2025-11-23,Jacket,Fashion,2.0,2894.1,West,5788.2,11,Nov
+1268,C1154,2025-10-05,Lamp,Home,1.0,889.09,South,889.09,10,Oct
+2558,C1270,2025-10-23,Air Conditioner,Appliances,2.0,34403.93,North,68807.86,10,Oct
+1546,C1197,2025-04-14,Bedsheet,Home,1.0,1251.07,South,1251.07,4,Apr
+1213,C1276,2025-02-05,Microwave,Appliances,1.0,8107.7,South,8107.7,2,Feb
+1897,C1035,2025-11-07,Refrigerator,Appliances,1.0,41836.7,North,41836.7,11,Nov
+2493,C1080,2025-06-22,Laptop,Electronics,2.0,51741.54,Central,103483.08,6,Jun
+2223,C1147,2025-07-10,Air Conditioner,Appliances,2.0,33097.16,West,66194.32,7,Jul
+1917,C1339,2025-11-21,Jacket,Fashion,1.0,3053.87,East,3053.87,11,Nov
+2552,C1173,2025-09-18,Backpack,Stationery,1.0,1457.34,South,1457.34,9,Sep
+1676,C1196,2025-06-30,Sofa,Home,1.0,27459.81,West,27459.81,6,Jun
+2290,C1107,2025-04-14,Jeans,Fashion,1.0,1652.12,West,1652.12,4,Apr
+1815,C1213,2025-09-30,Laptop,Electronics,1.0,58700.63,West,58700.63,9,Sep
+2266,C1367,2025-07-06,Refrigerator,Appliances,1.0,45607.02,East,45607.02,7,Jul
+1343,C1091,2025-11-20,Dining Table,Home,1.0,16613.76,West,16613.76,11,Nov
+1550,C1220,2025-12-22,Notebook Set,Stationery,1.0,259.73,West,259.73,12,Dec
+2411,C1086,2025-01-29,Backpack,Stationery,2.0,1495.71,South,2991.42,1,Jan
+2215,C1183,2025-03-07,Air Conditioner,Appliances,1.0,36898.7,East,36898.7,3,Mar
+1967,C1241,2025-06-15,Shoes,Fashion,1.0,2312.44,North,2312.44,6,Jun
+2231,C1192,2025-09-27,Curtains,Home,1.0,1506.07,East,1506.07,9,Sep
+1296,C1305,2025-02-26,Pen Pack,Stationery,1.0,141.76,West,141.76,2,Feb
+1696,C1198,2025-02-23,Dining Table,Home,1.0,16547.92,South,16547.92,2,Feb
+2453,C1264,2025-10-18,Headphones,Electronics,1.0,2583.9,West,2583.9,10,Oct
+1074,C1007,2025-11-20,Sofa,Home,1.0,27160.59,West,27160.59,11,Nov
+1606,C1280,2025-06-04,Lamp,Home,1.0,974.69,North,974.69,6,Jun
+1105,C1336,2025-10-22,Sofa,Home,2.0,24278.36,East,48556.72,10,Oct
+1646,C1166,2025-08-09,Handbag,Fashion,1.0,2118.52,South,2118.52,8,Aug
+2405,C1191,2025-05-29,Pen Pack,Stationery,1.0,154.79,South,154.79,5,May
+2961,C1240,2025-12-03,Backpack,Stationery,1.0,1462.07,Central,1462.07,12,Dec
+2041,C1277,2025-03-31,Refrigerator,Appliances,2.0,38865.14,North,77730.28,3,Mar
+1440,C1115,2025-10-29,Pen Pack,Stationery,1.0,157.83,South,157.83,10,Oct
+2020,C1258,2025-05-09,Sofa,Home,1.0,23947.18,East,23947.18,5,May
+1092,C1321,2025-08-11,Blender,Appliances,1.0,3428.03,South,3428.03,8,Aug
+2113,C1241,2025-04-06,Headphones,Electronics,2.0,2723.78,South,5447.56,4,Apr
+2755,C1231,2025-09-19,Bedsheet,Home,1.0,1117.08,West,1117.08,9,Sep
+1909,C1112,2025-04-03,Notebook Set,Stationery,1.0,253.99,West,253.99,4,Apr
+2475,C1338,2025-08-01,Blender,Appliances,1.0,3313.38,West,3313.38,8,Aug
+1103,C1367,2025-03-05,Notebook Set,Stationery,1.0,244.16,South,244.16,3,Mar
+1239,C1389,2025-10-08,Refrigerator,Appliances,2.0,43184.17,South,86368.34,10,Oct
+2702,C1139,2025-08-15,Refrigerator,Appliances,1.0,39124.71,South,39124.71,8,Aug
+1943,C1186,2025-03-11,Sofa,Home,1.0,24746.34,North,24746.34,3,Mar
+2271,C1043,2025-01-25,Laptop,Electronics,1.0,60418.57,North,60418.57,1,Jan
+1939,C1324,2025-03-10,Mouse,Electronics,5.0,850.57,West,4252.85,3,Mar
+2692,C1264,2025-02-13,Notebook Set,Stationery,1.0,243.17,North,243.17,2,Feb
+2182,C1165,2025-01-28,Laptop,Electronics,1.0,57071.93,Central,57071.93,1,Jan
+2504,C1174,2025-11-21,Notebook Set,Stationery,1.0,271.16,North,271.16,11,Nov
+1006,C1143,2025-09-10,Refrigerator,Appliances,1.0,45936.68,West,45936.68,9,Sep
+2815,C1061,2025-12-27,Curtains,Home,1.0,1612.41,North,1612.41,12,Dec
+1966,C1302,2025-02-06,Pen Pack,Stationery,1.0,140.6,North,140.6,2,Feb
+1019,C1150,2025-05-25,Keyboard,Electronics,1.0,1645.86,South,1645.86,5,May
+2431,C1351,2025-01-05,Washing Machine,Appliances,1.0,28113.02,South,28113.02,1,Jan
+1122,C1383,2025-01-29,Mouse,Electronics,1.0,731.2,West,731.2,1,Jan
+1662,C1178,2025-10-19,Sofa,Home,1.0,26528.24,West,26528.24,10,Oct
+2682,C1193,2025-08-18,Shoes,Fashion,1.0,2310.5,East,2310.5,8,Aug
+1275,C1247,2025-10-22,Pen Pack,Stationery,1.0,151.95,East,151.95,10,Oct
+1434,C1257,2025-07-18,Pen Pack,Stationery,1.0,145.97,North,145.97,7,Jul
+1812,C1069,2025-02-26,Lamp,Home,2.0,974.85,North,1949.7,2,Feb
+2301,C1008,2025-03-30,Mouse,Electronics,2.0,803.27,South,1606.54,3,Mar
+2336,C1140,2025-07-29,Pen Pack,Stationery,2.0,154.52,Central,309.04,7,Jul
+2889,C1326,2025-02-21,Laptop,Electronics,2.0,53667.32,East,107334.64,2,Feb
+2571,C1001,2025-08-27,Sofa,Home,1.0,25300.86,South,25300.86,8,Aug
+1182,C1354,2025-03-25,Curtains,Home,1.0,1527.88,East,1527.88,3,Mar
+1185,C1139,2025-06-20,Jacket,Fashion,1.0,3155.77,Central,3155.77,6,Jun
+1407,C1217,2025-01-12,Bedsheet,Home,2.0,1300.03,South,2600.06,1,Jan
+1866,C1336,2025-06-29,Blender,Appliances,1.0,3229.97,South,3229.97,6,Jun
+2631,C1384,2025-07-25,Jeans,Fashion,2.0,1665.38,Central,3330.76,7,Jul
+1521,C1296,2025-03-28,Pen Pack,Stationery,1.0,143.88,North,143.88,3,Mar
+2004,C1172,2025-05-26,Smartphone,Electronics,3.0,30392.3,North,91176.9,5,May
+1381,C1230,2025-05-05,Washing Machine,Appliances,1.0,26125.36,South,26125.36,5,May
+2659,C1163,2025-02-24,Washing Machine,Appliances,1.0,25829.34,North,25829.34,2,Feb
+2394,C1351,2025-12-22,Curtains,Home,1.0,1378.51,West,1378.51,12,Dec
+2425,C1221,2025-09-11,Mouse,Electronics,1.0,733.29,North,733.29,9,Sep
+2613,C1136,2025-06-01,Handbag,Fashion,1.0,2062.88,North,2062.88,6,Jun
+1428,C1154,2025-06-02,Headphones,Electronics,1.0,2382.79,West,2382.79,6,Jun
+1079,C1139,2025-07-29,Air Conditioner,Appliances,3.0,35261.77,South,105785.31,7,Jul
+2598,C1355,2025-08-07,Backpack,Stationery,1.0,1409.39,South,1409.39,8,Aug
+2010,C1073,2025-06-26,Shoes,Fashion,1.0,2368.36,South,2368.36,6,Jun
+2969,C1103,2025-09-23,Pen Pack,Stationery,1.0,163.81,West,163.81,9,Sep
+2662,C1033,2025-04-16,Refrigerator,Appliances,2.0,42263.18,East,84526.36,4,Apr
+1608,C1305,2025-12-08,Notebook Set,Stationery,3.0,253.29,North,759.87,12,Dec
+2783,C1200,2025-09-03,Smartphone,Electronics,1.0,32020.54,East,32020.54,9,Sep
+2989,C1378,2025-12-22,Blender,Appliances,1.0,3677.66,Central,3677.66,12,Dec
+2873,C1296,2025-04-23,Pen Pack,Stationery,1.0,143.94,North,143.94,4,Apr
+2058,C1154,2025-12-30,Curtains,Home,1.0,1614.05,North,1614.05,12,Dec
+2441,C1121,2025-11-08,Sofa,Home,5.0,22844.95,Central,114224.75,11,Nov
+2515,C1350,2025-04-18,Notebook Set,Stationery,1.0,238.4,South,238.4,4,Apr
+2586,C1233,2025-03-27,Headphones,Electronics,1.0,2687.56,West,2687.56,3,Mar
+2092,C1198,2025-04-23,Pen Pack,Stationery,1.0,143.08,West,143.08,4,Apr
+2561,C1101,2025-08-03,Pen Pack,Stationery,4.0,144.04,West,576.16,8,Aug
+2102,C1316,2025-10-03,Curtains,Home,1.0,1399.28,Central,1399.28,10,Oct
+2130,C1096,2025-11-09,Bedsheet,Home,1.0,1259.34,North,1259.34,11,Nov
+2236,C1219,2025-03-14,Pen Pack,Stationery,1.0,144.3,Central,144.3,3,Mar
+2765,C1383,2025-01-15,Pen Pack,Stationery,1.0,163.44,South,163.44,1,Jan
+1959,C1379,2025-08-06,Curtains,Home,1.0,1641.77,West,1641.77,8,Aug
+2663,C1309,2025-07-23,Shoes,Fashion,1.0,2681.44,North,2681.44,7,Jul
+1560,C1336,2025-07-16,Sofa,Home,3.0,22526.73,West,67580.19,7,Jul
+1847,C1261,2025-07-06,Blender,Appliances,1.0,3535.46,Central,3535.46,7,Jul
+2745,C1231,2025-05-21,Handbag,Fashion,1.0,2114.12,Central,2114.12,5,May
+1691,C1140,2025-02-13,Curtains,Home,2.0,1378.33,East,2756.66,2,Feb
+2520,C1177,2025-08-05,Backpack,Stationery,2.0,1490.52,South,2981.04,8,Aug
+2936,C1228,2025-05-14,Blender,Appliances,1.0,3826.49,East,3826.49,5,May
+2864,C1245,2025-08-10,Washing Machine,Appliances,3.0,29875.83,South,89627.49,8,Aug
+1437,C1280,2025-10-09,Curtains,Home,1.0,1368.19,North,1368.19,10,Oct
+1491,C1034,2025-07-27,Mouse,Electronics,1.0,752.85,East,752.85,7,Jul
+2994,C1035,2025-06-21,Backpack,Stationery,1.0,1447.81,North,1447.81,6,Jun
+2837,C1052,2025-10-24,T-Shirt,Fashion,2.0,549.32,Central,1098.64,10,Oct
+2630,C1336,2025-06-23,Dining Table,Home,1.0,18135.98,East,18135.98,6,Jun
+2388,C1275,2025-06-12,Jacket,Fashion,1.0,3135.43,East,3135.43,6,Jun
+1070,C1246,2025-02-16,Curtains,Home,1.0,1589.19,South,1589.19,2,Feb
+2573,C1134,2025-04-18,Blender,Appliances,1.0,3399.35,South,3399.35,4,Apr
+1809,C1075,2025-04-09,Pen Pack,Stationery,1.0,151.67,South,151.67,4,Apr
+2185,C1306,2025-05-10,Microwave,Appliances,2.0,8266.44,North,16532.88,5,May
+1012,C1305,2025-12-14,Jacket,Fashion,1.0,3356.3,Central,3356.3,12,Dec
+1145,C1253,2025-03-15,Bedsheet,Home,1.0,1267.16,South,1267.16,3,Mar
+1918,C1396,2025-07-22,Dining Table,Home,2.0,16679.98,North,33359.96,7,Jul
+2542,C1112,2025-10-14,Blender,Appliances,1.0,3497.0,West,3497.0,10,Oct
+2452,C1276,2025-11-14,Refrigerator,Appliances,2.0,43347.25,South,86694.5,11,Nov
+1640,C1383,2025-05-25,Dining Table,Home,1.0,19132.82,West,19132.82,5,May
+1177,C1226,2025-04-27,Washing Machine,Appliances,1.0,28440.58,South,28440.58,4,Apr
+1995,C1399,2025-12-19,T-Shirt,Fashion,1.0,549.22,Central,549.22,12,Dec
+1441,C1017,2025-08-23,T-Shirt,Fashion,1.0,593.46,East,593.46,8,Aug
+1522,C1272,2025-09-04,Curtains,Home,1.0,1496.81,North,1496.81,9,Sep
+2977,C1319,2025-01-05,Handbag,Fashion,1.0,2177.71,South,2177.71,1,Jan
+2940,C1119,2025-03-20,Headphones,Electronics,1.0,2604.36,East,2604.36,3,Mar
+2713,C1263,2025-07-24,Backpack,Stationery,2.0,1337.16,East,2674.32,7,Jul
+2005,C1041,2025-04-24,Lamp,Home,1.0,925.87,South,925.87,4,Apr
+2256,C1113,2025-04-24,Headphones,Electronics,3.0,2633.08,West,7899.24,4,Apr
+2235,C1170,2025-06-01,Bedsheet,Home,1.0,1196.2,East,1196.2,6,Jun
+2665,C1002,2025-03-12,Jacket,Fashion,1.0,3249.97,West,3249.97,3,Mar
+1144,C1119,2025-12-26,Lamp,Home,1.0,868.76,South,868.76,12,Dec
+1754,C1133,2025-06-17,Dining Table,Home,2.0,16956.39,South,33912.78,6,Jun
+1520,C1080,2025-03-17,Pen Pack,Stationery,2.0,158.83,West,317.66,3,Mar
+3000,C1242,2025-08-27,Sofa,Home,1.0,27384.86,South,27384.86,8,Aug
+2323,C1211,2025-04-20,Pen Pack,Stationery,2.0,152.21,East,304.42,4,Apr
+1823,C1305,2025-06-18,Mouse,Electronics,1.0,750.72,East,750.72,6,Jun
+1429,C1217,2025-07-27,Air Conditioner,Appliances,1.0,35993.02,South,35993.02,7,Jul
+1613,C1002,2025-03-24,Microwave,Appliances,1.0,8329.99,South,8329.99,3,Mar
+2506,C1273,2025-01-25,Keyboard,Electronics,1.0,1467.5,Central,1467.5,1,Jan
+2033,C1204,2025-05-01,T-Shirt,Fashion,1.0,620.08,West,620.08,5,May
+1157,C1339,2025-06-30,Air Conditioner,Appliances,2.0,31625.03,Central,63250.06,6,Jun
+1540,C1154,2025-04-06,Air Conditioner,Appliances,1.0,31817.23,North,31817.23,4,Apr
+2531,C1199,2025-08-31,Washing Machine,Appliances,1.0,27507.72,East,27507.72,8,Aug
+2461,C1265,2025-02-19,Dining Table,Home,4.0,18037.41,West,72149.64,2,Feb
+2291,C1337,2025-10-16,Smartphone,Electronics,1.0,33199.6,West,33199.6,10,Oct
+1462,C1280,2025-06-30,Handbag,Fashion,1.0,2342.91,South,2342.91,6,Jun
+1577,C1228,2025-10-17,Smartphone,Electronics,1.0,29254.62,South,29254.62,10,Oct
+2363,C1219,2025-10-30,Pen Pack,Stationery,1.0,146.34,South,146.34,10,Oct
+1256,C1388,2025-05-10,Microwave,Appliances,3.0,8253.91,South,24761.73,5,May
+1980,C1385,2025-05-12,Smartphone,Electronics,1.0,34604.71,East,34604.71,5,May
+2186,C1097,2025-08-03,Pen Pack,Stationery,1.0,163.07,West,163.07,8,Aug
+2007,C1351,2025-07-30,Headphones,Electronics,1.0,2421.69,North,2421.69,7,Jul
+2522,C1367,2025-03-13,Laptop,Electronics,3.0,55788.0,Central,167364.0,3,Mar
+2690,C1126,2025-01-10,Microwave,Appliances,1.0,8198.04,East,8198.04,1,Jan
+1561,C1241,2025-06-20,Keyboard,Electronics,2.0,1647.2,East,3294.4,6,Jun
+1209,C1028,2025-11-30,Notebook Set,Stationery,1.0,248.96,South,248.96,11,Nov
+1911,C1284,2025-06-21,Bedsheet,Home,1.0,1202.51,North,1202.51,6,Jun
+2312,C1033,2025-05-12,Headphones,Electronics,4.0,2683.54,West,10734.16,5,May
+1002,C1364,2025-03-17,Microwave,Appliances,4.0,7285.58,South,29142.32,3,Mar
+2366,C1252,2025-02-09,Keyboard,Electronics,1.0,1613.76,South,1613.76,2,Feb
+1270,C1350,2025-05-29,Microwave,Appliances,1.0,7613.49,West,7613.49,5,May
+1266,C1134,2025-09-26,Keyboard,Electronics,4.0,1437.85,East,5751.4,9,Sep
+1915,C1296,2025-09-08,Headphones,Electronics,1.0,2747.71,South,2747.71,9,Sep
+1231,C1378,2025-03-25,Dining Table,Home,1.0,17077.16,East,17077.16,3,Mar
+2972,C1041,2025-10-22,Jeans,Fashion,1.0,1625.57,North,1625.57,10,Oct
+2120,C1385,2025-02-14,Handbag,Fashion,2.0,2194.17,East,4388.34,2,Feb
+2967,C1241,2025-06-08,Microwave,Appliances,1.0,8145.99,East,8145.99,6,Jun
+1865,C1118,2025-08-08,Jeans,Fashion,1.0,1794.06,North,1794.06,8,Aug
+2067,C1358,2025-12-03,Dining Table,Home,1.0,16911.69,South,16911.69,12,Dec
+1874,C1069,2025-03-31,Pen Pack,Stationery,1.0,142.49,East,142.49,3,Mar
+2794,C1078,2025-08-19,T-Shirt,Fashion,5.0,576.45,North,2882.25,8,Aug
+1399,C1033,2025-06-22,Mouse,Electronics,1.0,807.86,West,807.86,6,Jun
+2825,C1177,2025-10-27,Jeans,Fashion,1.0,1816.6,South,1816.6,10,Oct
+2653,C1258,2025-11-18,Air Conditioner,Appliances,2.0,32967.63,Central,65935.26,11,Nov
+1046,C1137,2025-01-25,Dining Table,Home,1.0,17039.58,East,17039.58,1,Jan
+1162,C1302,2025-06-28,T-Shirt,Fashion,2.0,648.94,North,1297.88,6,Jun
+1992,C1112,2025-03-23,Handbag,Fashion,1.0,1992.37,South,1992.37,3,Mar
+1728,C1020,2025-04-08,Sofa,Home,1.0,26631.7,West,26631.7,4,Apr
+1630,C1112,2025-01-31,Notebook Set,Stationery,1.0,237.0,North,237.0,1,Jan
+1289,C1245,2025-10-28,Curtains,Home,3.0,1649.5,North,4948.5,10,Oct
+2614,C1323,2025-04-03,Headphones,Electronics,1.0,2496.54,West,2496.54,4,Apr
+2060,C1193,2025-08-17,Smartphone,Electronics,2.0,29493.76,West,58987.52,8,Aug
+2951,C1321,2025-01-10,Refrigerator,Appliances,1.0,43007.72,South,43007.72,1,Jan
+1576,C1183,2025-12-16,Dining Table,Home,2.0,19141.11,South,38282.22,12,Dec
+1851,C1241,2025-10-31,Air Conditioner,Appliances,1.0,37587.55,South,37587.55,10,Oct
+2340,C1256,2025-09-15,Pen Pack,Stationery,1.0,141.0,West,141.0,9,Sep
+1912,C1126,2025-03-28,Backpack,Stationery,1.0,1459.61,West,1459.61,3,Mar
+2255,C1231,2025-12-25,Refrigerator,Appliances,1.0,42041.44,West,42041.44,12,Dec
+2723,C1157,2025-11-02,Microwave,Appliances,1.0,7375.04,West,7375.04,11,Nov
+2818,C1245,2025-09-01,Shoes,Fashion,1.0,2402.72,North,2402.72,9,Sep
+2736,C1080,2025-05-20,Notebook Set,Stationery,1.0,271.26,East,271.26,5,May
+1933,C1226,2025-02-21,Keyboard,Electronics,2.0,1376.87,North,2753.74,2,Feb
+2101,C1031,2025-04-03,Dining Table,Home,1.0,17064.88,South,17064.88,4,Apr
+2658,C1157,2025-05-09,Blender,Appliances,2.0,3848.89,South,7697.78,5,May
+2208,C1197,2025-07-24,Notebook Set,Stationery,2.0,244.14,West,488.28,7,Jul
+1248,C1261,2025-04-26,T-Shirt,Fashion,1.0,591.13,South,591.13,4,Apr
+1477,C1287,2025-03-19,Refrigerator,Appliances,2.0,37934.92,West,75869.84,3,Mar
+2695,C1242,2025-08-08,Washing Machine,Appliances,1.0,26378.16,South,26378.16,8,Aug
+1086,C1306,2025-04-23,Curtains,Home,1.0,1508.29,South,1508.29,4,Apr
+1470,C1114,2025-08-02,Jacket,Fashion,1.0,3052.06,South,3052.06,8,Aug
+1226,C1260,2025-12-08,Pen Pack,Stationery,1.0,141.92,East,141.92,12,Dec
+1775,C1257,2025-11-14,Headphones,Electronics,1.0,2366.11,West,2366.11,11,Nov
+1332,C1027,2025-09-08,Curtains,Home,3.0,1428.09,North,4284.2699999999995,9,Sep
+1234,C1140,2025-07-09,Jacket,Fashion,2.0,3206.22,South,6412.44,7,Jul
+1589,C1336,2025-10-22,Jeans,Fashion,2.0,1662.12,South,3324.24,10,Oct
+1476,C1183,2025-04-10,Laptop,Electronics,1.0,52931.82,West,52931.82,4,Apr
+2285,C1016,2025-08-16,Keyboard,Electronics,5.0,1398.65,East,6993.25,8,Aug
+2867,C1383,2025-10-17,Shoes,Fashion,2.0,2430.27,South,4860.54,10,Oct
+1600,C1366,2025-07-08,Jeans,Fashion,2.0,1622.32,North,3244.64,7,Jul
+1422,C1362,2025-04-28,Sofa,Home,1.0,24338.93,West,24338.93,4,Apr
+2712,C1020,2025-11-18,Bedsheet,Home,2.0,1309.58,North,2619.16,11,Nov
+1183,C1069,2025-06-13,Smartphone,Electronics,1.0,34291.11,Central,34291.11,6,Jun
+1989,C1187,2025-12-03,Jeans,Fashion,1.0,1698.39,North,1698.39,12,Dec
+2001,C1186,2025-06-11,Dining Table,Home,5.0,18400.11,East,92000.55,6,Jun
+2642,C1053,2025-09-23,Backpack,Stationery,1.0,1476.23,East,1476.23,9,Sep
+2357,C1000,2025-03-31,Smartphone,Electronics,1.0,29360.48,North,29360.48,3,Mar
+2463,C1273,2025-05-17,Refrigerator,Appliances,2.0,44759.65,East,89519.3,5,May
+1050,C1153,2025-11-14,Blender,Appliances,1.0,3262.48,West,3262.48,11,Nov
+2874,C1033,2025-08-04,Jacket,Fashion,2.0,3083.53,West,6167.06,8,Aug
+1530,C1139,2025-11-01,Microwave,Appliances,1.0,7530.0,East,7530.0,11,Nov
+2259,C1069,2025-06-18,Blender,Appliances,2.0,3199.88,East,6399.76,6,Jun
+1487,C1395,2025-01-14,Air Conditioner,Appliances,1.0,36200.35,West,36200.35,1,Jan
+2949,C1226,2025-01-05,Air Conditioner,Appliances,1.0,36093.68,North,36093.68,1,Jan
+1498,C1273,2025-03-09,Bedsheet,Home,1.0,1177.96,Central,1177.96,3,Mar
+2647,C1256,2025-08-16,Keyboard,Electronics,1.0,1596.09,West,1596.09,8,Aug
+1107,C1115,2025-12-03,Curtains,Home,1.0,1428.68,South,1428.68,12,Dec
+1444,C1218,2025-01-19,Dining Table,Home,1.0,17134.35,North,17134.35,1,Jan
+2513,C1314,2025-07-16,Sofa,Home,3.0,25210.17,South,75630.51,7,Jul
+1647,C1186,2025-05-02,Bedsheet,Home,1.0,1237.93,South,1237.93,5,May
+2037,C1298,2025-01-16,Shoes,Fashion,1.0,2510.44,North,2510.44,1,Jan
+2763,C1378,2025-05-24,T-Shirt,Fashion,3.0,655.62,East,1966.8600000000001,5,May
+1727,C1245,2025-07-05,Sofa,Home,2.0,24796.66,South,49593.32,7,Jul
+1191,C1001,2025-02-08,Smartphone,Electronics,4.0,30868.04,South,123472.16,2,Feb
+2789,C1195,2025-08-08,Lamp,Home,1.0,851.78,East,851.78,8,Aug
+1283,C1174,2025-09-17,Shoes,Fashion,1.0,2339.19,North,2339.19,9,Sep
+1030,C1178,2025-04-13,Headphones,Electronics,2.0,2560.15,North,5120.3,4,Apr
+1170,C1245,2025-10-24,Pen Pack,Stationery,1.0,148.57,North,148.57,10,Oct
+2002,C1033,2025-01-03,T-Shirt,Fashion,1.0,609.87,South,609.87,1,Jan
+2205,C1174,2025-12-06,Dining Table,Home,1.0,19317.68,West,19317.68,12,Dec
+1101,C1330,2025-01-27,Backpack,Stationery,1.0,1289.84,Central,1289.84,1,Jan
+1198,C1240,2025-03-14,Smartphone,Electronics,1.0,35196.25,West,35196.25,3,Mar
+1496,C1106,2025-06-03,Smartphone,Electronics,3.0,34343.01,South,103029.03,6,Jun
+2746,C1223,2025-08-12,Keyboard,Electronics,1.0,1548.41,West,1548.41,8,Aug
+1648,C1048,2025-09-28,Backpack,Stationery,1.0,1400.13,South,1400.13,9,Sep
+1988,C1361,2025-08-17,Smartphone,Electronics,2.0,29484.99,West,58969.98,8,Aug
+1045,C1104,2025-09-30,Backpack,Stationery,1.0,1365.64,North,1365.64,9,Sep
+2933,C1082,2025-11-03,Air Conditioner,Appliances,1.0,36165.29,Central,36165.29,11,Nov
+1711,C1155,2025-09-27,Pen Pack,Stationery,1.0,149.0,North,149.0,9,Sep
+1374,C1390,2025-12-29,Keyboard,Electronics,1.0,1379.79,South,1379.79,12,Dec
+1679,C1268,2025-10-08,Pen Pack,Stationery,1.0,147.87,North,147.87,10,Oct
+1567,C1065,2025-08-02,Jeans,Fashion,1.0,1835.75,East,1835.75,8,Aug
+2673,C1241,2025-11-12,Microwave,Appliances,1.0,8774.71,South,8774.71,11,Nov
+2822,C1390,2025-01-02,Bedsheet,Home,1.0,1288.31,West,1288.31,1,Jan
+1848,C1203,2025-09-29,Shoes,Fashion,4.0,2634.87,South,10539.48,9,Sep
+1461,C1358,2025-02-09,Laptop,Electronics,2.0,54003.53,North,108007.06,2,Feb
+2438,C1039,2025-12-21,Pen Pack,Stationery,1.0,136.57,Central,136.57,12,Dec
+2156,C1177,2025-03-06,Jeans,Fashion,1.0,1735.4,East,1735.4,3,Mar
+1040,C1134,2025-12-16,Curtains,Home,1.0,1538.37,North,1538.37,12,Dec
+1435,C1249,2025-06-30,Handbag,Fashion,1.0,2118.66,East,2118.66,6,Jun
+1974,C1240,2025-08-04,Curtains,Home,2.0,1586.68,South,3173.36,8,Aug
+2240,C1104,2025-02-06,Blender,Appliances,2.0,3828.61,Central,7657.22,2,Feb
+2008,C1007,2025-06-16,Washing Machine,Appliances,1.0,28100.89,West,28100.89,6,Jun
+2580,C1050,2025-09-07,Headphones,Electronics,1.0,2576.5,East,2576.5,9,Sep
+2591,C1258,2025-01-12,Blender,Appliances,1.0,3468.93,West,3468.93,1,Jan
+2787,C1382,2025-10-13,Washing Machine,Appliances,1.0,30204.43,West,30204.43,10,Oct
+2499,C1007,2025-09-02,Dining Table,Home,2.0,16511.13,Central,33022.26,9,Sep
+1457,C1182,2025-03-17,Sofa,Home,1.0,25316.62,West,25316.62,3,Mar
+2836,C1357,2025-05-19,Pen Pack,Stationery,2.0,142.53,West,285.06,5,May
+1261,C1211,2025-05-19,Shoes,Fashion,1.0,2426.63,Central,2426.63,5,May
+2841,C1178,2025-12-12,T-Shirt,Fashion,1.0,563.97,West,563.97,12,Dec
+1036,C1241,2025-12-26,Sofa,Home,1.0,23194.14,West,23194.14,12,Dec
+1828,C1078,2025-04-24,Refrigerator,Appliances,1.0,41769.13,West,41769.13,4,Apr
+1310,C1303,2025-08-01,Air Conditioner,Appliances,1.0,35135.7,East,35135.7,8,Aug
+1277,C1292,2025-08-12,Mouse,Electronics,1.0,878.69,West,878.69,8,Aug
+1637,C1382,2025-08-30,Air Conditioner,Appliances,1.0,33248.41,Central,33248.41,8,Aug
+1655,C1185,2025-11-10,Handbag,Fashion,1.0,2375.1,South,2375.1,11,Nov
+1623,C1287,2025-03-11,Notebook Set,Stationery,1.0,254.18,Central,254.18,3,Mar
+2860,C1135,2025-03-09,Sofa,Home,1.0,26734.61,North,26734.61,3,Mar
+1845,C1219,2025-08-24,Bedsheet,Home,1.0,1228.39,North,1228.39,8,Aug
+1394,C1257,2025-07-03,Dining Table,Home,1.0,19095.97,East,19095.97,7,Jul
+2770,C1336,2025-02-22,Bedsheet,Home,1.0,1149.44,North,1149.44,2,Feb
+1108,C1245,2025-03-14,Smartphone,Electronics,1.0,32789.33,North,32789.33,3,Mar
+1350,C1139,2025-08-25,Microwave,Appliances,1.0,8196.03,South,8196.03,8,Aug
+1525,C1047,2025-01-11,Keyboard,Electronics,1.0,1385.52,South,1385.52,1,Jan
+1785,C1349,2025-06-21,Laptop,Electronics,2.0,54730.23,North,109460.46,6,Jun
+1048,C1241,2025-01-06,Dining Table,Home,1.0,16659.29,West,16659.29,1,Jan
+1204,C1264,2025-03-26,Handbag,Fashion,1.0,2314.11,West,2314.11,3,Mar
+2656,C1055,2025-04-27,Headphones,Electronics,1.0,2355.63,East,2355.63,4,Apr
+1022,C1351,2025-03-06,Bedsheet,Home,1.0,1119.56,South,1119.56,3,Mar
+1403,C1366,2025-08-21,Jeans,Fashion,1.0,1791.52,North,1791.52,8,Aug
+2108,C1138,2025-03-05,Backpack,Stationery,1.0,1517.25,West,1517.25,3,Mar
+2155,C1038,2025-01-02,Refrigerator,Appliances,1.0,41479.38,South,41479.38,1,Jan
+2440,C1120,2025-10-08,Shoes,Fashion,1.0,2349.02,West,2349.02,10,Oct
+1990,C1187,2025-05-17,Sofa,Home,2.0,23373.91,East,46747.82,5,May
+2866,C1192,2025-02-23,Headphones,Electronics,3.0,2737.02,West,8211.06,2,Feb
+1742,C1071,2025-01-06,Smartphone,Electronics,4.0,29065.14,West,116260.56,1,Jan
+2722,C1367,2025-08-12,Bedsheet,Home,1.0,1310.96,South,1310.96,8,Aug
+2311,C1381,2025-04-06,Pen Pack,Stationery,1.0,155.8,North,155.8,4,Apr
+2148,C1045,2025-03-20,Pen Pack,Stationery,1.0,154.88,East,154.88,3,Mar
+1034,C1203,2025-02-22,Air Conditioner,Appliances,5.0,34713.95,South,173569.75,2,Feb
+1788,C1047,2025-11-13,Air Conditioner,Appliances,2.0,34781.53,South,69563.06,11,Nov
+2541,C1278,2025-02-02,Blender,Appliances,2.0,3448.61,North,6897.22,2,Feb
+1924,C1053,2025-09-12,Jacket,Fashion,1.0,3434.92,East,3434.92,9,Sep
+2044,C1150,2025-03-18,Air Conditioner,Appliances,2.0,35590.77,West,71181.54,3,Mar
+2930,C1385,2025-01-12,Curtains,Home,1.0,1645.9,North,1645.9,1,Jan
+2244,C1197,2025-03-31,Refrigerator,Appliances,1.0,45739.03,East,45739.03,3,Mar
+2916,C1162,2025-03-12,Shoes,Fashion,5.0,2512.22,South,12561.099999999999,3,Mar
+1580,C1252,2025-05-05,Handbag,Fashion,1.0,2092.84,South,2092.84,5,May
+1482,C1265,2025-04-24,Headphones,Electronics,1.0,2285.45,West,2285.45,4,Apr
+1932,C1388,2025-05-25,Mouse,Electronics,1.0,731.03,East,731.03,5,May
+1357,C1279,2025-12-09,Headphones,Electronics,1.0,2250.78,West,2250.78,12,Dec
+2686,C1141,2025-10-22,T-Shirt,Fashion,1.0,639.84,North,639.84,10,Oct
+2249,C1134,2025-12-20,T-Shirt,Fashion,1.0,577.73,North,577.73,12,Dec
+1760,C1228,2025-06-02,Bedsheet,Home,1.0,1140.87,North,1140.87,6,Jun
+1093,C1036,2025-05-27,Handbag,Fashion,1.0,2017.62,North,2017.62,5,May
+2176,C1245,2025-12-15,Headphones,Electronics,2.0,2392.59,East,4785.18,12,Dec
+2416,C1276,2025-09-06,Mouse,Electronics,2.0,795.46,North,1590.92,9,Sep
+2342,C1278,2025-09-11,Bedsheet,Home,1.0,1253.11,North,1253.11,9,Sep
+2473,C1390,2025-09-25,Air Conditioner,Appliances,1.0,37467.07,West,37467.07,9,Sep
+1804,C1266,2025-07-01,Handbag,Fashion,2.0,2366.08,North,4732.16,7,Jul
+1746,C1270,2025-08-21,Lamp,Home,1.0,959.51,East,959.51,8,Aug
+2547,C1011,2025-09-06,Air Conditioner,Appliances,1.0,36824.63,North,36824.63,9,Sep
+1280,C1011,2025-01-20,Microwave,Appliances,2.0,7217.65,South,14435.3,1,Jan
+2608,C1261,2025-07-26,Jeans,Fashion,1.0,1878.64,West,1878.64,7,Jul
+1765,C1305,2025-11-25,Air Conditioner,Appliances,1.0,35552.84,East,35552.84,11,Nov
+1605,C1067,2025-10-15,Mouse,Electronics,1.0,840.6,North,840.6,10,Oct
+2985,C1132,2025-06-28,Air Conditioner,Appliances,1.0,35619.68,Central,35619.68,6,Jun
+2374,C1281,2025-09-24,Notebook Set,Stationery,3.0,267.74,South,803.22,9,Sep
+2399,C1025,2025-04-05,Mouse,Electronics,3.0,852.23,West,2556.69,4,Apr
+1401,C1314,2025-01-13,Blender,Appliances,1.0,3484.78,East,3484.78,1,Jan
+2729,C1277,2025-09-09,Headphones,Electronics,1.0,2380.32,West,2380.32,9,Sep
+1258,C1256,2025-03-20,Smartphone,Electronics,1.0,31272.63,West,31272.63,3,Mar
+1945,C1191,2025-03-11,T-Shirt,Fashion,1.0,624.91,South,624.91,3,Mar
+2876,C1069,2025-03-06,Bedsheet,Home,1.0,1186.2,South,1186.2,3,Mar
+2097,C1365,2025-12-24,Dining Table,Home,1.0,17090.87,West,17090.87,12,Dec
+2220,C1154,2025-04-21,Washing Machine,Appliances,1.0,27163.6,North,27163.6,4,Apr
+2508,C1054,2025-12-19,Keyboard,Electronics,2.0,1636.76,East,3273.52,12,Dec
+2880,C1388,2025-01-21,Air Conditioner,Appliances,2.0,33616.69,South,67233.38,1,Jan
+2162,C1226,2025-07-23,Air Conditioner,Appliances,2.0,37092.64,East,74185.28,7,Jul
+1495,C1233,2025-08-21,Jacket,Fashion,1.0,3332.24,East,3332.24,8,Aug
+1773,C1062,2025-05-10,Refrigerator,Appliances,1.0,40559.89,Central,40559.89,5,May
+1551,C1030,2025-10-06,Notebook Set,Stationery,2.0,265.75,Central,531.5,10,Oct
+2487,C1053,2025-03-18,Keyboard,Electronics,1.0,1430.5,South,1430.5,3,Mar
+1202,C1137,2025-11-12,Laptop,Electronics,1.0,53531.08,East,53531.08,11,Nov
+1313,C1204,2025-06-27,T-Shirt,Fashion,1.0,584.63,North,584.63,6,Jun
+1291,C1296,2025-03-02,Jeans,Fashion,1.0,1825.87,Central,1825.87,3,Mar
+2214,C1050,2025-09-06,Handbag,Fashion,1.0,2244.74,East,2244.74,9,Sep
+1764,C1241,2025-02-08,T-Shirt,Fashion,1.0,613.85,West,613.85,2,Feb
+2137,C1112,2025-04-03,Jacket,Fashion,1.0,3336.33,South,3336.33,4,Apr
+1950,C1219,2025-04-02,Bedsheet,Home,1.0,1192.14,West,1192.14,4,Apr
+1184,C1191,2025-03-21,Sofa,Home,1.0,26918.55,East,26918.55,3,Mar
+2177,C1217,2025-02-17,Notebook Set,Stationery,1.0,269.06,East,269.06,2,Feb
+2849,C1186,2025-04-02,Lamp,Home,2.0,870.89,Central,1741.78,4,Apr
+2350,C1271,2025-01-05,Keyboard,Electronics,2.0,1429.39,West,2858.78,1,Jan
+2728,C1115,2025-08-25,Keyboard,Electronics,2.0,1538.73,South,3077.46,8,Aug
+2069,C1054,2025-12-24,Refrigerator,Appliances,1.0,38577.14,West,38577.14,12,Dec
+2469,C1050,2025-06-19,T-Shirt,Fashion,1.0,591.44,West,591.44,6,Jun
+2812,C1192,2025-04-04,Washing Machine,Appliances,1.0,26473.95,North,26473.95,4,Apr
+2031,C1395,2025-04-15,Sofa,Home,1.0,23215.31,North,23215.31,4,Apr
+1251,C1313,2025-03-06,Notebook Set,Stationery,1.0,263.01,South,263.01,3,Mar
+1824,C1295,2025-03-02,Refrigerator,Appliances,2.0,45562.21,South,91124.42,3,Mar
+2100,C1186,2025-11-29,Shoes,Fashion,3.0,2727.51,East,8182.530000000001,11,Nov
+2537,C1261,2025-12-08,Dining Table,Home,1.0,16242.83,East,16242.83,12,Dec
+1941,C1065,2025-02-04,Shoes,Fashion,1.0,2465.61,South,2465.61,2,Feb
+1392,C1187,2025-07-27,Bedsheet,Home,1.0,1313.17,West,1313.17,7,Jul
+2920,C1215,2025-09-01,Pen Pack,Stationery,1.0,156.68,East,156.68,9,Sep
+2457,C1153,2025-05-02,Blender,Appliances,1.0,3720.97,North,3720.97,5,May
+2093,C1240,2025-04-25,Notebook Set,Stationery,1.0,229.22,East,229.22,4,Apr
+2192,C1245,2025-12-25,Lamp,Home,1.0,963.91,Central,963.91,12,Dec
+1905,C1174,2025-11-02,Shoes,Fashion,1.0,2464.18,North,2464.18,11,Nov
+1731,C1238,2025-07-16,Bedsheet,Home,2.0,1276.71,West,2553.42,7,Jul
+1555,C1183,2025-11-27,Bedsheet,Home,2.0,1278.1,West,2556.2,11,Nov
+1367,C1093,2025-02-10,Mouse,Electronics,1.0,792.02,South,792.02,2,Feb
+1346,C1385,2025-05-12,T-Shirt,Fashion,2.0,611.0,East,1222.0,5,May
+2609,C1086,2025-08-15,Backpack,Stationery,2.0,1468.84,West,2937.68,8,Aug
+1536,C1005,2025-01-06,Blender,Appliances,1.0,3295.57,South,3295.57,1,Jan
+2423,C1269,2025-11-22,Blender,Appliances,1.0,3521.33,North,3521.33,11,Nov
+2210,C1094,2025-08-12,Curtains,Home,2.0,1356.04,Central,2712.08,8,Aug
+2373,C1383,2025-08-14,Sofa,Home,1.0,25334.03,South,25334.03,8,Aug
+2640,C1081,2025-04-21,Shoes,Fashion,2.0,2450.92,South,4901.84,4,Apr
+1920,C1240,2025-08-01,Washing Machine,Appliances,2.0,27092.7,South,54185.4,8,Aug
+1212,C1051,2025-02-08,Sofa,Home,2.0,23116.11,East,46232.22,2,Feb
+2604,C1013,2025-09-02,Lamp,Home,1.0,989.49,West,989.49,9,Sep
+1503,C1277,2025-04-21,Shoes,Fashion,2.0,2577.0,West,5154.0,4,Apr
+1538,C1154,2025-08-09,Bedsheet,Home,1.0,1317.41,East,1317.41,8,Aug
+2221,C1103,2025-02-10,Air Conditioner,Appliances,1.0,33241.08,South,33241.08,2,Feb
+1176,C1176,2025-01-20,Air Conditioner,Appliances,2.0,35901.35,East,71802.7,1,Jan

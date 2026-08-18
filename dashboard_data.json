@@ -1,0 +1,186 @@
+{
+  "kpis": {
+    "total_revenue": 33187683.28,
+    "total_orders": 1985,
+    "total_customers": 330,
+    "avg_order_value": 16719.24
+  },
+  "category_sales": [
+    {
+      "label": "Appliances",
+      "value": 14943868.95
+    },
+    {
+      "label": "Electronics",
+      "value": 11028723.32
+    },
+    {
+      "label": "Home",
+      "value": 5717253.21
+    },
+    {
+      "label": "Fashion",
+      "value": 1227735.15
+    },
+    {
+      "label": "Stationery",
+      "value": 270102.65
+    }
+  ],
+  "region_sales": [
+    {
+      "label": "South",
+      "value": 9659266.57
+    },
+    {
+      "label": "West",
+      "value": 7224317.09
+    },
+    {
+      "label": "North",
+      "value": 6570360.12
+    },
+    {
+      "label": "East",
+      "value": 6141353.54
+    },
+    {
+      "label": "Central",
+      "value": 3592385.96
+    }
+  ],
+  "top_products": [
+    {
+      "label": "Laptop",
+      "value": 6727110.74
+    },
+    {
+      "label": "Refrigerator",
+      "value": 5543761.4
+    },
+    {
+      "label": "Air Conditioner",
+      "value": 4791631.45
+    },
+    {
+      "label": "Smartphone",
+      "value": 3733691.75
+    },
+    {
+      "label": "Sofa",
+      "value": 3248397.7
+    },
+    {
+      "label": "Washing Machine",
+      "value": 3191963.87
+    },
+    {
+      "label": "Dining Table",
+      "value": 1972678.87
+    },
+    {
+      "label": "Microwave",
+      "value": 977710.71
+    },
+    {
+      "label": "Blender",
+      "value": 438801.52
+    },
+    {
+      "label": "Jacket",
+      "value": 430253.4
+    }
+  ],
+  "top_customers": [
+    {
+      "label": "C1358",
+      "value": 688749.84
+    },
+    {
+      "label": "C1001",
+      "value": 516668.19
+    },
+    {
+      "label": "C1366",
+      "value": 466960.56
+    },
+    {
+      "label": "C1197",
+      "value": 465780.31
+    },
+    {
+      "label": "C1241",
+      "value": 453181.77
+    },
+    {
+      "label": "C1034",
+      "value": 451652.76
+    },
+    {
+      "label": "C1249",
+      "value": 449590.74
+    },
+    {
+      "label": "C1047",
+      "value": 434645.4
+    },
+    {
+      "label": "C1174",
+      "value": 425816.84
+    },
+    {
+      "label": "C1247",
+      "value": 397235.19
+    }
+  ],
+  "monthly_sales": [
+    {
+      "label": "Jan",
+      "value": 2826703.61
+    },
+    {
+      "label": "Feb",
+      "value": 3173976.77
+    },
+    {
+      "label": "Mar",
+      "value": 3136246.67
+    },
+    {
+      "label": "Apr",
+      "value": 2319593.54
+    },
+    {
+      "label": "May",
+      "value": 2488578.22
+    },
+    {
+      "label": "Jun",
+      "value": 3015928.23
+    },
+    {
+      "label": "Jul",
+      "value": 2952768.75
+    },
+    {
+      "label": "Aug",
+      "value": 2913403.21
+    },
+    {
+      "label": "Sep",
+      "value": 2010366.21
+    },
+    {
+      "label": "Oct",
+      "value": 3280541.84
+    },
+    {
+      "label": "Nov",
+      "value": 2548457.24
+    },
+    {
+      "label": "Dec",
+      "value": 2521118.99
+    }
+  ]
+}
